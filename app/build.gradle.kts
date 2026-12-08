@@ -4,13 +4,13 @@ plugins {
 }
 
 android {
-    namespace = "com.acm431.app"
+    namespace = "edu.yeditepe.sevenstars"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.acm431.app"
+        applicationId = "edu.yeditepe.sevenstars"
         minSdk = 24
         targetSdk = 37
         versionCode = 1
@@ -45,6 +45,7 @@ dependencies {
     implementation(libs.androidx.compose.ui.tooling.preview)
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.lifecycle.runtime.ktx)
+    implementation(libs.androidx.navigation.compose)
     testImplementation(libs.junit)
     androidTestImplementation(platform(libs.androidx.compose.bom))
     androidTestImplementation(libs.androidx.compose.ui.test.junit4)

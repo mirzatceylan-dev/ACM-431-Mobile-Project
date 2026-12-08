@@ -13,3 +13,16 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# Gizli dosyalar – asla repoya eklenmez
+*.jks
+*.keystore
+keystore.properties
+serviceAccountKey.json
+.env
+
+# Python (scripts/)
+__pycache__/
+*.pyc
+.venv/
+venv/

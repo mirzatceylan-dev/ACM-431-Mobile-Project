@@ -1,0 +1,133 @@
+package edu.yeditepe.sevenstars.ui.navigation
+
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.navigation.NavHostController
+import androidx.navigation.NavType
+import androidx.navigation.compose.NavHost
+import androidx.navigation.compose.composable
+import androidx.navigation.navArgument
+import edu.yeditepe.sevenstars.ui.components.PlaceholderAction
+import edu.yeditepe.sevenstars.ui.components.PlaceholderScreen
+
+/**
+ * Tüm ekran bağlantıları burada kurulur. Ekranlar NavController'ı tanımaz,
+ * yalnızca lambda alır. Sahibi gerçek ekranı yazınca PlaceholderScreen kullanımı kaldırılır.
+ */
+@Composable
+fun SevenStarsNavGraph(
+    navController: NavHostController,
+    modifier: Modifier = Modifier,
+) {
+    // Placeholder ekranlarda gezinmeyi denemek için örnek kimlikler (gerçek veri değil)
+    val sampleCourseId = "CSE344"
+    val sampleInstructorId = "sample-instructor"
+
+    NavHost(
+        navController = navController,
+        startDestination = Routes.AUTH,
+        modifier = modifier,
+    ) {
+        // Kişi 3 – ui/auth
+        composable(Routes.AUTH) {
+            PlaceholderScreen(
+                title = "Giriş / Kayıt",
+                actions = listOf(
+                    PlaceholderAction("Giriş yap") {
+                        navController.navigate(Routes.DISCOVER) {
+                            popUpTo(Routes.AUTH) { inclusive = true }
+                        }
+                    },
+                ),
+            )
+        }
+
+        // Kişi 2 – ui/discover
+        composable(Routes.DISCOVER) {
+            PlaceholderScreen(
+                title = "Keşfet",
+                actions = listOf(
+                    PlaceholderAction("Örnek ders detayı") {
+                        navController.navigate(Routes.courseDetail(sampleCourseId))
+                    },
+                    PlaceholderAction("Örnek hoca detayı") {
+                        navController.navigate(Routes.instructorDetail(sampleInstructorId))
+                    },
+                ),
+            )
+        }
+
+        // Kişi 2 – ui/search
+        composable(Routes.SEARCH) {
+            PlaceholderScreen(title = "Ara")
+        }
+
+        // Kişi 2 – ui/favorites
+        composable(Routes.FAVORITES) {
+            PlaceholderScreen(title = "Favorilerim")
+        }
+
+        // Kişi 3 – ui/profile
+        composable(Routes.PROFILE) {
+            PlaceholderScreen(
+                title = "Profil",
+                actions = listOf(
+                    PlaceholderAction("Çıkış yap") {
+                        navController.navigate(Routes.AUTH) {
+                            popUpTo(0) { inclusive = true }
+                        }
+                    },
+                ),
+            )
+        }
+
+        // Kişi 2 – ui/course
+        composable(
+            route = Routes.COURSE_DETAIL,
+            arguments = listOf(navArgument(Routes.ARG_COURSE_ID) { type = NavType.StringType }),
+        ) { entry ->
+            val courseId = entry.arguments?.getString(Routes.ARG_COURSE_ID).orEmpty()
+            PlaceholderScreen(
+                title = "Ders detay: $courseId",
+                onBack = { navController.popBackStack() },
+                actions = listOf(
+                    PlaceholderAction("Bu dersi değerlendir") {
+                        navController.navigate(Routes.rate(courseId))
+                    },
+                    PlaceholderAction("Örnek hoca detayı") {
+                        navController.navigate(Routes.instructorDetail(sampleInstructorId))
+                    },
+                ),
+            )
+        }
+
+        // Kişi 2 – ui/instructor
+        composable(
+            route = Routes.INSTRUCTOR_DETAIL,
+            arguments = listOf(navArgument(Routes.ARG_INSTRUCTOR_ID) { type = NavType.StringType }),
+        ) { entry ->
+            val instructorId = entry.arguments?.getString(Routes.ARG_INSTRUCTOR_ID).orEmpty()
+            PlaceholderScreen(
+                title = "Hoca detay: $instructorId",
+                onBack = { navController.popBackStack() },
+                actions = listOf(
+                    PlaceholderAction("Örnek ders detayı") {
+                        navController.navigate(Routes.courseDetail(sampleCourseId))
+                    },
+                ),
+            )
+        }
+
+        // Kişi 3 – ui/rate
+        composable(
+            route = Routes.RATE,
+            arguments = listOf(navArgument(Routes.ARG_COURSE_ID) { type = NavType.StringType }),
+        ) { entry ->
+            val courseId = entry.arguments?.getString(Routes.ARG_COURSE_ID).orEmpty()
+            PlaceholderScreen(
+                title = "Değerlendir: $courseId",
+                onBack = { navController.popBackStack() },
+            )
+        }
+    }
+}
