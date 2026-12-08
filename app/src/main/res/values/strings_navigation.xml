@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sahibi: Kişi 3 – alt menü ve gezinme metinleri -->
+<resources>
+    <string name="nav_discover">Keşfet</string>
+    <string name="nav_search">Ara</string>
+    <string name="nav_favorites">Favoriler</string>
+    <string name="nav_profile">Profil</string>
+    <string name="nav_back">Geri</string>
+</resources>
