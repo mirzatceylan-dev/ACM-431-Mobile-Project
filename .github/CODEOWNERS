@@ -1,0 +1,32 @@
+# Klasör sahipleri (CLAUDE.md'deki sahiplik tablosu). Değiştirmek için ekipte konuşun.
+# Kişi 1: @omeryigit1 · Kişi 2: @berkaybasyilmaz · Kişi 3: @mirzatceylan-dev
+
+# Varsayılan: repo yöneticisi
+*                                                   @mirzatceylan-dev
+
+# Kişi 1 – Backend · Güvenlik
+/app/src/main/java/edu/yeditepe/sevenstars/domain/      @omeryigit1
+/app/src/main/java/edu/yeditepe/sevenstars/data/remote/ @omeryigit1
+/app/src/main/java/edu/yeditepe/sevenstars/di/          @omeryigit1
+/functions/                                         @omeryigit1
+/firestore.rules                                    @omeryigit1
+*.gradle.kts                                        @omeryigit1
+/gradle/                                            @omeryigit1
+/app/src/main/AndroidManifest.xml                   @omeryigit1
+
+# Kişi 2 – Veri · İçerik ekranları
+/scripts/                                           @berkaybasyilmaz
+/app/src/main/java/edu/yeditepe/sevenstars/data/local/      @berkaybasyilmaz
+/app/src/main/java/edu/yeditepe/sevenstars/ui/discover/     @berkaybasyilmaz
+/app/src/main/java/edu/yeditepe/sevenstars/ui/search/       @berkaybasyilmaz
+/app/src/main/java/edu/yeditepe/sevenstars/ui/course/       @berkaybasyilmaz
+/app/src/main/java/edu/yeditepe/sevenstars/ui/instructor/   @berkaybasyilmaz
+/app/src/main/java/edu/yeditepe/sevenstars/ui/favorites/    @berkaybasyilmaz
+
+# Kişi 3 – Arayüz · Görsel iletişim köprüsü
+/app/src/main/java/edu/yeditepe/sevenstars/ui/theme/        @mirzatceylan-dev
+/app/src/main/java/edu/yeditepe/sevenstars/ui/components/   @mirzatceylan-dev
+/app/src/main/java/edu/yeditepe/sevenstars/ui/navigation/   @mirzatceylan-dev
+/app/src/main/java/edu/yeditepe/sevenstars/ui/auth/         @mirzatceylan-dev
+/app/src/main/java/edu/yeditepe/sevenstars/ui/rate/         @mirzatceylan-dev
+/app/src/main/java/edu/yeditepe/sevenstars/ui/profile/      @mirzatceylan-dev

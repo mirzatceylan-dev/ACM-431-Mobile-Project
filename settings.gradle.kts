@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "ACM431Project"
+rootProject.name = "SevenStars"
 include(":app")
