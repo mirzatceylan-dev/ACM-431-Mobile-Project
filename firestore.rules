@@ -1,0 +1,91 @@
+rules_version = '2';
+
+// 7Stars Firestore güvenlik kuralları (görev 10, Kişi 1). Veri modeli: docs/ARCHITECTURE.md
+// Kurala uymayan her istek varsayılan olarak reddedilir.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // --- Yardımcılar -------------------------------------------------------
+
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    // Yalnızca maili doğrulanmış Yeditepe öğrencisi. Uygulamadaki kontrolün sunucudaki karşılığı.
+    function isVerifiedStudent() {
+      return signedIn()
+        && request.auth.token.email_verified == true
+        && request.auth.token.email.lower().matches('^[^@]+@std[.]yeditepe[.]edu[.]tr$');
+    }
+
+    function isOwner(uid) {
+      return signedIn() && request.auth.uid == uid;
+    }
+
+    // Belgede yalnızca izin verilen alanlar var mı?
+    function onlyHasKeys(allowed) {
+      return request.resource.data.keys().hasOnly(allowed);
+    }
+
+    // --- Katalog: bölüm, ders, hoca, ders–hoca (salt okunur) ----------------
+    // Veriyi Kişi 2'nin aktarma scripti yönetici yetkisiyle (Admin SDK) yazar; Admin SDK kurallara takılmaz.
+
+    match /departments/{id} {
+      allow read: if isVerifiedStudent();
+      allow write: if false;
+    }
+    match /courses/{id} {
+      allow read: if isVerifiedStudent();
+      allow write: if false;
+    }
+    match /instructors/{id} {
+      allow read: if isVerifiedStudent();
+      allow write: if false;
+    }
+    match /offerings/{id} {
+      allow read: if isVerifiedStudent();
+      allow write: if false;
+    }
+
+    // --- Kullanıcı profili --------------------------------------------------
+
+    match /users/{uid} {
+      // Ad ve mail yalnızca sahibine görünür (anonimlik).
+      allow read: if isOwner(uid);
+
+      // Profil, mail doğrulandıktan sonra sayaçlar sıfırla oluşturulur.
+      allow create: if isOwner(uid) && isVerifiedStudent()
+        && onlyHasKeys(['displayName', 'email', 'reviewCount', 'helpfulReceived', 'favoriteCount', 'createdAt'])
+        && request.resource.data.email == request.auth.token.email
+        && request.resource.data.displayName is string
+        && request.resource.data.displayName.size() <= 60
+        && request.resource.data.reviewCount == 0
+        && request.resource.data.helpfulReceived == 0
+        && request.resource.data.favoriteCount == 0
+        && request.resource.data.createdAt == request.time;
+
+      // Kullanıcı yalnızca adını değiştirebilir; sayaçlara dokunamaz.
+      allow update: if isOwner(uid) && isVerifiedStudent()
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['displayName'])
+        && request.resource.data.displayName is string
+        && request.resource.data.displayName.size() <= 60;
+
+      allow delete: if false;
+
+      // Favoriler: yalnızca sahibi okur ve yazar.
+      match /favorites/{favoriteId} {
+        allow read, delete: if isOwner(uid) && isVerifiedStudent();
+        allow create: if isOwner(uid) && isVerifiedStudent()
+          && onlyHasKeys(['type', 'targetId', 'addedAt'])
+          && request.resource.data.type in ['COURSE', 'INSTRUCTOR']
+          && favoriteId == request.resource.data.type + '__' + request.resource.data.targetId
+          && request.resource.data.addedAt == request.time;
+        allow update: if false;
+      }
+    }
+
+    // Değerlendirmeler, faydalı oylar ve raporlar için kurallar, ortalama hesaplama
+    // kararı (Cloud Functions ya da uygulama içi transaction) verildikten sonra eklenecek.
+    // O zamana kadar bu koleksiyonlara erişim kapalıdır.
+  }
+}
