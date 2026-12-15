@@ -1,17 +1,18 @@
 rules_version = '2';
 
-// 7Stars Firestore güvenlik kuralları (görev 10, Kişi 1). Veri modeli: docs/ARCHITECTURE.md
-// Kurala uymayan her istek varsayılan olarak reddedilir.
+// 7Stars Firestore güvenlik kuralları (görev 10, 27; Kişi 1). Veri modeli: docs/ARCHITECTURE.md
+// Ortalamalar uygulama içinden (WriteBatch) güncellenir; bu kurallar her güncellemenin
+// değerlendirmedeki puanlarla birebir tuttuğunu doğrular. Kurala uymayan her istek reddedilir.
 service cloud.firestore {
   match /databases/{database}/documents {
 
-    // --- Yardımcılar -------------------------------------------------------
+    // --- Genel yardımcılar ------------------------------------------------
 
     function signedIn() {
       return request.auth != null;
     }
 
-    // Yalnızca maili doğrulanmış Yeditepe öğrencisi. Uygulamadaki kontrolün sunucudaki karşılığı.
+    // Yalnızca maili doğrulanmış Yeditepe öğrencisi.
     function isVerifiedStudent() {
       return signedIn()
         && request.auth.token.email_verified == true
@@ -22,70 +23,308 @@ service cloud.firestore {
       return signedIn() && request.auth.uid == uid;
     }
 
-    // Belgede yalnızca izin verilen alanlar var mı?
-    function onlyHasKeys(allowed) {
-      return request.resource.data.keys().hasOnly(allowed);
+    function onlyChanged(keys) {
+      return request.resource.data.diff(resource.data).affectedKeys().hasOnly(keys);
     }
 
-    // --- Katalog: bölüm, ders, hoca, ders–hoca (salt okunur) ----------------
-    // Veriyi Kişi 2'nin aktarma scripti yönetici yetkisiyle (Admin SDK) yazar; Admin SDK kurallara takılmaz.
+    function docPath(collection, id) {
+      return /databases/$(database)/documents/$(collection)/$(id);
+    }
+
+    function reviewPath(rid) {
+      return docPath('reviews', rid);
+    }
+
+    function myReviewPath(uid, key) {
+      return /databases/$(database)/documents/users/$(uid)/myReviews/$(key);
+    }
+
+    function offeringKey(r) {
+      return r.courseId + '__' + r.instructorId;
+    }
+
+    // --- Değerlendirme içeriği ------------------------------------------
+
+    function criteria() {
+      return ['SATISFACTION', 'DIFFICULTY', 'WORKLOAD', 'TEACHING', 'GRADING'];
+    }
+
+    function tagNames() {
+      return ['PROJECT', 'MIDTERM', 'FINAL', 'ATTENDANCE_REQUIRED', 'QUIZ'];
+    }
+
+    function validScore(v) {
+      return v is int && v >= 1 && v <= 7;
+    }
+
+    function validScores(s) {
+      return s is map
+        && s.keys().hasOnly(criteria()) && s.keys().hasAll(criteria())
+        && validScore(s.SATISFACTION) && validScore(s.DIFFICULTY) && validScore(s.WORKLOAD)
+        && validScore(s.TEACHING) && validScore(s.GRADING);
+    }
+
+    function validContent(r) {
+      return validScores(r.scores)
+        && r.tags is list && r.tags.hasOnly(tagNames()) && r.tags.toSet().size() == r.tags.size()
+        && (r.comment == null || (r.comment is string && r.comment.size() <= 1000))
+        && r.term is string && r.term.size() > 0 && r.term.size() <= 20;
+    }
+
+    // İstek sahibi bu değerlendirmenin yazarı mı? Yazar bilgisi değerlendirmede değil,
+    // yalnızca sahibinin okuyabildiği users/{uid}/myReviews/{ders__hoca} belgesinde durur (anonimlik).
+    function ownsReview(rid, r) {
+      let p = myReviewPath(request.auth.uid, offeringKey(r));
+      return exists(p) && get(p).data.reviewId == rid;
+    }
+
+    // Ders, hoca ve ders–hoca özetleri bu istekte, bu değerlendirme için güncellendi mi?
+    function summariesTouched(rid, r) {
+      return getAfter(docPath('courses', r.courseId)).data.lastReviewId == rid
+        && getAfter(docPath('courses', r.courseId)).data.updatedAt == request.time
+        && getAfter(docPath('instructors', r.instructorId)).data.lastReviewId == rid
+        && getAfter(docPath('instructors', r.instructorId)).data.updatedAt == request.time
+        && getAfter(docPath('offerings', offeringKey(r))).data.lastReviewId == rid
+        && getAfter(docPath('offerings', offeringKey(r))).data.updatedAt == request.time;
+    }
+
+    // Kullanıcının bir önceki değerlendirmesinden en az 30 sn geçmiş olmalı (görev 27).
+    function cooldownPassed() {
+      let before = get(docPath('users', request.auth.uid)).data;
+      let after = getAfter(docPath('users', request.auth.uid)).data;
+      return after.lastReviewAt == request.time
+        && (!('lastReviewAt' in before) || request.time > before.lastReviewAt + duration.value(30, 's'));
+    }
+
+    // --- Özet (ortalama) doğrulaması --------------------------------------
+
+    function reviewBefore(rid) {
+      return exists(reviewPath(rid)) ? get(reviewPath(rid)).data : null;
+    }
+
+    function reviewAfter(rid) {
+      return existsAfter(reviewPath(rid)) ? getAfter(reviewPath(rid)).data : null;
+    }
+
+    function scoreOf(r, k) {
+      return r == null ? 0 : r.scores.get(k, 0);
+    }
+
+    function hasTag(r, t) {
+      return r != null && t in r.tags;
+    }
+
+    function sumOk(oldR, newR, before, after, k) {
+      return newR.get('sums', {}).get(k, 0)
+        == oldR.get('sums', {}).get(k, 0) + scoreOf(after, k) - scoreOf(before, k);
+    }
+
+    function tagOk(oldT, newT, before, after, t) {
+      return newT.get(t, 0)
+        == oldT.get(t, 0) + (hasTag(after, t) ? 1 : 0) - (hasTag(before, t) ? 1 : 0);
+    }
+
+    // Özetteki değişiklik, lastReviewId değerlendirmesinin önceki ve sonraki hali arasındaki
+    // farka birebir eşit olmalı. belongs: değerlendirme bu belgeye mi ait?
+    function ratingChangeOk(withTags, belongs) {
+      let rid = request.resource.data.lastReviewId;
+      let before = reviewBefore(rid);
+      let after = reviewAfter(rid);
+      let oldR = resource.data.get('rating', {});
+      let newR = request.resource.data.get('rating', {});
+      let oldT = resource.data.get('tagCounts', {});
+      let newT = request.resource.data.get('tagCounts', {});
+      let dCount = (after != null ? 1 : 0) - (before != null ? 1 : 0);
+      return rid is string
+        && belongs
+        && request.resource.data.updatedAt == request.time
+        && onlyChanged(withTags ? ['rating', 'tagCounts', 'lastReviewId', 'updatedAt']
+                                : ['rating', 'lastReviewId', 'updatedAt'])
+        && newR.get('count', 0) == oldR.get('count', 0) + dCount
+        && sumOk(oldR, newR, before, after, 'SATISFACTION')
+        && sumOk(oldR, newR, before, after, 'DIFFICULTY')
+        && sumOk(oldR, newR, before, after, 'WORKLOAD')
+        && sumOk(oldR, newR, before, after, 'TEACHING')
+        && sumOk(oldR, newR, before, after, 'GRADING')
+        && (!withTags || (
+          tagOk(oldT, newT, before, after, 'PROJECT')
+          && tagOk(oldT, newT, before, after, 'MIDTERM')
+          && tagOk(oldT, newT, before, after, 'FINAL')
+          && tagOk(oldT, newT, before, after, 'ATTENDANCE_REQUIRED')
+          && tagOk(oldT, newT, before, after, 'QUIZ')));
+    }
+
+    // İlgili değerlendirme (sonraki hali, silindiyse önceki hali).
+    function affectedReview() {
+      let rid = request.resource.data.lastReviewId;
+      let after = reviewAfter(rid);
+      return after != null ? after : reviewBefore(rid);
+    }
+
+    // --- Katalog: bölüm, ders, hoca, ders–hoca ----------------------------
+    // Katalog verisini Kişi 2'nin aktarma scripti Admin SDK ile yazar (kurallara takılmaz).
+    // Uygulama yalnızca özet alanlarını, bir değerlendirmeyle birlikte değiştirebilir.
 
     match /departments/{id} {
       allow read: if isVerifiedStudent();
       allow write: if false;
     }
-    match /courses/{id} {
+
+    match /courses/{courseId} {
       allow read: if isVerifiedStudent();
-      allow write: if false;
-    }
-    match /instructors/{id} {
-      allow read: if isVerifiedStudent();
-      allow write: if false;
-    }
-    match /offerings/{id} {
-      allow read: if isVerifiedStudent();
-      allow write: if false;
+      allow update: if isVerifiedStudent()
+        && ratingChangeOk(true, affectedReview() != null && affectedReview().courseId == courseId);
+      allow create, delete: if false;
     }
 
-    // --- Kullanıcı profili --------------------------------------------------
+    match /instructors/{instructorId} {
+      allow read: if isVerifiedStudent();
+      allow update: if isVerifiedStudent()
+        && ratingChangeOk(false, affectedReview() != null && affectedReview().instructorId == instructorId);
+      allow create, delete: if false;
+    }
+
+    match /offerings/{offeringId} {
+      allow read: if isVerifiedStudent();
+      allow update: if isVerifiedStudent()
+        && ratingChangeOk(false, affectedReview() != null && offeringKey(affectedReview()) == offeringId);
+      allow create, delete: if false;
+    }
+
+    // --- Değerlendirmeler ------------------------------------------------
+
+    match /reviews/{rid} {
+      // Yayındaki yorumları herkes, kaldırılmış ya da bildirilmiş olanı yalnızca yazarı görür.
+      allow read: if isVerifiedStudent()
+        && (resource.data.status == 'PUBLISHED' || ownsReview(rid, resource.data));
+
+      allow create: if isVerifiedStudent()
+        && request.resource.data.keys().hasOnly(['courseId', 'instructorId', 'term', 'scores', 'tags',
+             'comment', 'helpfulCount', 'reportCount', 'status', 'createdAt'])
+        && request.resource.data.keys().hasAll(['courseId', 'instructorId', 'term', 'scores', 'tags',
+             'comment', 'helpfulCount', 'reportCount', 'status', 'createdAt'])
+        && validContent(request.resource.data)
+        && request.resource.data.helpfulCount == 0
+        && request.resource.data.reportCount == 0
+        && request.resource.data.status == 'PUBLISHED'
+        && request.resource.data.createdAt == request.time
+        // Değerlendirilen ders–hoca ikilisi katalogda olmalı.
+        && exists(docPath('offerings', offeringKey(request.resource.data)))
+        // Yazarlık kaydı aynı istekte oluşturulmalı (ders–hoca başına tek değerlendirme).
+        && getAfter(myReviewPath(request.auth.uid, offeringKey(request.resource.data))).data.reviewId == rid
+        && summariesTouched(rid, request.resource.data)
+        && cooldownPassed();
+
+      // Üç tür güncelleme: yazarın düzenlemesi, faydalı oy, bildirim.
+      allow update: if isVerifiedStudent() && (ownerEdit() || helpfulToggle() || reportAdded());
+
+      allow delete: if isVerifiedStudent()
+        && ownsReview(rid, resource.data)
+        && !existsAfter(myReviewPath(request.auth.uid, offeringKey(resource.data)))
+        && summariesTouched(rid, resource.data);
+
+      function ownerEdit() {
+        return ownsReview(rid, resource.data)
+          && onlyChanged(['term', 'scores', 'tags', 'comment', 'updatedAt'])
+          && validContent(request.resource.data)
+          && request.resource.data.updatedAt == request.time
+          && summariesTouched(rid, resource.data);
+      }
+
+      function helpfulToggle() {
+        let vote = /databases/$(database)/documents/reviews/$(rid)/helpfulVotes/$(request.auth.uid);
+        let had = exists(vote);
+        let has = existsAfter(vote);
+        return onlyChanged(['helpfulCount'])
+          && had != has
+          && request.resource.data.helpfulCount
+               == resource.data.helpfulCount + (has ? 1 : 0) - (had ? 1 : 0);
+      }
+
+      function reportAdded() {
+        let report = docPath('reports', rid + '__' + request.auth.uid);
+        return onlyChanged(['reportCount'])
+          && !exists(report) && existsAfter(report)
+          && request.resource.data.reportCount == resource.data.reportCount + 1;
+      }
+
+      // Faydalı oy: kişi başı tek; kendi yorumuna oy verilemez (görev 30).
+      match /helpfulVotes/{uid} {
+        allow read: if isOwner(uid) && isVerifiedStudent();
+        allow create: if isOwner(uid) && isVerifiedStudent()
+          && request.resource.data.keys().hasOnly(['createdAt'])
+          && request.resource.data.createdAt == request.time
+          && get(reviewPath(rid)).data.status == 'PUBLISHED'
+          && !ownsReview(rid, get(reviewPath(rid)).data)
+          && getAfter(reviewPath(rid)).data.helpfulCount == get(reviewPath(rid)).data.helpfulCount + 1;
+        allow delete: if isOwner(uid) && isVerifiedStudent()
+          && getAfter(reviewPath(rid)).data.helpfulCount == get(reviewPath(rid)).data.helpfulCount - 1;
+        allow update: if false;
+      }
+    }
+
+    // Bildirimler (görev 25): kişi başı yorum başına tek. Okuma ve inceleme yalnızca yönetici
+    // (Firebase Console). 3 bildirim alan yorum uygulamada gizlenir.
+    match /reports/{reportId} {
+      allow create: if isVerifiedStudent()
+        && request.resource.data.keys().hasOnly(['reviewId', 'reason', 'note', 'createdAt'])
+        && reportId == request.resource.data.reviewId + '__' + request.auth.uid
+        && request.resource.data.reason in ['OFFENSIVE', 'PERSONAL', 'SPAM', 'MISLEADING', 'OTHER']
+        && (request.resource.data.note == null
+            || (request.resource.data.note is string && request.resource.data.note.size() <= 500))
+        && request.resource.data.createdAt == request.time
+        && getAfter(reviewPath(request.resource.data.reviewId)).data.reportCount
+             == get(reviewPath(request.resource.data.reviewId)).data.reportCount + 1;
+      allow read, update, delete: if false;
+    }
+
+    // --- Kullanıcılar ----------------------------------------------------
 
     match /users/{uid} {
-      // Ad ve mail yalnızca sahibine görünür (anonimlik).
+      // Ad ve mail yalnızca sahibine görünür.
       allow read: if isOwner(uid);
 
-      // Profil, mail doğrulandıktan sonra sayaçlar sıfırla oluşturulur.
       allow create: if isOwner(uid) && isVerifiedStudent()
-        && onlyHasKeys(['displayName', 'email', 'reviewCount', 'helpfulReceived', 'favoriteCount', 'createdAt'])
+        && request.resource.data.keys().hasOnly(['displayName', 'email', 'createdAt'])
         && request.resource.data.email == request.auth.token.email
         && request.resource.data.displayName is string
         && request.resource.data.displayName.size() <= 60
-        && request.resource.data.reviewCount == 0
-        && request.resource.data.helpfulReceived == 0
-        && request.resource.data.favoriteCount == 0
         && request.resource.data.createdAt == request.time;
 
-      // Kullanıcı yalnızca adını değiştirebilir; sayaçlara dokunamaz.
+      // Ad değiştirilebilir; lastReviewAt yalnızca sunucu saatine ayarlanabilir (bekleme süresi için).
       allow update: if isOwner(uid) && isVerifiedStudent()
-        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['displayName'])
+        && onlyChanged(['displayName', 'lastReviewAt'])
         && request.resource.data.displayName is string
-        && request.resource.data.displayName.size() <= 60;
+        && request.resource.data.displayName.size() <= 60
+        && (!('lastReviewAt' in request.resource.data)
+            || request.resource.data.lastReviewAt == request.time
+            || request.resource.data.lastReviewAt == resource.data.get('lastReviewAt', null));
 
       allow delete: if false;
+
+      // Yazarlık kayıtları: yalnızca sahibi görür; değerlendirmeyle aynı istekte oluşur ve silinir.
+      match /myReviews/{key} {
+        allow read: if isOwner(uid) && isVerifiedStudent();
+        allow create: if isOwner(uid) && isVerifiedStudent()
+          && request.resource.data.keys().hasOnly(['reviewId', 'createdAt'])
+          && request.resource.data.createdAt == request.time
+          && !exists(reviewPath(request.resource.data.reviewId))
+          && offeringKey(getAfter(reviewPath(request.resource.data.reviewId)).data) == key;
+        allow delete: if isOwner(uid) && isVerifiedStudent()
+          && !existsAfter(reviewPath(resource.data.reviewId));
+        allow update: if false;
+      }
 
       // Favoriler: yalnızca sahibi okur ve yazar.
       match /favorites/{favoriteId} {
         allow read, delete: if isOwner(uid) && isVerifiedStudent();
         allow create: if isOwner(uid) && isVerifiedStudent()
-          && onlyHasKeys(['type', 'targetId', 'addedAt'])
+          && request.resource.data.keys().hasOnly(['type', 'targetId', 'addedAt'])
           && request.resource.data.type in ['COURSE', 'INSTRUCTOR']
           && favoriteId == request.resource.data.type + '__' + request.resource.data.targetId
           && request.resource.data.addedAt == request.time;
         allow update: if false;
       }
     }
-
-    // Değerlendirmeler, faydalı oylar ve raporlar için kurallar, ortalama hesaplama
-    // kararı (Cloud Functions ya da uygulama içi transaction) verildikten sonra eklenecek.
-    // O zamana kadar bu koleksiyonlara erişim kapalıdır.
   }
 }

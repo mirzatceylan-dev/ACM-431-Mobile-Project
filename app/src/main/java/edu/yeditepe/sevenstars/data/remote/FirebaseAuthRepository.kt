@@ -105,7 +105,7 @@ class FirebaseAuthRepository @Inject constructor(
     override suspend fun sendPasswordReset(email: String): AppResult<Unit> {
         val normalizedEmail = EmailRules.normalize(email)
         if (!EmailRules.isStudentEmail(normalizedEmail)) return AppResult.Failure(AppError.NOT_STUDENT_EMAIL)
-        return when (val result = firebaseCall { auth.sendPasswordResetEmail(normalizedEmail).await() }) {
+        return when (val result = firebaseCall<Unit> { auth.sendPasswordResetEmail(normalizedEmail).await() }) {
             is AppResult.Success -> result
             // Kayıtlı olmayan mail için de başarılı dönülür: kimin üye olduğu dışarıdan öğrenilemez.
             is AppResult.Failure ->
@@ -117,7 +117,10 @@ class FirebaseAuthRepository @Inject constructor(
         auth.signOut()
     }
 
-    /** users/{uid} profil belgesi yoksa oluşturur. Ad ve mail yalnızca sahibine görünür (kurallar). */
+    /**
+     * users/{uid} profil belgesi yoksa oluşturur. Ad ve mail yalnızca sahibine görünür (kurallar).
+     * Profildeki sayılar belgede tutulmaz; FirestoreUserRepository hesaplar.
+     */
     private suspend fun ensureProfile(user: FirebaseUser) {
         val doc = firestore.collection(USERS).document(user.uid)
         if (doc.get().await().exists()) return
@@ -125,9 +128,6 @@ class FirebaseAuthRepository @Inject constructor(
             mapOf(
                 "displayName" to (user.displayName ?: ""),
                 "email" to (user.email ?: ""),
-                "reviewCount" to 0,
-                "helpfulReceived" to 0,
-                "favoriteCount" to 0,
                 "createdAt" to FieldValue.serverTimestamp(),
             ),
         ).await()
