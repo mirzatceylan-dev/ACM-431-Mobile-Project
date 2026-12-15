@@ -20,6 +20,8 @@ local.properties
 keystore.properties
 serviceAccountKey.json
 .env
+# Repo herkese açık: Firebase yapılandırması ekip içinde ayrıca paylaşılır
+google-services.json
 
 # Python (scripts/)
 __pycache__/
