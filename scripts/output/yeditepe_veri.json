@@ -1,0 +1,7023 @@
+{
+  "meta": {
+    "source": "https://yeditepeders.com",
+    "fetchedAt": "2026-12-15T12:52:36+00:00",
+    "currentTerm": "2026 Güz",
+    "departmentSlugs": [
+      "bilisim-sistemleri-ve-teknolojileri-lisans-programi",
+      "yazilim-gelistirme-lisans-programi",
+      "bilgisayar-muhendisligi-lisans-programi",
+      "gorsel-iletisim-tasarimi-lisans-programi"
+    ],
+    "counts": {
+      "departments": 4,
+      "courses": 68,
+      "instructors": 100,
+      "offerings": 960
+    }
+  },
+  "departments": [
+    {
+      "id": "bilgisayar-muhendisligi-lisans-programi",
+      "name": "Bilgisayar Mühendisliği Lisans Programı",
+      "faculty": "Mühendislik ve Doğa Bilimleri Fakültesi"
+    },
+    {
+      "id": "bilisim-sistemleri-ve-teknolojileri-lisans-programi",
+      "name": "Bilişim Sistemleri ve Teknolojileri Lisans Programı",
+      "faculty": "Bilgisayar ve Bilişim Bilimleri Fakültesi"
+    },
+    {
+      "id": "gorsel-iletisim-tasarimi-lisans-programi",
+      "name": "Görsel İletişim Tasarımı Lisans Programı",
+      "faculty": "İletişim Fakültesi"
+    },
+    {
+      "id": "yazilim-gelistirme-lisans-programi",
+      "name": "Yazılım Geliştirme Lisans Programı",
+      "faculty": "Bilgisayar ve Bilişim Bilimleri Fakültesi"
+    }
+  ],
+  "courses": [
+    {
+      "id": "acm-105",
+      "code": "ACM 105",
+      "nameTr": "Enformatik Yönetimi",
+      "nameEn": "Informatics Management",
+      "credits": 3,
+      "ects": 4,
+      "departmentId": "bilisim-sistemleri-ve-teknolojileri-lisans-programi",
+      "faculty": "Bilgisayar ve Bilişim Bilimleri Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 2
+    },
+    {
+      "id": "acm-111",
+      "code": "ACM 111",
+      "nameTr": "Bilgisayara Giriş ve Bilgi İşleme",
+      "nameEn": "Introduction to Computer and Information Processing",
+      "credits": 3,
+      "ects": 6,
+      "departmentId": "bilisim-sistemleri-ve-teknolojileri-lisans-programi",
+      "faculty": "Bilgisayar ve Bilişim Bilimleri Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 2
+    },
+    {
+      "id": "acm-112",
+      "code": "ACM 112",
+      "nameTr": "Grafik Tasarımına Giriş",
+      "nameEn": "Introduction to Graphics Design",
+      "credits": 3,
+      "ects": 5,
+      "departmentId": "bilisim-sistemleri-ve-teknolojileri-lisans-programi",
+      "faculty": "Bilgisayar ve Bilişim Bilimleri Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 1
+    },
+    {
+      "id": "acm-114",
+      "code": "ACM 114",
+      "nameTr": "Bilgisayar Bilimleri ve Programlamaya Giriş",
+      "nameEn": "Introduction to Computer Science and Programming",
+      "credits": 3,
+      "ects": 6,
+      "departmentId": "bilisim-sistemleri-ve-teknolojileri-lisans-programi",
+      "faculty": "Bilgisayar ve Bilişim Bilimleri Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 3
+    },
+    {
+      "id": "acm-211",
+      "code": "ACM 211",
+      "nameTr": "Veri Yapıları ve Veri Tabanı Uygulamaları",
+      "nameEn": "Data Structures and Database Applications",
+      "credits": 3,
+      "ects": 6,
+      "departmentId": "bilisim-sistemleri-ve-teknolojileri-lisans-programi",
+      "faculty": "Bilgisayar ve Bilişim Bilimleri Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 1
+    },
+    {
+      "id": "acm-212",
+      "code": "ACM 212",
+      "nameTr": "İleri Veri Tabanı Uygulamaları",
+      "nameEn": "Advanced Database Applications",
+      "credits": 3,
+      "ects": 6,
+      "departmentId": "bilisim-sistemleri-ve-teknolojileri-lisans-programi",
+      "faculty": "Bilgisayar ve Bilişim Bilimleri Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 4
+    },
+    {
+      "id": "acm-213",
+      "code": "ACM 213",
+      "nameTr": "Bilgi Analizi ve Sistem Tasarımı",
+      "nameEn": "Information Analysis and System Design",
+      "credits": 3,
+      "ects": 6,
+      "departmentId": "bilisim-sistemleri-ve-teknolojileri-lisans-programi",
+      "faculty": "Bilgisayar ve Bilişim Bilimleri Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 4
+    },
+    {
+      "id": "acm-221",
+      "code": "ACM 221",
+      "nameTr": "Sistem Analizi ve Algoritmalar",
+      "nameEn": "System Analysis and Algorithms",
+      "credits": 3,
+      "ects": 7,
+      "departmentId": "bilisim-sistemleri-ve-teknolojileri-lisans-programi",
+      "faculty": "Bilgisayar ve Bilişim Bilimleri Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 2
+    },
+    {
+      "id": "acm-262",
+      "code": "ACM 262",
+      "nameTr": "Web Tasarımına Giriş",
+      "nameEn": "Introduction to Web Design",
+      "credits": 3,
+      "ects": 5,
+      "departmentId": "bilisim-sistemleri-ve-teknolojileri-lisans-programi",
+      "faculty": "Bilgisayar ve Bilişim Bilimleri Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 3
+    },
+    {
+      "id": "acm-361",
+      "code": "ACM 361",
+      "nameTr": "Ağ Oluşturma I",
+      "nameEn": "Networking I",
+      "credits": 3,
+      "ects": 4,
+      "departmentId": "bilisim-sistemleri-ve-teknolojileri-lisans-programi",
+      "faculty": "Bilgisayar ve Bilişim Bilimleri Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 5
+    },
+    {
+      "id": "acm-363",
+      "code": "ACM 363",
+      "nameTr": "Kablosuz Ağlar ve Mobil İletişim Sistemleri",
+      "nameEn": "Wireless Networks and Mobile Communication Systems",
+      "credits": 3,
+      "ects": 6,
+      "departmentId": "bilisim-sistemleri-ve-teknolojileri-lisans-programi",
+      "faculty": "Bilgisayar ve Bilişim Bilimleri Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 1
+    },
+    {
+      "id": "acm-365",
+      "code": "ACM 365",
+      "nameTr": "İleri Web Tasarımı",
+      "nameEn": "Advanced Web Design",
+      "credits": 3,
+      "ects": 6,
+      "departmentId": "bilisim-sistemleri-ve-teknolojileri-lisans-programi",
+      "faculty": "Bilgisayar ve Bilişim Bilimleri Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 6
+    },
+    {
+      "id": "acm-369",
+      "code": "ACM 369",
+      "nameTr": "İşletim Sistemleri I",
+      "nameEn": "Operating Systems I",
+      "credits": 3,
+      "ects": 6,
+      "departmentId": "bilisim-sistemleri-ve-teknolojileri-lisans-programi",
+      "faculty": "Bilgisayar ve Bilişim Bilimleri Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 3
+    },
+    {
+      "id": "acm-394",
+      "code": "ACM 394",
+      "nameTr": "Staj",
+      "nameEn": "Internship",
+      "credits": 0,
+      "ects": 6,
+      "departmentId": "bilisim-sistemleri-ve-teknolojileri-lisans-programi",
+      "faculty": "Bilgisayar ve Bilişim Bilimleri Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 1
+    },
+    {
+      "id": "acm-411",
+      "code": "ACM 411",
+      "nameTr": "Bilgi Teknolojilerinin Etik ve İnsani Yönü",
+      "nameEn": "Ethical and Human Side of IT",
+      "credits": 3,
+      "ects": 6,
+      "departmentId": "bilisim-sistemleri-ve-teknolojileri-lisans-programi",
+      "faculty": "Bilgisayar ve Bilişim Bilimleri Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 4
+    },
+    {
+      "id": "acm-421",
+      "code": "ACM 421",
+      "nameTr": "Proje Yönetimi",
+      "nameEn": "Project Management",
+      "credits": 3,
+      "ects": 6,
+      "departmentId": "bilisim-sistemleri-ve-teknolojileri-lisans-programi",
+      "faculty": "Bilgisayar ve Bilişim Bilimleri Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 9
+    },
+    {
+      "id": "acm-431",
+      "code": "ACM 431",
+      "nameTr": "Mobil Cihazları Programlama",
+      "nameEn": "Programming Mobile Devices",
+      "credits": 3,
+      "ects": 6,
+      "departmentId": "bilisim-sistemleri-ve-teknolojileri-lisans-programi",
+      "faculty": "Bilgisayar ve Bilişim Bilimleri Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 2
+    },
+    {
+      "id": "acm-432",
+      "code": "ACM 432",
+      "nameTr": "Kurumsal Bilgi Sistemleri",
+      "nameEn": "Enterprise Information Systems",
+      "credits": 3,
+      "ects": 6,
+      "departmentId": "bilisim-sistemleri-ve-teknolojileri-lisans-programi",
+      "faculty": "Bilgisayar ve Bilişim Bilimleri Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 3
+    },
+    {
+      "id": "acm-465",
+      "code": "ACM 465",
+      "nameTr": "Yapay Zeka",
+      "nameEn": "Artificial Intelligence",
+      "credits": 3,
+      "ects": 6,
+      "departmentId": "bilisim-sistemleri-ve-teknolojileri-lisans-programi",
+      "faculty": "Bilgisayar ve Bilişim Bilimleri Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 2
+    },
+    {
+      "id": "acm-472",
+      "code": "ACM 472",
+      "nameTr": "3 Boyutlu Oyun Tasarımı",
+      "nameEn": "3-D Design and Game Programming",
+      "credits": 3,
+      "ects": 6,
+      "departmentId": "bilisim-sistemleri-ve-teknolojileri-lisans-programi",
+      "faculty": "Bilgisayar ve Bilişim Bilimleri Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 3
+    },
+    {
+      "id": "acm-475",
+      "code": "ACM 475",
+      "nameTr": "Bilişim Yönergeleri",
+      "nameEn": "Informatics Regulations",
+      "credits": 3,
+      "ects": 6,
+      "departmentId": "bilisim-sistemleri-ve-teknolojileri-lisans-programi",
+      "faculty": "Bilgisayar ve Bilişim Bilimleri Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 2
+    },
+    {
+      "id": "acm-476",
+      "code": "ACM 476",
+      "nameTr": "Veri Madenciliği",
+      "nameEn": "Data Mining",
+      "credits": 3,
+      "ects": 6,
+      "departmentId": "bilisim-sistemleri-ve-teknolojileri-lisans-programi",
+      "faculty": "Bilgisayar ve Bilişim Bilimleri Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 1
+    },
+    {
+      "id": "acm-480",
+      "code": "ACM 480",
+      "nameTr": "Türk Telekom AssisTT ile Dijital Çağda Bilişim Teknolojileri Yönetimi",
+      "nameEn": "Information Technology Management in the Digital Age with Turk Telekom AssisTT",
+      "credits": 3,
+      "ects": 6,
+      "departmentId": "bilisim-sistemleri-ve-teknolojileri-lisans-programi",
+      "faculty": "Bilgisayar ve Bilişim Bilimleri Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 1
+    },
+    {
+      "id": "acm-498",
+      "code": "ACM 498",
+      "nameTr": "Bitirme Projesi",
+      "nameEn": "Graduation Project",
+      "credits": 3,
+      "ects": 8,
+      "departmentId": "bilisim-sistemleri-ve-teknolojileri-lisans-programi",
+      "faculty": "Bilgisayar ve Bilişim Bilimleri Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 4
+    },
+    {
+      "id": "comp-101",
+      "code": "COMP 101",
+      "nameTr": "Temel Bilgi Teknolojileri",
+      "nameEn": "Basic Information Technologies",
+      "credits": 3,
+      "ects": 4,
+      "departmentId": "yazilim-gelistirme-lisans-programi",
+      "faculty": "Bilgisayar ve Bilişim Bilimleri Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 2
+    },
+    {
+      "id": "comp-301",
+      "code": "COMP 301",
+      "nameTr": "Yazılım Mimarisi ve Araçları",
+      "nameEn": "Software Architecture and Tools",
+      "credits": 3,
+      "ects": 6,
+      "departmentId": "yazilim-gelistirme-lisans-programi",
+      "faculty": "Bilgisayar ve Bilişim Bilimleri Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 2
+    },
+    {
+      "id": "comp-303",
+      "code": "COMP 303",
+      "nameTr": "İleri Python Programlaması",
+      "nameEn": "Advance Python Programming",
+      "credits": 3,
+      "ects": 5,
+      "departmentId": "yazilim-gelistirme-lisans-programi",
+      "faculty": "Bilgisayar ve Bilişim Bilimleri Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 2
+    },
+    {
+      "id": "comp-390",
+      "code": "COMP 390",
+      "nameTr": "Staj",
+      "nameEn": "Internship",
+      "credits": 0,
+      "ects": 5,
+      "departmentId": "yazilim-gelistirme-lisans-programi",
+      "faculty": "Bilgisayar ve Bilişim Bilimleri Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 1
+    },
+    {
+      "id": "comp-498",
+      "code": "COMP 498",
+      "nameTr": "Bitirme Projesi",
+      "nameEn": "Graduation Project",
+      "credits": 3,
+      "ects": 8,
+      "departmentId": "yazilim-gelistirme-lisans-programi",
+      "faculty": "Bilgisayar ve Bilişim Bilimleri Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 5
+    },
+    {
+      "id": "cse-101",
+      "code": "CSE 101",
+      "nameTr": "Bilgisayar Mühendisliği Kavramları ve Algoritmalar",
+      "nameEn": "Computer Engineering Concepts and Algorithms",
+      "credits": 4,
+      "ects": 7,
+      "departmentId": "bilgisayar-muhendisligi-lisans-programi",
+      "faculty": "Mühendislik ve Doğa Bilimleri Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 2
+    },
+    {
+      "id": "cse-114",
+      "code": "CSE 114",
+      "nameTr": "Bilgisayar Programlamanın Temelleri",
+      "nameEn": "Fundamentals Of Computer Programming",
+      "credits": 5,
+      "ects": 6,
+      "departmentId": "bilgisayar-muhendisligi-lisans-programi",
+      "faculty": "Mühendislik ve Doğa Bilimleri Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 2
+    },
+    {
+      "id": "cse-211",
+      "code": "CSE 211",
+      "nameTr": "Veri Yapıları",
+      "nameEn": "Data Structures",
+      "credits": 4,
+      "ects": 6,
+      "departmentId": "bilgisayar-muhendisligi-lisans-programi",
+      "faculty": "Mühendislik ve Doğa Bilimleri Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 2
+    },
+    {
+      "id": "cse-212",
+      "code": "CSE 212",
+      "nameTr": "Yazılım Geliştirme Metodolojileri",
+      "nameEn": "Software Development Methodologies",
+      "credits": 3,
+      "ects": 5,
+      "departmentId": "bilgisayar-muhendisligi-lisans-programi",
+      "faculty": "Mühendislik ve Doğa Bilimleri Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 2
+    },
+    {
+      "id": "cse-221",
+      "code": "CSE 221",
+      "nameTr": "Mantık Tasarımının İlkeleri",
+      "nameEn": "Principles of Logic Design",
+      "credits": 4,
+      "ects": 6,
+      "departmentId": "bilgisayar-muhendisligi-lisans-programi",
+      "faculty": "Mühendislik ve Doğa Bilimleri Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 3
+    },
+    {
+      "id": "cse-224",
+      "code": "CSE 224",
+      "nameTr": "Sayısal Sistemlere Giriş",
+      "nameEn": "Introduction to Digital Systems",
+      "credits": 4,
+      "ects": 6,
+      "departmentId": "bilgisayar-muhendisligi-lisans-programi",
+      "faculty": "Mühendislik ve Doğa Bilimleri Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 1
+    },
+    {
+      "id": "cse-232",
+      "code": "CSE 232",
+      "nameTr": "Sistem Programlama",
+      "nameEn": "Systems Programming",
+      "credits": 3,
+      "ects": 6,
+      "departmentId": "bilgisayar-muhendisligi-lisans-programi",
+      "faculty": "Mühendislik ve Doğa Bilimleri Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 2
+    },
+    {
+      "id": "cse-311",
+      "code": "CSE 311",
+      "nameTr": "Algoritma Analizi",
+      "nameEn": "Analysis Of Algorithms",
+      "credits": 4,
+      "ects": 6,
+      "departmentId": "bilgisayar-muhendisligi-lisans-programi",
+      "faculty": "Mühendislik ve Doğa Bilimleri Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 1
+    },
+    {
+      "id": "cse-323",
+      "code": "CSE 323",
+      "nameTr": "Bilgisayar Organizasyonu",
+      "nameEn": "Computer Organization",
+      "credits": 3,
+      "ects": 6,
+      "departmentId": "bilgisayar-muhendisligi-lisans-programi",
+      "faculty": "Mühendislik ve Doğa Bilimleri Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 1
+    },
+    {
+      "id": "cse-331",
+      "code": "CSE 331",
+      "nameTr": "İşletim Sistemleri Tasarımı",
+      "nameEn": "Operating Systems Design",
+      "credits": 4,
+      "ects": 6,
+      "departmentId": "bilgisayar-muhendisligi-lisans-programi",
+      "faculty": "Mühendislik ve Doğa Bilimleri Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 2
+    },
+    {
+      "id": "cse-341",
+      "code": "CSE 341",
+      "nameTr": "Kütük Organizasyonu",
+      "nameEn": "File Organization",
+      "credits": 3,
+      "ects": 5,
+      "departmentId": "bilgisayar-muhendisligi-lisans-programi",
+      "faculty": "Mühendislik ve Doğa Bilimleri Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 3
+    },
+    {
+      "id": "cse-351",
+      "code": "CSE 351",
+      "nameTr": "Programlama Dilleri",
+      "nameEn": "Programming Languages",
+      "credits": 3,
+      "ects": 6,
+      "departmentId": "bilgisayar-muhendisligi-lisans-programi",
+      "faculty": "Mühendislik ve Doğa Bilimleri Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 2
+    },
+    {
+      "id": "cse-400",
+      "code": "CSE 400",
+      "nameTr": "Yaz Stajı",
+      "nameEn": "Summer Practice",
+      "credits": 0,
+      "ects": 5,
+      "departmentId": "bilgisayar-muhendisligi-lisans-programi",
+      "faculty": "Mühendislik ve Doğa Bilimleri Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 1
+    },
+    {
+      "id": "cse-447",
+      "code": "CSE 447",
+      "nameTr": "Yazılım Mimarisi",
+      "nameEn": "Software Architecture",
+      "credits": 3,
+      "ects": 5,
+      "departmentId": "bilgisayar-muhendisligi-lisans-programi",
+      "faculty": "Mühendislik ve Doğa Bilimleri Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 1
+    },
+    {
+      "id": "cse-457",
+      "code": "CSE 457",
+      "nameTr": "Derleyici Tasarımı",
+      "nameEn": "Compiler Design",
+      "credits": 3,
+      "ects": 5,
+      "departmentId": "bilgisayar-muhendisligi-lisans-programi",
+      "faculty": "Mühendislik ve Doğa Bilimleri Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 1
+    },
+    {
+      "id": "cse-462",
+      "code": "CSE 462",
+      "nameTr": "Yapay Zekaya Giriş",
+      "nameEn": "Introduction to Artificial Intelligence",
+      "credits": 3,
+      "ects": 5,
+      "departmentId": "bilgisayar-muhendisligi-lisans-programi",
+      "faculty": "Mühendislik ve Doğa Bilimleri Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 1
+    },
+    {
+      "id": "cse-464",
+      "code": "CSE 464",
+      "nameTr": "Veri Bilimi ve Büyük Veri Analizine Giriş",
+      "nameEn": "Introduction to Data Science and Big Data Analytics",
+      "credits": 3,
+      "ects": 5,
+      "departmentId": "bilgisayar-muhendisligi-lisans-programi",
+      "faculty": "Mühendislik ve Doğa Bilimleri Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 2
+    },
+    {
+      "id": "cse-471",
+      "code": "CSE 471",
+      "nameTr": "Veri İletişimi ve Bilgisayar Ağları",
+      "nameEn": "Data Communications & Computer Networks",
+      "credits": 4,
+      "ects": 6,
+      "departmentId": "bilgisayar-muhendisligi-lisans-programi",
+      "faculty": "Mühendislik ve Doğa Bilimleri Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 3
+    },
+    {
+      "id": "cse-476",
+      "code": "CSE 476",
+      "nameTr": "Mobil Uygulama Geliştirme",
+      "nameEn": "Mobile Application Development",
+      "credits": 3,
+      "ects": 5,
+      "departmentId": "bilgisayar-muhendisligi-lisans-programi",
+      "faculty": "Mühendislik ve Doğa Bilimleri Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 1
+    },
+    {
+      "id": "cse-492",
+      "code": "CSE 492",
+      "nameTr": "Mühendislik Projesi",
+      "nameEn": "Engineering Project",
+      "credits": 3,
+      "ects": 10,
+      "departmentId": "bilgisayar-muhendisligi-lisans-programi",
+      "faculty": "Mühendislik ve Doğa Bilimleri Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 12
+    },
+    {
+      "id": "vcd-111",
+      "code": "VCD 111",
+      "nameTr": "Temel Çizim",
+      "nameEn": "Basic Drawing",
+      "credits": 3,
+      "ects": 6,
+      "departmentId": "gorsel-iletisim-tasarimi-lisans-programi",
+      "faculty": "İletişim Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 1
+    },
+    {
+      "id": "vcd-171",
+      "code": "VCD 171",
+      "nameTr": "Tasarımın Temelleri",
+      "nameEn": "Design Fundamentals",
+      "credits": 3,
+      "ects": 5,
+      "departmentId": "gorsel-iletisim-tasarimi-lisans-programi",
+      "faculty": "İletişim Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 1
+    },
+    {
+      "id": "vcd-172",
+      "code": "VCD 172",
+      "nameTr": "Dijital Tasarım",
+      "nameEn": "Digital Design",
+      "credits": 3,
+      "ects": 7,
+      "departmentId": "gorsel-iletisim-tasarimi-lisans-programi",
+      "faculty": "İletişim Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 1
+    },
+    {
+      "id": "vcd-210",
+      "code": "VCD 210",
+      "nameTr": "Güncel Sanat Konseptleri",
+      "nameEn": "Contemporary Art Concepts",
+      "credits": 3,
+      "ects": 5,
+      "departmentId": "gorsel-iletisim-tasarimi-lisans-programi",
+      "faculty": "İletişim Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 1
+    },
+    {
+      "id": "vcd-258",
+      "code": "VCD 258",
+      "nameTr": "Görsel Öyküleme Atölyesi",
+      "nameEn": "Visual Storytelling Workshop",
+      "credits": 3,
+      "ects": 5,
+      "departmentId": "gorsel-iletisim-tasarimi-lisans-programi",
+      "faculty": "İletişim Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 1
+    },
+    {
+      "id": "vcd-271",
+      "code": "VCD 271",
+      "nameTr": "Sanal Ortamda Modelleme",
+      "nameEn": "Modeling in Virtual Environments",
+      "credits": 3,
+      "ects": 6,
+      "departmentId": "gorsel-iletisim-tasarimi-lisans-programi",
+      "faculty": "İletişim Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 2
+    },
+    {
+      "id": "vcd-272",
+      "code": "VCD 272",
+      "nameTr": "Hareket Tasarımında 3 Boyut",
+      "nameEn": "Motion Design in 3D",
+      "credits": 3,
+      "ects": 7,
+      "departmentId": "gorsel-iletisim-tasarimi-lisans-programi",
+      "faculty": "İletişim Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 1
+    },
+    {
+      "id": "vcd-273",
+      "code": "VCD 273",
+      "nameTr": "Dijital Tasarım ve İllüstrasyon",
+      "nameEn": "Digital Design and Illustration",
+      "credits": 3,
+      "ects": 7,
+      "departmentId": "gorsel-iletisim-tasarimi-lisans-programi",
+      "faculty": "İletişim Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 2
+    },
+    {
+      "id": "vcd-311",
+      "code": "VCD 311",
+      "nameTr": "Dijital Videoya Giriş",
+      "nameEn": "Introduction to Digital Video",
+      "credits": 3,
+      "ects": 6,
+      "departmentId": "gorsel-iletisim-tasarimi-lisans-programi",
+      "faculty": "İletişim Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 2
+    },
+    {
+      "id": "vcd-321",
+      "code": "VCD 321",
+      "nameTr": "Tasarımda Kültürel İmgeler",
+      "nameEn": "Cultural Icons in Design",
+      "credits": 3,
+      "ects": 3,
+      "departmentId": "gorsel-iletisim-tasarimi-lisans-programi",
+      "faculty": "İletişim Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 2
+    },
+    {
+      "id": "vcd-370",
+      "code": "VCD 370",
+      "nameTr": "Yaratıcı Marka Tasarımı",
+      "nameEn": "Creative Brand Design",
+      "credits": 3,
+      "ects": 5,
+      "departmentId": "gorsel-iletisim-tasarimi-lisans-programi",
+      "faculty": "İletişim Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 1
+    },
+    {
+      "id": "vcd-371",
+      "code": "VCD 371",
+      "nameTr": "Oyun Tasarımına Giriş",
+      "nameEn": "Introduction to Game Design",
+      "credits": 3,
+      "ects": 5,
+      "departmentId": "gorsel-iletisim-tasarimi-lisans-programi",
+      "faculty": "İletişim Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 2
+    },
+    {
+      "id": "vcd-373",
+      "code": "VCD 373",
+      "nameTr": "Görüntü Oluşturmada Uzamsal Tasarım",
+      "nameEn": "Spatial Desing Rendering",
+      "credits": 3,
+      "ects": 5,
+      "departmentId": "gorsel-iletisim-tasarimi-lisans-programi",
+      "faculty": "İletişim Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 2
+    },
+    {
+      "id": "vcd-400",
+      "code": "VCD 400",
+      "nameTr": "Disiplinlerarası İletişim Tasarımı Uygulamaları",
+      "nameEn": "Interdisciplinary Communication Design Practices",
+      "credits": 3,
+      "ects": 10,
+      "departmentId": "gorsel-iletisim-tasarimi-lisans-programi",
+      "faculty": "İletişim Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 1
+    },
+    {
+      "id": "vcd-421",
+      "code": "VCD 421",
+      "nameTr": "Tasarıma Semiyotik Yaklaşımlar",
+      "nameEn": "Semiotic Approaches to Design",
+      "credits": 3,
+      "ects": 5,
+      "departmentId": "gorsel-iletisim-tasarimi-lisans-programi",
+      "faculty": "İletişim Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 1
+    },
+    {
+      "id": "vcd-470",
+      "code": "VCD 470",
+      "nameTr": "Oyunda Sanat Yönetimi",
+      "nameEn": "Art Direction in Games",
+      "credits": 3,
+      "ects": 10,
+      "departmentId": "gorsel-iletisim-tasarimi-lisans-programi",
+      "faculty": "İletişim Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 1
+    },
+    {
+      "id": "vcd-471",
+      "code": "VCD 471",
+      "nameTr": "Etkileşimli Tasarım Stüdyosu",
+      "nameEn": "Interactive Design Studio",
+      "credits": 3,
+      "ects": 6,
+      "departmentId": "gorsel-iletisim-tasarimi-lisans-programi",
+      "faculty": "İletişim Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 2
+    },
+    {
+      "id": "vcd-474",
+      "code": "VCD 474",
+      "nameTr": "Oyun Tasarımı Atölyesi",
+      "nameEn": "Game Design Workshop",
+      "credits": 3,
+      "ects": 10,
+      "departmentId": "gorsel-iletisim-tasarimi-lisans-programi",
+      "faculty": "İletişim Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 1
+    },
+    {
+      "id": "vcd-492",
+      "code": "VCD 492",
+      "nameTr": "Mezuniyet Projesi",
+      "nameEn": "Graduation Project",
+      "credits": 4,
+      "ects": 8,
+      "departmentId": "gorsel-iletisim-tasarimi-lisans-programi",
+      "faculty": "İletişim Fakültesi",
+      "openThisTerm": true,
+      "sectionCountThisTerm": 4
+    }
+  ],
+  "instructors": [
+    {
+      "id": "ahmet-cagri-yilmaz",
+      "name": "Ahmet Çağrı YILMAZ"
+    },
+    {
+      "id": "ali-cihan-keles",
+      "name": "Ali Cihan KELEŞ"
+    },
+    {
+      "id": "ali-utkan-ulucay",
+      "name": "Ali Utkan ULUÇAY"
+    },
+    {
+      "id": "askin-demirag",
+      "name": "Aşkın DEMİRAĞ"
+    },
+    {
+      "id": "asli-birol",
+      "name": "Aslı BİROL"
+    },
+    {
+      "id": "avadis-simon-hacinliyan",
+      "name": "Avadis Simon HACINLIYAN"
+    },
+    {
+      "id": "ayse-basar",
+      "name": "Ayşe BAŞAR"
+    },
+    {
+      "id": "ayse-ruhan-ikeda",
+      "name": "Ayşe Ruhan İKEDA"
+    },
+    {
+      "id": "aziz-tuter",
+      "name": "Aziz TÜTER"
+    },
+    {
+      "id": "baris-buyuktanir",
+      "name": "Barış BÜYÜKTANIR"
+    },
+    {
+      "id": "batuhan-kocaoglu",
+      "name": "Batuhan KOCAOĞLU"
+    },
+    {
+      "id": "bekir-tevfik-akgun",
+      "name": "Bekir Tevfik AKGÜN"
+    },
+    {
+      "id": "berc-deruni",
+      "name": "Berç DERUNİ"
+    },
+    {
+      "id": "betul-arslan",
+      "name": "Betül ARSLAN"
+    },
+    {
+      "id": "bulent-arslan",
+      "name": "Bülent ARSLAN"
+    },
+    {
+      "id": "cagla-ozen",
+      "name": "Çağla ÖZEN"
+    },
+    {
+      "id": "canan-yildirim-demirkiran",
+      "name": "Canan YILDIRIM DEMİRKIRAN"
+    },
+    {
+      "id": "celalettin-munip-ober",
+      "name": "Celalettin Münip ÖBER"
+    },
+    {
+      "id": "cem-unsalan",
+      "name": "Cem ÜNSALAN"
+    },
+    {
+      "id": "devrim-kartal",
+      "name": "Devrim KARTAL"
+    },
+    {
+      "id": "didem-topal",
+      "name": "Didem TOPAL"
+    },
+    {
+      "id": "dionysis-goularas",
+      "name": "Dıonysıs GOULARAS"
+    },
+    {
+      "id": "eda-telli",
+      "name": "Eda TELLİ"
+    },
+    {
+      "id": "ekin-sonmez",
+      "name": "Ekin SÖNMEZ"
+    },
+    {
+      "id": "elcin-nur-demirkol-ozturk",
+      "name": "Elçin Nur DEMİRKOL ÖZTÜRK"
+    },
+    {
+      "id": "elif-kartal",
+      "name": "Elif KARTAL"
+    },
+    {
+      "id": "emin-erkan-korkmaz",
+      "name": "Emin Erkan KORKMAZ"
+    },
+    {
+      "id": "emre-emrem",
+      "name": "Emre EMREM"
+    },
+    {
+      "id": "emre-zengineken",
+      "name": "Emre ZENGİNEKEN"
+    },
+    {
+      "id": "engin-kandiran",
+      "name": "Engin KANDIRAN"
+    },
+    {
+      "id": "ergun-eray-akkaya",
+      "name": "Ergun Eray AKKAYA"
+    },
+    {
+      "id": "erhan-tumsa",
+      "name": "Erhan TÜMSA"
+    },
+    {
+      "id": "esin-onbasioglu",
+      "name": "Esin ONBAŞIOĞLU"
+    },
+    {
+      "id": "fazli-yildirim",
+      "name": "Fazlı YILDIRIM"
+    },
+    {
+      "id": "funda-yildirim-cengiz",
+      "name": "Funda YILDIRIM CENGİZ"
+    },
+    {
+      "id": "gizem-boyacioglu",
+      "name": "Gizem BOYACIOĞLU"
+    },
+    {
+      "id": "gizem-terci",
+      "name": "Gizem TERCİ"
+    },
+    {
+      "id": "gokhan-aydin",
+      "name": "Gökhan AYDIN"
+    },
+    {
+      "id": "gul-bakan",
+      "name": "Gül BAKAN"
+    },
+    {
+      "id": "gulsah-gokhan-gokcek",
+      "name": "Gülşah GÖKHAN GÖKÇEK"
+    },
+    {
+      "id": "gurhan-kucuk",
+      "name": "Gürhan KÜÇÜK"
+    },
+    {
+      "id": "haci-ahmet-yildirim",
+      "name": "Hacı Ahmet YILDIRIM"
+    },
+    {
+      "id": "hale-yalcin",
+      "name": "Hale YALÇIN"
+    },
+    {
+      "id": "handan-kulan",
+      "name": "Handan KULAN"
+    },
+    {
+      "id": "ibrahim-cem-boluktas",
+      "name": "İbrahim Cem BÖLÜKTAŞ"
+    },
+    {
+      "id": "irem-tekin-yucesoy",
+      "name": "İrem TEKİN YÜCESOY"
+    },
+    {
+      "id": "izzet-gokhan-erten",
+      "name": "İzzet Gökhan ERTEN"
+    },
+    {
+      "id": "kadir-gokhan-gurbuz",
+      "name": "Kadir Gökhan GÜRBÜZ"
+    },
+    {
+      "id": "kemal-cagri-serdaroglu",
+      "name": "Kemal Çağrı SERDAROĞLU"
+    },
+    {
+      "id": "kerime-arzu-baloglu",
+      "name": "Kerime Arzu BALOĞLU"
+    },
+    {
+      "id": "leman-turkoglu",
+      "name": "Leman TÜRKOĞLU"
+    },
+    {
+      "id": "mahmud-rasih-celenlioglu",
+      "name": "Mahmud Rasih ÇELENLİOĞLU"
+    },
+    {
+      "id": "mahmut-bagci",
+      "name": "Mahmut BAĞCI"
+    },
+    {
+      "id": "mahmut-yucel-turel",
+      "name": "Mahmut Yücel TÜREL"
+    },
+    {
+      "id": "manu-dube",
+      "name": "Manu DUBE"
+    },
+    {
+      "id": "mehmet-kemal-oz",
+      "name": "Mehmet Kemal ÖZ"
+    },
+    {
+      "id": "mehmet-kemalettin-torun",
+      "name": "Mehmet Kemalettin TORUN"
+    },
+    {
+      "id": "melis-ulusoy-ayan",
+      "name": "Melis ULUSOY AYAN"
+    },
+    {
+      "id": "mert-ozkaya",
+      "name": "Mert ÖZKAYA"
+    },
+    {
+      "id": "merve-arkunlar-gurel",
+      "name": "Merve ARKUNLAR GÜREL"
+    },
+    {
+      "id": "merve-caskurlu",
+      "name": "Merve ÇAŞKURLU"
+    },
+    {
+      "id": "mete-sezgin",
+      "name": "Mete SEZGİN"
+    },
+    {
+      "id": "mustafa-asim-kazancigil",
+      "name": "Mustafa Asım KAZANCIGİL"
+    },
+    {
+      "id": "mustafa-bulent-mutluoglu",
+      "name": "Mustafa Bülent MUTLUOĞLU"
+    },
+    {
+      "id": "mustafa-celik",
+      "name": "Mustafa ÇELİK"
+    },
+    {
+      "id": "nebi-cihan-cankaya",
+      "name": "Nebi Cihan ÇANKAYA"
+    },
+    {
+      "id": "necmi-yalcin",
+      "name": "Necmi YALÇIN"
+    },
+    {
+      "id": "neda-ucer",
+      "name": "Neda ÜÇER"
+    },
+    {
+      "id": "nehir-dagli",
+      "name": "Nehir DAĞLI"
+    },
+    {
+      "id": "nevin-irem-gurbuzer-gormez",
+      "name": "Nevin İrem GÜRBÜZER GÖRMEZ"
+    },
+    {
+      "id": "nihal-coskun",
+      "name": "Nihal COŞKUN"
+    },
+    {
+      "id": "nurullah-huseyin-sekerciler",
+      "name": "Nurullah Hüseyin ŞEKERCİLER"
+    },
+    {
+      "id": "onur-demir",
+      "name": "Onur DEMİR"
+    },
+    {
+      "id": "onur-ozcan",
+      "name": "Onur ÖZCAN"
+    },
+    {
+      "id": "osman-haluk-bingol",
+      "name": "Osman Haluk BİNGÖL"
+    },
+    {
+      "id": "ozgur-can-aydin",
+      "name": "Özgür Can AYDIN"
+    },
+    {
+      "id": "ozhan-tingoy",
+      "name": "Özhan TİNGÖY"
+    },
+    {
+      "id": "sahure-gonca-telli",
+      "name": "Sahure Gonca TELLİ"
+    },
+    {
+      "id": "sait-erkovan",
+      "name": "Sait ERKOVAN"
+    },
+    {
+      "id": "samet-culha",
+      "name": "Samet ÇULHA"
+    },
+    {
+      "id": "sebnem-baydere",
+      "name": "Şebnem BAYDERE"
+    },
+    {
+      "id": "serif-acar-beykoz",
+      "name": "Şerif Acar BEYKOZ"
+    },
+    {
+      "id": "seza-dursun",
+      "name": "Seza DURSUN"
+    },
+    {
+      "id": "sezer-goren-ugurdag",
+      "name": "Sezer GÖREN UĞURDAĞ"
+    },
+    {
+      "id": "siddika-sevil-corekci",
+      "name": "Sıddıka Sevil ÇÖREKÇİ"
+    },
+    {
+      "id": "soner-sevinc",
+      "name": "Soner SEVİNÇ"
+    },
+    {
+      "id": "suha-bayraktar",
+      "name": "Suha BAYRAKTAR"
+    },
+    {
+      "id": "suleyman-ercan-tekin",
+      "name": "Süleyman Ercan TEKİN"
+    },
+    {
+      "id": "tacha-serif",
+      "name": "Tacha SERIF"
+    },
+    {
+      "id": "tufan-ekin",
+      "name": "Tufan EKİN"
+    },
+    {
+      "id": "tuna-oktay",
+      "name": "Tuna OKTAY"
+    },
+    {
+      "id": "ugur-tevfik-kaplancali",
+      "name": "Uğur Tevfik KAPLANCALI"
+    },
+    {
+      "id": "yagmur-baran",
+      "name": "Yağmur BARAN"
+    },
+    {
+      "id": "yasemin-ulgen-muluk",
+      "name": "Yasemin ÜLGEN MULUK"
+    },
+    {
+      "id": "yasin-kirelli",
+      "name": "Yasin KIRELLİ"
+    },
+    {
+      "id": "yusuf-sever",
+      "name": "Yusuf SEVER"
+    },
+    {
+      "id": "zafer-demirkol",
+      "name": "Zafer DEMİRKOL"
+    },
+    {
+      "id": "zafer-erdinc-akin",
+      "name": "Zafer Erdinç AKIN"
+    },
+    {
+      "id": "zarife-gonca-gulser",
+      "name": "Zarife Gonca GÜLSER"
+    },
+    {
+      "id": "zuber-dogan",
+      "name": "Züber DOĞAN"
+    }
+  ],
+  "offerings": [
+    {
+      "courseId": "acm-105",
+      "instructorId": "ugur-tevfik-kaplancali",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-105",
+      "instructorId": "ugur-tevfik-kaplancali",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-105",
+      "instructorId": "sahure-gonca-telli",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-105",
+      "instructorId": "leman-turkoglu",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-105",
+      "instructorId": "eda-telli",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-105",
+      "instructorId": "sahure-gonca-telli",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-105",
+      "instructorId": "melis-ulusoy-ayan",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "acm-111",
+      "instructorId": "asli-birol",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-111",
+      "instructorId": "devrim-kartal",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-111",
+      "instructorId": "hale-yalcin",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-111",
+      "instructorId": "mehmet-kemal-oz",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-111",
+      "instructorId": "mustafa-asim-kazancigil",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-111",
+      "instructorId": "samet-culha",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-111",
+      "instructorId": "yusuf-sever",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-111",
+      "instructorId": "asli-birol",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-111",
+      "instructorId": "hale-yalcin",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-111",
+      "instructorId": "berc-deruni",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-111",
+      "instructorId": "devrim-kartal",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-111",
+      "instructorId": "elcin-nur-demirkol-ozturk",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-111",
+      "instructorId": "hale-yalcin",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-111",
+      "instructorId": "mustafa-celik",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-111",
+      "instructorId": "suleyman-ercan-tekin",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-111",
+      "instructorId": "ugur-tevfik-kaplancali",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-111",
+      "instructorId": "hale-yalcin",
+      "term": "2022 Yaz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-111",
+      "instructorId": "asli-birol",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-111",
+      "instructorId": "elcin-nur-demirkol-ozturk",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-111",
+      "instructorId": "hale-yalcin",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-111",
+      "instructorId": "mustafa-celik",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-111",
+      "instructorId": "hale-yalcin",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-111",
+      "instructorId": "mahmud-rasih-celenlioglu",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-111",
+      "instructorId": "mehmet-kemalettin-torun",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-111",
+      "instructorId": "mustafa-celik",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-111",
+      "instructorId": "hale-yalcin",
+      "term": "2023 Yaz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-111",
+      "instructorId": "hale-yalcin",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-111",
+      "instructorId": "mustafa-celik",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-111",
+      "instructorId": "hale-yalcin",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-111",
+      "instructorId": "mehmet-kemalettin-torun",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-111",
+      "instructorId": "mustafa-celik",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-111",
+      "instructorId": "hale-yalcin",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-111",
+      "instructorId": "mustafa-celik",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-111",
+      "instructorId": "hale-yalcin",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-111",
+      "instructorId": "mehmet-kemalettin-torun",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-111",
+      "instructorId": "mustafa-celik",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-111",
+      "instructorId": "hale-yalcin",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-111",
+      "instructorId": "mehmet-kemalettin-torun",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-111",
+      "instructorId": "mustafa-celik",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-111",
+      "instructorId": "hale-yalcin",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "acm-112",
+      "instructorId": "zafer-erdinc-akin",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-112",
+      "instructorId": "zafer-erdinc-akin",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-112",
+      "instructorId": "siddika-sevil-corekci",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-112",
+      "instructorId": "zafer-erdinc-akin",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-112",
+      "instructorId": "zafer-erdinc-akin",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-112",
+      "instructorId": "zafer-erdinc-akin",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-112",
+      "instructorId": "zafer-erdinc-akin",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "acm-114",
+      "instructorId": "ali-cihan-keles",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-114",
+      "instructorId": "tufan-ekin",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-114",
+      "instructorId": "zafer-demirkol",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-114",
+      "instructorId": "serif-acar-beykoz",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-114",
+      "instructorId": "tufan-ekin",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-114",
+      "instructorId": "ali-cihan-keles",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-114",
+      "instructorId": "serif-acar-beykoz",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-114",
+      "instructorId": "tufan-ekin",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-114",
+      "instructorId": "sait-erkovan",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-114",
+      "instructorId": "mehmet-kemalettin-torun",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-114",
+      "instructorId": "serif-acar-beykoz",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-114",
+      "instructorId": "mehmet-kemalettin-torun",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-114",
+      "instructorId": "serif-acar-beykoz",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-114",
+      "instructorId": "aziz-tuter",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-114",
+      "instructorId": "mehmet-kemalettin-torun",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-114",
+      "instructorId": "aziz-tuter",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-114",
+      "instructorId": "mehmet-kemalettin-torun",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-114",
+      "instructorId": "aziz-tuter",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "acm-211",
+      "instructorId": "cagla-ozen",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-211",
+      "instructorId": "erhan-tumsa",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-211",
+      "instructorId": "mahmut-bagci",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-211",
+      "instructorId": "aziz-tuter",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-211",
+      "instructorId": "mahmut-bagci",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-211",
+      "instructorId": "askin-demirag",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-211",
+      "instructorId": "cagla-ozen",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-211",
+      "instructorId": "yusuf-sever",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-211",
+      "instructorId": "seza-dursun",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-211",
+      "instructorId": "yusuf-sever",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-211",
+      "instructorId": "seza-dursun",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-211",
+      "instructorId": "yusuf-sever",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-211",
+      "instructorId": "seza-dursun",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-211",
+      "instructorId": "yusuf-sever",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-211",
+      "instructorId": "melis-ulusoy-ayan",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "acm-212",
+      "instructorId": "askin-demirag",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-212",
+      "instructorId": "askin-demirag",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-212",
+      "instructorId": "mahmut-bagci",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-212",
+      "instructorId": "askin-demirag",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-212",
+      "instructorId": "askin-demirag",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-212",
+      "instructorId": "erhan-tumsa",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-212",
+      "instructorId": "askin-demirag",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-212",
+      "instructorId": "yusuf-sever",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-212",
+      "instructorId": "askin-demirag",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-212",
+      "instructorId": "seza-dursun",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-212",
+      "instructorId": "yusuf-sever",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-212",
+      "instructorId": "askin-demirag",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-212",
+      "instructorId": "askin-demirag",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-212",
+      "instructorId": "kemal-cagri-serdaroglu",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-212",
+      "instructorId": "seza-dursun",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-212",
+      "instructorId": "yusuf-sever",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-212",
+      "instructorId": "askin-demirag",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-212",
+      "instructorId": "kemal-cagri-serdaroglu",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-212",
+      "instructorId": "askin-demirag",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-212",
+      "instructorId": "kemal-cagri-serdaroglu",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-212",
+      "instructorId": "yusuf-sever",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-212",
+      "instructorId": "askin-demirag",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "acm-212",
+      "instructorId": "kemal-cagri-serdaroglu",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "acm-213",
+      "instructorId": "cagla-ozen",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-213",
+      "instructorId": "leman-turkoglu",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-213",
+      "instructorId": "ayse-basar",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-213",
+      "instructorId": "cagla-ozen",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-213",
+      "instructorId": "ayse-basar",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-213",
+      "instructorId": "cagla-ozen",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-213",
+      "instructorId": "cagla-ozen",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-213",
+      "instructorId": "leman-turkoglu",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-213",
+      "instructorId": "leman-turkoglu",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "acm-221",
+      "instructorId": "aziz-tuter",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-221",
+      "instructorId": "ergun-eray-akkaya",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-221",
+      "instructorId": "aziz-tuter",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-221",
+      "instructorId": "ergun-eray-akkaya",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-221",
+      "instructorId": "aziz-tuter",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-221",
+      "instructorId": "ergun-eray-akkaya",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-221",
+      "instructorId": "aziz-tuter",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-221",
+      "instructorId": "ergun-eray-akkaya",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-221",
+      "instructorId": "aziz-tuter",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-221",
+      "instructorId": "aziz-tuter",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-221",
+      "instructorId": "aziz-tuter",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-221",
+      "instructorId": "aziz-tuter",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-221",
+      "instructorId": "aziz-tuter",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-221",
+      "instructorId": "aziz-tuter",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-221",
+      "instructorId": "aziz-tuter",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "acm-262",
+      "instructorId": "mustafa-asim-kazancigil",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-262",
+      "instructorId": "zafer-demirkol",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-262",
+      "instructorId": "mustafa-asim-kazancigil",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-262",
+      "instructorId": "yusuf-sever",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-262",
+      "instructorId": "zafer-demirkol",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-262",
+      "instructorId": "mustafa-asim-kazancigil",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-262",
+      "instructorId": "haci-ahmet-yildirim",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-262",
+      "instructorId": "mustafa-asim-kazancigil",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-262",
+      "instructorId": "haci-ahmet-yildirim",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-262",
+      "instructorId": "mustafa-asim-kazancigil",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-262",
+      "instructorId": "haci-ahmet-yildirim",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-262",
+      "instructorId": "manu-dube",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-262",
+      "instructorId": "mustafa-asim-kazancigil",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-262",
+      "instructorId": "mustafa-asim-kazancigil",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-262",
+      "instructorId": "haci-ahmet-yildirim",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-262",
+      "instructorId": "manu-dube",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-262",
+      "instructorId": "mustafa-asim-kazancigil",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-262",
+      "instructorId": "mustafa-celik",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-262",
+      "instructorId": "mustafa-asim-kazancigil",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-262",
+      "instructorId": "haci-ahmet-yildirim",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-262",
+      "instructorId": "manu-dube",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-262",
+      "instructorId": "mustafa-celik",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-262",
+      "instructorId": "mustafa-asim-kazancigil",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "acm-361",
+      "instructorId": "haci-ahmet-yildirim",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-361",
+      "instructorId": "mahmut-bagci",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-361",
+      "instructorId": "samet-culha",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-361",
+      "instructorId": "samet-culha",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-361",
+      "instructorId": "samet-culha",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-361",
+      "instructorId": "samet-culha",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-361",
+      "instructorId": "berc-deruni",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-361",
+      "instructorId": "berc-deruni",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-361",
+      "instructorId": "soner-sevinc",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-361",
+      "instructorId": "berc-deruni",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-361",
+      "instructorId": "berc-deruni",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-361",
+      "instructorId": "berc-deruni",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-361",
+      "instructorId": "berc-deruni",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "acm-361",
+      "instructorId": "fazli-yildirim",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "acm-363",
+      "instructorId": "bulent-arslan",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-363",
+      "instructorId": "bulent-arslan",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-363",
+      "instructorId": "bulent-arslan",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-363",
+      "instructorId": "bulent-arslan",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-363",
+      "instructorId": "bulent-arslan",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-363",
+      "instructorId": "bulent-arslan",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-363",
+      "instructorId": "bulent-arslan",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "acm-365",
+      "instructorId": "mustafa-asim-kazancigil",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-365",
+      "instructorId": "haci-ahmet-yildirim",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-365",
+      "instructorId": "mustafa-asim-kazancigil",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-365",
+      "instructorId": "haci-ahmet-yildirim",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-365",
+      "instructorId": "manu-dube",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-365",
+      "instructorId": "haci-ahmet-yildirim",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-365",
+      "instructorId": "manu-dube",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-365",
+      "instructorId": "haci-ahmet-yildirim",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-365",
+      "instructorId": "manu-dube",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-365",
+      "instructorId": "haci-ahmet-yildirim",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "acm-365",
+      "instructorId": "manu-dube",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "acm-365",
+      "instructorId": "mustafa-asim-kazancigil",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "acm-369",
+      "instructorId": "ali-cihan-keles",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-369",
+      "instructorId": "ali-cihan-keles",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-369",
+      "instructorId": "ali-cihan-keles",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-369",
+      "instructorId": "ali-cihan-keles",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-369",
+      "instructorId": "ali-cihan-keles",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-369",
+      "instructorId": "avadis-simon-hacinliyan",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-369",
+      "instructorId": "ali-cihan-keles",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-369",
+      "instructorId": "ali-cihan-keles",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-369",
+      "instructorId": "avadis-simon-hacinliyan",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-369",
+      "instructorId": "avadis-simon-hacinliyan",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-369",
+      "instructorId": "ali-cihan-keles",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-369",
+      "instructorId": "avadis-simon-hacinliyan",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-369",
+      "instructorId": "ali-cihan-keles",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-369",
+      "instructorId": "avadis-simon-hacinliyan",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-369",
+      "instructorId": "ali-cihan-keles",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "acm-369",
+      "instructorId": "avadis-simon-hacinliyan",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "acm-394",
+      "instructorId": "aziz-tuter",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-394",
+      "instructorId": "askin-demirag",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-394",
+      "instructorId": "aziz-tuter",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-394",
+      "instructorId": "aziz-tuter",
+      "term": "2022 Yaz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-394",
+      "instructorId": "askin-demirag",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-394",
+      "instructorId": "aziz-tuter",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-394",
+      "instructorId": "aziz-tuter",
+      "term": "2023 Yaz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-394",
+      "instructorId": "askin-demirag",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-394",
+      "instructorId": "aziz-tuter",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-394",
+      "instructorId": "sait-erkovan",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-394",
+      "instructorId": "askin-demirag",
+      "term": "2024 Yaz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-394",
+      "instructorId": "handan-kulan",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-394",
+      "instructorId": "sait-erkovan",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-394",
+      "instructorId": "handan-kulan",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-394",
+      "instructorId": "sait-erkovan",
+      "term": "2025 Yaz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-394",
+      "instructorId": "handan-kulan",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "acm-394",
+      "instructorId": "handan-kulan",
+      "term": "2026 Yaz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-411",
+      "instructorId": "ozhan-tingoy",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-411",
+      "instructorId": "ozhan-tingoy",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-411",
+      "instructorId": "ozhan-tingoy",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-411",
+      "instructorId": "ugur-tevfik-kaplancali",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-411",
+      "instructorId": "ozhan-tingoy",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-411",
+      "instructorId": "ugur-tevfik-kaplancali",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-411",
+      "instructorId": "ozhan-tingoy",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-411",
+      "instructorId": "ugur-tevfik-kaplancali",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-411",
+      "instructorId": "ekin-sonmez",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "acm-411",
+      "instructorId": "ozhan-tingoy",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "acm-411",
+      "instructorId": "ugur-tevfik-kaplancali",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "acm-421",
+      "instructorId": "celalettin-munip-ober",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-421",
+      "instructorId": "celalettin-munip-ober",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-421",
+      "instructorId": "celalettin-munip-ober",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-421",
+      "instructorId": "elcin-nur-demirkol-ozturk",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-421",
+      "instructorId": "celalettin-munip-ober",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-421",
+      "instructorId": "celalettin-munip-ober",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-421",
+      "instructorId": "canan-yildirim-demirkiran",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-421",
+      "instructorId": "celalettin-munip-ober",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-421",
+      "instructorId": "ali-utkan-ulucay",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "acm-421",
+      "instructorId": "canan-yildirim-demirkiran",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "acm-421",
+      "instructorId": "celalettin-munip-ober",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "acm-431",
+      "instructorId": "ali-cihan-keles",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-431",
+      "instructorId": "engin-kandiran",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-431",
+      "instructorId": "engin-kandiran",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-431",
+      "instructorId": "ali-cihan-keles",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-431",
+      "instructorId": "engin-kandiran",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-431",
+      "instructorId": "engin-kandiran",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-431",
+      "instructorId": "engin-kandiran",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-431",
+      "instructorId": "engin-kandiran",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "acm-432",
+      "instructorId": "kerime-arzu-baloglu",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-432",
+      "instructorId": "ugur-tevfik-kaplancali",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-432",
+      "instructorId": "baris-buyuktanir",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-432",
+      "instructorId": "baris-buyuktanir",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-432",
+      "instructorId": "kerime-arzu-baloglu",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-432",
+      "instructorId": "baris-buyuktanir",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-432",
+      "instructorId": "baris-buyuktanir",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-432",
+      "instructorId": "kerime-arzu-baloglu",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-432",
+      "instructorId": "zuber-dogan",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-432",
+      "instructorId": "baris-buyuktanir",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-432",
+      "instructorId": "zuber-dogan",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-432",
+      "instructorId": "baris-buyuktanir",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-432",
+      "instructorId": "zuber-dogan",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-432",
+      "instructorId": "baris-buyuktanir",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-432",
+      "instructorId": "kerime-arzu-baloglu",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-432",
+      "instructorId": "baris-buyuktanir",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-432",
+      "instructorId": "ugur-tevfik-kaplancali",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-432",
+      "instructorId": "zuber-dogan",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-432",
+      "instructorId": "baris-buyuktanir",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-432",
+      "instructorId": "ugur-tevfik-kaplancali",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-432",
+      "instructorId": "zuber-dogan",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-432",
+      "instructorId": "baris-buyuktanir",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "acm-432",
+      "instructorId": "batuhan-kocaoglu",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "acm-465",
+      "instructorId": "zafer-demirkol",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-465",
+      "instructorId": "tufan-ekin",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-465",
+      "instructorId": "yasin-kirelli",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-465",
+      "instructorId": "tufan-ekin",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-465",
+      "instructorId": "tufan-ekin",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-465",
+      "instructorId": "seza-dursun",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-465",
+      "instructorId": "tufan-ekin",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-465",
+      "instructorId": "tufan-ekin",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-465",
+      "instructorId": "seza-dursun",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-465",
+      "instructorId": "tufan-ekin",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-465",
+      "instructorId": "seza-dursun",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "acm-472",
+      "instructorId": "ugur-tevfik-kaplancali",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-472",
+      "instructorId": "ugur-tevfik-kaplancali",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-472",
+      "instructorId": "ugur-tevfik-kaplancali",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-472",
+      "instructorId": "ugur-tevfik-kaplancali",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-472",
+      "instructorId": "ugur-tevfik-kaplancali",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-472",
+      "instructorId": "ugur-tevfik-kaplancali",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "acm-475",
+      "instructorId": "mahmut-yucel-turel",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-475",
+      "instructorId": "onur-ozcan",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-475",
+      "instructorId": "onur-ozcan",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-475",
+      "instructorId": "ahmet-cagri-yilmaz",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-475",
+      "instructorId": "ahmet-cagri-yilmaz",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-475",
+      "instructorId": "nevin-irem-gurbuzer-gormez",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "acm-476",
+      "instructorId": "elif-kartal",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-476",
+      "instructorId": "elif-kartal",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-476",
+      "instructorId": "zarife-gonca-gulser",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-476",
+      "instructorId": "seza-dursun",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-476",
+      "instructorId": "seza-dursun",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-476",
+      "instructorId": "ayse-basar",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-476",
+      "instructorId": "seza-dursun",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-476",
+      "instructorId": "ayse-basar",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-476",
+      "instructorId": "seza-dursun",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-476",
+      "instructorId": "seza-dursun",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-476",
+      "instructorId": "seza-dursun",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "acm-480",
+      "instructorId": "izzet-gokhan-erten",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-480",
+      "instructorId": "izzet-gokhan-erten",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-480",
+      "instructorId": "izzet-gokhan-erten",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-480",
+      "instructorId": "izzet-gokhan-erten",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-480",
+      "instructorId": "izzet-gokhan-erten",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-480",
+      "instructorId": "izzet-gokhan-erten",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-480",
+      "instructorId": "izzet-gokhan-erten",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-480",
+      "instructorId": "izzet-gokhan-erten",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-480",
+      "instructorId": "izzet-gokhan-erten",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "askin-demirag",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "aziz-tuter",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "cagla-ozen",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "engin-kandiran",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "mahmut-bagci",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "manu-dube",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "mustafa-asim-kazancigil",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "ugur-tevfik-kaplancali",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "askin-demirag",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "aziz-tuter",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "cagla-ozen",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "engin-kandiran",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "manu-dube",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "mustafa-asim-kazancigil",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "ugur-tevfik-kaplancali",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "ali-cihan-keles",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "askin-demirag",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "aziz-tuter",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "cagla-ozen",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "engin-kandiran",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "manu-dube",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "mustafa-asim-kazancigil",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "tufan-ekin",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "ugur-tevfik-kaplancali",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "askin-demirag",
+      "term": "2022 Yaz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "askin-demirag",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "aziz-tuter",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "cagla-ozen",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "manu-dube",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "mustafa-asim-kazancigil",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "tufan-ekin",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "ugur-tevfik-kaplancali",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "ali-cihan-keles",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "askin-demirag",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "aziz-tuter",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "cagla-ozen",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "mustafa-asim-kazancigil",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "tufan-ekin",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "ugur-tevfik-kaplancali",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "askin-demirag",
+      "term": "2023 Yaz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "askin-demirag",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "aziz-tuter",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "bekir-tevfik-akgun",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "cagla-ozen",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "manu-dube",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "mehmet-kemalettin-torun",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "osman-haluk-bingol",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "sait-erkovan",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "tufan-ekin",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "ugur-tevfik-kaplancali",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "ali-cihan-keles",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "askin-demirag",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "aziz-tuter",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "bekir-tevfik-akgun",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "cagla-ozen",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "handan-kulan",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "manu-dube",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "mehmet-kemalettin-torun",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "osman-haluk-bingol",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "sait-erkovan",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "tufan-ekin",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "ugur-tevfik-kaplancali",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "askin-demirag",
+      "term": "2024 Yaz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "askin-demirag",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "ayse-ruhan-ikeda",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "aziz-tuter",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "bekir-tevfik-akgun",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "cagla-ozen",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "handan-kulan",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "manu-dube",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "mehmet-kemalettin-torun",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "osman-haluk-bingol",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "sait-erkovan",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "tufan-ekin",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "ugur-tevfik-kaplancali",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "ayse-ruhan-ikeda",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "cagla-ozen",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "handan-kulan",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "askin-demirag",
+      "term": "2025 Yaz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "askin-demirag",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "aziz-tuter",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "bekir-tevfik-akgun",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "handan-kulan",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "manu-dube",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "osman-haluk-bingol",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "tufan-ekin",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "ayse-ruhan-ikeda",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "handan-kulan",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "sait-erkovan",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "tufan-ekin",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "acm-498",
+      "instructorId": "sait-erkovan",
+      "term": "2026 Yaz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "comp-101",
+      "instructorId": "asli-birol",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "comp-101",
+      "instructorId": "ali-cihan-keles",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "comp-101",
+      "instructorId": "berc-deruni",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "comp-101",
+      "instructorId": "mahmud-rasih-celenlioglu",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "comp-101",
+      "instructorId": "berc-deruni",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "comp-101",
+      "instructorId": "ali-cihan-keles",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "comp-101",
+      "instructorId": "berc-deruni",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "comp-101",
+      "instructorId": "ali-cihan-keles",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "comp-101",
+      "instructorId": "berc-deruni",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "comp-301",
+      "instructorId": "engin-kandiran",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "comp-301",
+      "instructorId": "engin-kandiran",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "comp-301",
+      "instructorId": "engin-kandiran",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "comp-301",
+      "instructorId": "engin-kandiran",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "comp-301",
+      "instructorId": "engin-kandiran",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "comp-301",
+      "instructorId": "engin-kandiran",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "comp-303",
+      "instructorId": "ali-cihan-keles",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "comp-303",
+      "instructorId": "ali-cihan-keles",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "comp-303",
+      "instructorId": "ali-cihan-keles",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "comp-303",
+      "instructorId": "ali-cihan-keles",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "comp-303",
+      "instructorId": "ali-cihan-keles",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "comp-390",
+      "instructorId": "engin-kandiran",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "comp-390",
+      "instructorId": "engin-kandiran",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "comp-390",
+      "instructorId": "engin-kandiran",
+      "term": "2023 Yaz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "comp-390",
+      "instructorId": "engin-kandiran",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "comp-390",
+      "instructorId": "engin-kandiran",
+      "term": "2024 Yaz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "comp-390",
+      "instructorId": "engin-kandiran",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "comp-390",
+      "instructorId": "berc-deruni",
+      "term": "2025 Yaz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "comp-390",
+      "instructorId": "berc-deruni",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "comp-390",
+      "instructorId": "berc-deruni",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "comp-390",
+      "instructorId": "berc-deruni",
+      "term": "2026 Yaz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "comp-498",
+      "instructorId": "engin-kandiran",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "comp-498",
+      "instructorId": "ali-cihan-keles",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "comp-498",
+      "instructorId": "engin-kandiran",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "comp-498",
+      "instructorId": "engin-kandiran",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "comp-498",
+      "instructorId": "engin-kandiran",
+      "term": "2023 Yaz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "comp-498",
+      "instructorId": "ali-cihan-keles",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "comp-498",
+      "instructorId": "bekir-tevfik-akgun",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "comp-498",
+      "instructorId": "berc-deruni",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "comp-498",
+      "instructorId": "engin-kandiran",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "comp-498",
+      "instructorId": "osman-haluk-bingol",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "comp-498",
+      "instructorId": "ayse-ruhan-ikeda",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "comp-498",
+      "instructorId": "bekir-tevfik-akgun",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "comp-498",
+      "instructorId": "engin-kandiran",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "comp-498",
+      "instructorId": "ali-cihan-keles",
+      "term": "2024 Yaz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "comp-498",
+      "instructorId": "ali-cihan-keles",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "comp-498",
+      "instructorId": "bekir-tevfik-akgun",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "comp-498",
+      "instructorId": "berc-deruni",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "comp-498",
+      "instructorId": "engin-kandiran",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "comp-498",
+      "instructorId": "ali-cihan-keles",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "comp-498",
+      "instructorId": "berc-deruni",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "comp-498",
+      "instructorId": "engin-kandiran",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "comp-498",
+      "instructorId": "berc-deruni",
+      "term": "2025 Yaz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "comp-498",
+      "instructorId": "ali-cihan-keles",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "comp-498",
+      "instructorId": "bekir-tevfik-akgun",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "comp-498",
+      "instructorId": "berc-deruni",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "comp-498",
+      "instructorId": "engin-kandiran",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "comp-498",
+      "instructorId": "osman-haluk-bingol",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "comp-498",
+      "instructorId": "ali-cihan-keles",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "comp-498",
+      "instructorId": "bekir-tevfik-akgun",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "comp-498",
+      "instructorId": "berc-deruni",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "comp-498",
+      "instructorId": "engin-kandiran",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "comp-498",
+      "instructorId": "osman-haluk-bingol",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "cse-101",
+      "instructorId": "sezer-goren-ugurdag",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-101",
+      "instructorId": "sezer-goren-ugurdag",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-101",
+      "instructorId": "sezer-goren-ugurdag",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-101",
+      "instructorId": "sezer-goren-ugurdag",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-101",
+      "instructorId": "gurhan-kucuk",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-101",
+      "instructorId": "gurhan-kucuk",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-101",
+      "instructorId": "esin-onbasioglu",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-101",
+      "instructorId": "gurhan-kucuk",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-101",
+      "instructorId": "sebnem-baydere",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-101",
+      "instructorId": "sebnem-baydere",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-101",
+      "instructorId": "sebnem-baydere",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "cse-114",
+      "instructorId": "mustafa-bulent-mutluoglu",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-114",
+      "instructorId": "mustafa-bulent-mutluoglu",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-114",
+      "instructorId": "mustafa-bulent-mutluoglu",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-114",
+      "instructorId": "mustafa-bulent-mutluoglu",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-114",
+      "instructorId": "mustafa-bulent-mutluoglu",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-114",
+      "instructorId": "mustafa-bulent-mutluoglu",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-114",
+      "instructorId": "mustafa-bulent-mutluoglu",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-114",
+      "instructorId": "mustafa-bulent-mutluoglu",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-114",
+      "instructorId": "mustafa-bulent-mutluoglu",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-114",
+      "instructorId": "mustafa-bulent-mutluoglu",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-114",
+      "instructorId": "mustafa-bulent-mutluoglu",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "cse-211",
+      "instructorId": "mert-ozkaya",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-211",
+      "instructorId": "mert-ozkaya",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-211",
+      "instructorId": "mert-ozkaya",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-211",
+      "instructorId": "mert-ozkaya",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-211",
+      "instructorId": "mert-ozkaya",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-211",
+      "instructorId": "mert-ozkaya",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-211",
+      "instructorId": "mert-ozkaya",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-211",
+      "instructorId": "mert-ozkaya",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-211",
+      "instructorId": "mert-ozkaya",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-211",
+      "instructorId": "mert-ozkaya",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-211",
+      "instructorId": "mert-ozkaya",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "cse-212",
+      "instructorId": "tacha-serif",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-212",
+      "instructorId": "tacha-serif",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-212",
+      "instructorId": "tacha-serif",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-212",
+      "instructorId": "tacha-serif",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-212",
+      "instructorId": "tacha-serif",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-212",
+      "instructorId": "tacha-serif",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-212",
+      "instructorId": "tacha-serif",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-212",
+      "instructorId": "tacha-serif",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-212",
+      "instructorId": "tacha-serif",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-212",
+      "instructorId": "tacha-serif",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-212",
+      "instructorId": "tacha-serif",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "cse-221",
+      "instructorId": "mustafa-bulent-mutluoglu",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-221",
+      "instructorId": "mustafa-bulent-mutluoglu",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-221",
+      "instructorId": "mustafa-bulent-mutluoglu",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-221",
+      "instructorId": "mustafa-bulent-mutluoglu",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-221",
+      "instructorId": "mustafa-bulent-mutluoglu",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-221",
+      "instructorId": "mustafa-bulent-mutluoglu",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-221",
+      "instructorId": "mustafa-bulent-mutluoglu",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-221",
+      "instructorId": "mustafa-bulent-mutluoglu",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-221",
+      "instructorId": "mustafa-bulent-mutluoglu",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-221",
+      "instructorId": "mustafa-bulent-mutluoglu",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-221",
+      "instructorId": "mustafa-bulent-mutluoglu",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "cse-224",
+      "instructorId": "sezer-goren-ugurdag",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-224",
+      "instructorId": "sezer-goren-ugurdag",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-224",
+      "instructorId": "sezer-goren-ugurdag",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-224",
+      "instructorId": "sezer-goren-ugurdag",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-224",
+      "instructorId": "gurhan-kucuk",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-224",
+      "instructorId": "gurhan-kucuk",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-224",
+      "instructorId": "cem-unsalan",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-224",
+      "instructorId": "gizem-terci",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-224",
+      "instructorId": "cem-unsalan",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-224",
+      "instructorId": "gizem-terci",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "cse-232",
+      "instructorId": "esin-onbasioglu",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-232",
+      "instructorId": "esin-onbasioglu",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-232",
+      "instructorId": "esin-onbasioglu",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-232",
+      "instructorId": "esin-onbasioglu",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-232",
+      "instructorId": "esin-onbasioglu",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-232",
+      "instructorId": "esin-onbasioglu",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-232",
+      "instructorId": "esin-onbasioglu",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-232",
+      "instructorId": "esin-onbasioglu",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-232",
+      "instructorId": "esin-onbasioglu",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-232",
+      "instructorId": "esin-onbasioglu",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-232",
+      "instructorId": "esin-onbasioglu",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "cse-311",
+      "instructorId": "onur-demir",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-311",
+      "instructorId": "onur-demir",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-311",
+      "instructorId": "onur-demir",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-311",
+      "instructorId": "onur-demir",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-311",
+      "instructorId": "onur-demir",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-311",
+      "instructorId": "onur-demir",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-311",
+      "instructorId": "onur-demir",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-311",
+      "instructorId": "onur-demir",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-311",
+      "instructorId": "onur-demir",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-311",
+      "instructorId": "onur-demir",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-311",
+      "instructorId": "onur-demir",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "cse-323",
+      "instructorId": "esin-onbasioglu",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-323",
+      "instructorId": "esin-onbasioglu",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-323",
+      "instructorId": "esin-onbasioglu",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-323",
+      "instructorId": "esin-onbasioglu",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-323",
+      "instructorId": "esin-onbasioglu",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-323",
+      "instructorId": "esin-onbasioglu",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-323",
+      "instructorId": "esin-onbasioglu",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-323",
+      "instructorId": "esin-onbasioglu",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-323",
+      "instructorId": "esin-onbasioglu",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-323",
+      "instructorId": "esin-onbasioglu",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-323",
+      "instructorId": "esin-onbasioglu",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "cse-331",
+      "instructorId": "sebnem-baydere",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-331",
+      "instructorId": "sebnem-baydere",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-331",
+      "instructorId": "sebnem-baydere",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-331",
+      "instructorId": "sebnem-baydere",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-331",
+      "instructorId": "sebnem-baydere",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-331",
+      "instructorId": "sebnem-baydere",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-331",
+      "instructorId": "sebnem-baydere",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-331",
+      "instructorId": "sebnem-baydere",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-331",
+      "instructorId": "sebnem-baydere",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-331",
+      "instructorId": "sebnem-baydere",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-331",
+      "instructorId": "sebnem-baydere",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "cse-341",
+      "instructorId": "dionysis-goularas",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-341",
+      "instructorId": "dionysis-goularas",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-341",
+      "instructorId": "dionysis-goularas",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-341",
+      "instructorId": "dionysis-goularas",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-341",
+      "instructorId": "dionysis-goularas",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-341",
+      "instructorId": "dionysis-goularas",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "cse-351",
+      "instructorId": "gurhan-kucuk",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-351",
+      "instructorId": "gurhan-kucuk",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-351",
+      "instructorId": "gurhan-kucuk",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-351",
+      "instructorId": "gurhan-kucuk",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-351",
+      "instructorId": "gurhan-kucuk",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-351",
+      "instructorId": "gurhan-kucuk",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-351",
+      "instructorId": "gurhan-kucuk",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-351",
+      "instructorId": "gizem-terci",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-351",
+      "instructorId": "gurhan-kucuk",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "cse-400",
+      "instructorId": "esin-onbasioglu",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-400",
+      "instructorId": "esin-onbasioglu",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-400",
+      "instructorId": "esin-onbasioglu",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-400",
+      "instructorId": "esin-onbasioglu",
+      "term": "2022 Yaz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-400",
+      "instructorId": "esin-onbasioglu",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-400",
+      "instructorId": "esin-onbasioglu",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-400",
+      "instructorId": "esin-onbasioglu",
+      "term": "2023 Yaz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-400",
+      "instructorId": "esin-onbasioglu",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-400",
+      "instructorId": "esin-onbasioglu",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-400",
+      "instructorId": "esin-onbasioglu",
+      "term": "2024 Yaz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-400",
+      "instructorId": "gulsah-gokhan-gokcek",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-400",
+      "instructorId": "gulsah-gokhan-gokcek",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-400",
+      "instructorId": "gulsah-gokhan-gokcek",
+      "term": "2025 Yaz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-400",
+      "instructorId": "gulsah-gokhan-gokcek",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-400",
+      "instructorId": "gulsah-gokhan-gokcek",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "cse-400",
+      "instructorId": "gulsah-gokhan-gokcek",
+      "term": "2026 Yaz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-447",
+      "instructorId": "mert-ozkaya",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-447",
+      "instructorId": "mert-ozkaya",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-447",
+      "instructorId": "mert-ozkaya",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-447",
+      "instructorId": "mert-ozkaya",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-447",
+      "instructorId": "mert-ozkaya",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "cse-457",
+      "instructorId": "gurhan-kucuk",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-457",
+      "instructorId": "gurhan-kucuk",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-457",
+      "instructorId": "gurhan-kucuk",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-457",
+      "instructorId": "gurhan-kucuk",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-457",
+      "instructorId": "gurhan-kucuk",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "cse-462",
+      "instructorId": "emin-erkan-korkmaz",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-462",
+      "instructorId": "emin-erkan-korkmaz",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-462",
+      "instructorId": "emin-erkan-korkmaz",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-462",
+      "instructorId": "emin-erkan-korkmaz",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-462",
+      "instructorId": "emin-erkan-korkmaz",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-462",
+      "instructorId": "emin-erkan-korkmaz",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "cse-464",
+      "instructorId": "onur-demir",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-464",
+      "instructorId": "onur-demir",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-464",
+      "instructorId": "suha-bayraktar",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-464",
+      "instructorId": "suha-bayraktar",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-464",
+      "instructorId": "onur-demir",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-464",
+      "instructorId": "suha-bayraktar",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-464",
+      "instructorId": "suha-bayraktar",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-464",
+      "instructorId": "onur-demir",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "cse-464",
+      "instructorId": "suha-bayraktar",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "cse-471",
+      "instructorId": "tacha-serif",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-471",
+      "instructorId": "tacha-serif",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-471",
+      "instructorId": "tacha-serif",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-471",
+      "instructorId": "tacha-serif",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-471",
+      "instructorId": "tacha-serif",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-471",
+      "instructorId": "tacha-serif",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-471",
+      "instructorId": "tacha-serif",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-471",
+      "instructorId": "tacha-serif",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-471",
+      "instructorId": "tacha-serif",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-471",
+      "instructorId": "tacha-serif",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-471",
+      "instructorId": "tacha-serif",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "cse-476",
+      "instructorId": "tacha-serif",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-476",
+      "instructorId": "tacha-serif",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-476",
+      "instructorId": "tacha-serif",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-476",
+      "instructorId": "tacha-serif",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-476",
+      "instructorId": "tacha-serif",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-476",
+      "instructorId": "tacha-serif",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "dionysis-goularas",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "emin-erkan-korkmaz",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "esin-onbasioglu",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "funda-yildirim-cengiz",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "gurhan-kucuk",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "mert-ozkaya",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "mustafa-bulent-mutluoglu",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "onur-demir",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "sebnem-baydere",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "sezer-goren-ugurdag",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "tacha-serif",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "dionysis-goularas",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "emin-erkan-korkmaz",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "esin-onbasioglu",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "funda-yildirim-cengiz",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "gurhan-kucuk",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "mert-ozkaya",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "mustafa-bulent-mutluoglu",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "onur-demir",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "sebnem-baydere",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "sezer-goren-ugurdag",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "tacha-serif",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "dionysis-goularas",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "emin-erkan-korkmaz",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "esin-onbasioglu",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "gurhan-kucuk",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "mert-ozkaya",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "mustafa-bulent-mutluoglu",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "onur-demir",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "sebnem-baydere",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "sezer-goren-ugurdag",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "tacha-serif",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "dionysis-goularas",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "emin-erkan-korkmaz",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "esin-onbasioglu",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "gurhan-kucuk",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "mert-ozkaya",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "mustafa-bulent-mutluoglu",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "onur-demir",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "sebnem-baydere",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "sezer-goren-ugurdag",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "tacha-serif",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "dionysis-goularas",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "emin-erkan-korkmaz",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "esin-onbasioglu",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "gurhan-kucuk",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "mert-ozkaya",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "mustafa-bulent-mutluoglu",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "onur-demir",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "sebnem-baydere",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "tacha-serif",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "dionysis-goularas",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "emin-erkan-korkmaz",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "esin-onbasioglu",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "gurhan-kucuk",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "mert-ozkaya",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "mustafa-bulent-mutluoglu",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "onur-demir",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "sebnem-baydere",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "tacha-serif",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "dionysis-goularas",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "emin-erkan-korkmaz",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "esin-onbasioglu",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "gurhan-kucuk",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "mert-ozkaya",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "mustafa-bulent-mutluoglu",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "onur-demir",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "sebnem-baydere",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "tacha-serif",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "betul-arslan",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "cem-unsalan",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "dionysis-goularas",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "emin-erkan-korkmaz",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "esin-onbasioglu",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "gulsah-gokhan-gokcek",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "gurhan-kucuk",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "mert-ozkaya",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "mustafa-bulent-mutluoglu",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "onur-demir",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "sebnem-baydere",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "tacha-serif",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "betul-arslan",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "cem-unsalan",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "dionysis-goularas",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "emin-erkan-korkmaz",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "esin-onbasioglu",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "gizem-terci",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "gulsah-gokhan-gokcek",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "gurhan-kucuk",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "mert-ozkaya",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "mustafa-bulent-mutluoglu",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "onur-demir",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "sebnem-baydere",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "tacha-serif",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "betul-arslan",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "cem-unsalan",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "dionysis-goularas",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "emin-erkan-korkmaz",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "esin-onbasioglu",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "gizem-terci",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "gulsah-gokhan-gokcek",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "gurhan-kucuk",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "mert-ozkaya",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "mustafa-bulent-mutluoglu",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "onur-demir",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "sebnem-baydere",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "tacha-serif",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "betul-arslan",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "dionysis-goularas",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "emin-erkan-korkmaz",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "esin-onbasioglu",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "gizem-terci",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "gulsah-gokhan-gokcek",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "gurhan-kucuk",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "mert-ozkaya",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "mustafa-bulent-mutluoglu",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "onur-demir",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "sebnem-baydere",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "cse-492",
+      "instructorId": "tacha-serif",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "vcd-111",
+      "instructorId": "merve-caskurlu",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-111",
+      "instructorId": "merve-caskurlu",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-111",
+      "instructorId": "merve-caskurlu",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-111",
+      "instructorId": "didem-topal",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-111",
+      "instructorId": "merve-caskurlu",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-111",
+      "instructorId": "merve-caskurlu",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-111",
+      "instructorId": "merve-caskurlu",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "vcd-171",
+      "instructorId": "irem-tekin-yucesoy",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-171",
+      "instructorId": "ibrahim-cem-boluktas",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-171",
+      "instructorId": "irem-tekin-yucesoy",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-171",
+      "instructorId": "irem-tekin-yucesoy",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-171",
+      "instructorId": "irem-tekin-yucesoy",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-171",
+      "instructorId": "irem-tekin-yucesoy",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "vcd-172",
+      "instructorId": "gokhan-aydin",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-172",
+      "instructorId": "gokhan-aydin",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-172",
+      "instructorId": "gokhan-aydin",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-172",
+      "instructorId": "gokhan-aydin",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-172",
+      "instructorId": "gokhan-aydin",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-172",
+      "instructorId": "irem-tekin-yucesoy",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-172",
+      "instructorId": "irem-tekin-yucesoy",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-172",
+      "instructorId": "irem-tekin-yucesoy",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-172",
+      "instructorId": "irem-tekin-yucesoy",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-172",
+      "instructorId": "irem-tekin-yucesoy",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-172",
+      "instructorId": "irem-tekin-yucesoy",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "vcd-210",
+      "instructorId": "gul-bakan",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-210",
+      "instructorId": "ibrahim-cem-boluktas",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-210",
+      "instructorId": "ibrahim-cem-boluktas",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-210",
+      "instructorId": "ibrahim-cem-boluktas",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-210",
+      "instructorId": "ibrahim-cem-boluktas",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-210",
+      "instructorId": "ibrahim-cem-boluktas",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "vcd-258",
+      "instructorId": "necmi-yalcin",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-258",
+      "instructorId": "necmi-yalcin",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-258",
+      "instructorId": "ozgur-can-aydin",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "vcd-271",
+      "instructorId": "yasemin-ulgen-muluk",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-271",
+      "instructorId": "yasemin-ulgen-muluk",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-271",
+      "instructorId": "yasemin-ulgen-muluk",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-271",
+      "instructorId": "yasemin-ulgen-muluk",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-271",
+      "instructorId": "yasemin-ulgen-muluk",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-271",
+      "instructorId": "kadir-gokhan-gurbuz",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-271",
+      "instructorId": "yasemin-ulgen-muluk",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-271",
+      "instructorId": "kadir-gokhan-gurbuz",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-271",
+      "instructorId": "yasemin-ulgen-muluk",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-271",
+      "instructorId": "kadir-gokhan-gurbuz",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-271",
+      "instructorId": "yagmur-baran",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "vcd-272",
+      "instructorId": "yasemin-ulgen-muluk",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-272",
+      "instructorId": "yasemin-ulgen-muluk",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-272",
+      "instructorId": "yasemin-ulgen-muluk",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-272",
+      "instructorId": "yasemin-ulgen-muluk",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-272",
+      "instructorId": "yasemin-ulgen-muluk",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-272",
+      "instructorId": "yasemin-ulgen-muluk",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-272",
+      "instructorId": "yasemin-ulgen-muluk",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-272",
+      "instructorId": "kadir-gokhan-gurbuz",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-272",
+      "instructorId": "yasemin-ulgen-muluk",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-272",
+      "instructorId": "yasemin-ulgen-muluk",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-272",
+      "instructorId": "neda-ucer",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-272",
+      "instructorId": "yagmur-baran",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "vcd-273",
+      "instructorId": "kadir-gokhan-gurbuz",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-273",
+      "instructorId": "kadir-gokhan-gurbuz",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-273",
+      "instructorId": "kadir-gokhan-gurbuz",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-273",
+      "instructorId": "kadir-gokhan-gurbuz",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-273",
+      "instructorId": "kadir-gokhan-gurbuz",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-273",
+      "instructorId": "kadir-gokhan-gurbuz",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-273",
+      "instructorId": "kadir-gokhan-gurbuz",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-273",
+      "instructorId": "kadir-gokhan-gurbuz",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-273",
+      "instructorId": "kadir-gokhan-gurbuz",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-273",
+      "instructorId": "kadir-gokhan-gurbuz",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-273",
+      "instructorId": "kadir-gokhan-gurbuz",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "vcd-311",
+      "instructorId": "kadir-gokhan-gurbuz",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-311",
+      "instructorId": "kadir-gokhan-gurbuz",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-311",
+      "instructorId": "kadir-gokhan-gurbuz",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-311",
+      "instructorId": "kadir-gokhan-gurbuz",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-311",
+      "instructorId": "emre-emrem",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-311",
+      "instructorId": "emre-emrem",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-311",
+      "instructorId": "emre-emrem",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-311",
+      "instructorId": "emre-emrem",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-311",
+      "instructorId": "emre-emrem",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-311",
+      "instructorId": "emre-emrem",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-321",
+      "instructorId": "ibrahim-cem-boluktas",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-321",
+      "instructorId": "gul-bakan",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-321",
+      "instructorId": "gul-bakan",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-321",
+      "instructorId": "ibrahim-cem-boluktas",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-321",
+      "instructorId": "gul-bakan",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-321",
+      "instructorId": "ibrahim-cem-boluktas",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-321",
+      "instructorId": "gul-bakan",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-321",
+      "instructorId": "gul-bakan",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "vcd-321",
+      "instructorId": "ibrahim-cem-boluktas",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "vcd-370",
+      "instructorId": "gul-bakan",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-370",
+      "instructorId": "irem-tekin-yucesoy",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-370",
+      "instructorId": "gul-bakan",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-370",
+      "instructorId": "gul-bakan",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-370",
+      "instructorId": "gul-bakan",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-370",
+      "instructorId": "gul-bakan",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-370",
+      "instructorId": "gul-bakan",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-370",
+      "instructorId": "gul-bakan",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-370",
+      "instructorId": "gul-bakan",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-370",
+      "instructorId": "gul-bakan",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "vcd-371",
+      "instructorId": "tuna-oktay",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-371",
+      "instructorId": "yasemin-ulgen-muluk",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-371",
+      "instructorId": "tuna-oktay",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-371",
+      "instructorId": "yasemin-ulgen-muluk",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-371",
+      "instructorId": "tuna-oktay",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-371",
+      "instructorId": "mete-sezgin",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-371",
+      "instructorId": "mete-sezgin",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-371",
+      "instructorId": "ozgur-can-aydin",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-371",
+      "instructorId": "ozgur-can-aydin",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-371",
+      "instructorId": "ozgur-can-aydin",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "vcd-373",
+      "instructorId": "kadir-gokhan-gurbuz",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-373",
+      "instructorId": "yasemin-ulgen-muluk",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-373",
+      "instructorId": "yasemin-ulgen-muluk",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-373",
+      "instructorId": "kadir-gokhan-gurbuz",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-373",
+      "instructorId": "yasemin-ulgen-muluk",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-373",
+      "instructorId": "kadir-gokhan-gurbuz",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-373",
+      "instructorId": "kadir-gokhan-gurbuz",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-373",
+      "instructorId": "kadir-gokhan-gurbuz",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "vcd-400",
+      "instructorId": "nebi-cihan-cankaya",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-400",
+      "instructorId": "merve-arkunlar-gurel",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-400",
+      "instructorId": "nehir-dagli",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-400",
+      "instructorId": "nehir-dagli",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-400",
+      "instructorId": "nehir-dagli",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-400",
+      "instructorId": "merve-caskurlu",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "vcd-421",
+      "instructorId": "neda-ucer",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-421",
+      "instructorId": "neda-ucer",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-421",
+      "instructorId": "neda-ucer",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-421",
+      "instructorId": "neda-ucer",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-421",
+      "instructorId": "neda-ucer",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-421",
+      "instructorId": "neda-ucer",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "vcd-470",
+      "instructorId": "nurullah-huseyin-sekerciler",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-470",
+      "instructorId": "nurullah-huseyin-sekerciler",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-470",
+      "instructorId": "nurullah-huseyin-sekerciler",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "vcd-471",
+      "instructorId": "gizem-boyacioglu",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-471",
+      "instructorId": "emre-zengineken",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-471",
+      "instructorId": "kadir-gokhan-gurbuz",
+      "term": "2022 Yaz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-471",
+      "instructorId": "merve-caskurlu",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-471",
+      "instructorId": "merve-caskurlu",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-471",
+      "instructorId": "merve-caskurlu",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-471",
+      "instructorId": "merve-caskurlu",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "vcd-474",
+      "instructorId": "nihal-coskun",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-474",
+      "instructorId": "tuna-oktay",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-474",
+      "instructorId": "tuna-oktay",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-474",
+      "instructorId": "tuna-oktay",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-474",
+      "instructorId": "mete-sezgin",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-474",
+      "instructorId": "ozgur-can-aydin",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-474",
+      "instructorId": "ozgur-can-aydin",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "vcd-492",
+      "instructorId": "gul-bakan",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-492",
+      "instructorId": "irem-tekin-yucesoy",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-492",
+      "instructorId": "merve-caskurlu",
+      "term": "2021 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-492",
+      "instructorId": "gul-bakan",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-492",
+      "instructorId": "irem-tekin-yucesoy",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-492",
+      "instructorId": "merve-caskurlu",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-492",
+      "instructorId": "neda-ucer",
+      "term": "2022 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-492",
+      "instructorId": "ibrahim-cem-boluktas",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-492",
+      "instructorId": "kadir-gokhan-gurbuz",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-492",
+      "instructorId": "neda-ucer",
+      "term": "2022 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-492",
+      "instructorId": "gul-bakan",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-492",
+      "instructorId": "ibrahim-cem-boluktas",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-492",
+      "instructorId": "kadir-gokhan-gurbuz",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-492",
+      "instructorId": "merve-caskurlu",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-492",
+      "instructorId": "neda-ucer",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-492",
+      "instructorId": "yasemin-ulgen-muluk",
+      "term": "2023 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-492",
+      "instructorId": "gul-bakan",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-492",
+      "instructorId": "irem-tekin-yucesoy",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-492",
+      "instructorId": "neda-ucer",
+      "term": "2023 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-492",
+      "instructorId": "ibrahim-cem-boluktas",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-492",
+      "instructorId": "kadir-gokhan-gurbuz",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-492",
+      "instructorId": "merve-caskurlu",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-492",
+      "instructorId": "neda-ucer",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-492",
+      "instructorId": "yasemin-ulgen-muluk",
+      "term": "2024 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-492",
+      "instructorId": "gul-bakan",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-492",
+      "instructorId": "ibrahim-cem-boluktas",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-492",
+      "instructorId": "neda-ucer",
+      "term": "2024 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-492",
+      "instructorId": "gul-bakan",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-492",
+      "instructorId": "ibrahim-cem-boluktas",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-492",
+      "instructorId": "merve-caskurlu",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-492",
+      "instructorId": "neda-ucer",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-492",
+      "instructorId": "yasemin-ulgen-muluk",
+      "term": "2025 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-492",
+      "instructorId": "gul-bakan",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-492",
+      "instructorId": "ibrahim-cem-boluktas",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-492",
+      "instructorId": "neda-ucer",
+      "term": "2025 Güz",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-492",
+      "instructorId": "gul-bakan",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-492",
+      "instructorId": "ibrahim-cem-boluktas",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-492",
+      "instructorId": "kadir-gokhan-gurbuz",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-492",
+      "instructorId": "merve-caskurlu",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-492",
+      "instructorId": "neda-ucer",
+      "term": "2026 Bahar",
+      "isCurrentTerm": false
+    },
+    {
+      "courseId": "vcd-492",
+      "instructorId": "gul-bakan",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "vcd-492",
+      "instructorId": "ibrahim-cem-boluktas",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "vcd-492",
+      "instructorId": "irem-tekin-yucesoy",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    },
+    {
+      "courseId": "vcd-492",
+      "instructorId": "neda-ucer",
+      "term": "2026 Güz",
+      "isCurrentTerm": true
+    }
+  ]
+}
