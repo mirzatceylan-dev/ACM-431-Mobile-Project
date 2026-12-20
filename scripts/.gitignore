@@ -1,0 +1,5 @@
+# Ham sayfa önbelleği: yeniden üretilebilir, repoya girmez.
+cache/
+# Yerel Python ortamı
+.venv/
+__pycache__/
