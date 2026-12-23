@@ -7,6 +7,9 @@ import androidx.navigation.NavType
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.navArgument
+import edu.yeditepe.sevenstars.ui.auth.AuthScreen
+import edu.yeditepe.sevenstars.ui.auth.ForgotPasswordScreen
+import edu.yeditepe.sevenstars.ui.auth.VerifyEmailScreen
 import edu.yeditepe.sevenstars.ui.components.PlaceholderAction
 import edu.yeditepe.sevenstars.ui.components.PlaceholderScreen
 
@@ -30,16 +33,24 @@ fun SevenStarsNavGraph(
     ) {
         // Kişi 3 – ui/auth
         composable(Routes.AUTH) {
-            PlaceholderScreen(
-                title = "Giriş / Kayıt",
-                actions = listOf(
-                    PlaceholderAction("Giriş yap") {
-                        navController.navigate(Routes.DISCOVER) {
-                            popUpTo(Routes.AUTH) { inclusive = true }
-                        }
-                    },
-                ),
+            AuthScreen(
+                onSignedIn = { navController.navigateToHome() },
+                onNeedsVerification = { navController.navigate(Routes.VERIFY_EMAIL) },
+                onForgotPassword = { navController.navigate(Routes.FORGOT_PASSWORD) },
             )
+        }
+
+        // Kişi 3 – ui/auth
+        composable(Routes.VERIFY_EMAIL) {
+            VerifyEmailScreen(
+                onVerified = { navController.navigateToHome() },
+                onSignedOut = { navController.popBackStack(Routes.AUTH, inclusive = false) },
+            )
+        }
+
+        // Kişi 3 – ui/auth
+        composable(Routes.FORGOT_PASSWORD) {
+            ForgotPasswordScreen()
         }
 
         // Kişi 2 – ui/discover
@@ -129,5 +140,12 @@ fun SevenStarsNavGraph(
                 onBack = { navController.popBackStack() },
             )
         }
+    }
+}
+
+/** Giriş akışını yığından silip Keşfet'e geçer; geri tuşu giriş ekranına dönmez. */
+private fun NavHostController.navigateToHome() {
+    navigate(Routes.DISCOVER) {
+        popUpTo(Routes.AUTH) { inclusive = true }
     }
 }
