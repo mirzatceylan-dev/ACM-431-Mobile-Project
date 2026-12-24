@@ -1,10 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Figma: ikon/home (24 × 24). Renk koddan (tint) verilir. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="24dp"
     android:height="24dp"
-    android:autoMirrored="false"
     android:viewportWidth="24"
     android:viewportHeight="24">
     <path
-        android:fillColor="@android:color/white"
-        android:pathData="M12,10.9c-0.61,0 -1.1,0.49 -1.1,1.1s0.49,1.1 1.1,1.1c0.61,0 1.1,-0.49 1.1,-1.1s-0.49,-1.1 -1.1,-1.1zM12,2C6.48,2 2,6.48 2,12s4.48,10 10,10 10,-4.48 10,-10S17.52,2 12,2zM14.19,14.19L6,18l3.81,-8.19L18,6l-3.81,8.19z" />
+        android:pathData="M3,10.5L12,3L21,10.5V20C21,20.2652 20.8946,20.5196 20.7071,20.7071C20.5196,20.8946 20.2652,21 20,21H15V15H9V21H4C3.73478,21 3.48043,20.8946 3.29289,20.7071C3.10536,20.5196 3,20.2652 3,20V10.5Z"
+        android:strokeWidth="2"
+        android:strokeColor="#FF13294B"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
 </vector>

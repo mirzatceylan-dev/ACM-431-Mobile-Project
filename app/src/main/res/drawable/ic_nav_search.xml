@@ -1,10 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Figma: ikon/search (24 × 24). Renk koddan (tint) verilir. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="24dp"
     android:height="24dp"
-    android:autoMirrored="false"
     android:viewportWidth="24"
     android:viewportHeight="24">
     <path
-        android:fillColor="@android:color/white"
-        android:pathData="M15.5,14h-0.79l-0.28,-0.27C15.41,12.59 16,11.11 16,9.5 16,5.91 13.09,3 9.5,3S3,5.91 3,9.5 5.91,16 9.5,16c1.61,0 3.09,-0.59 4.23,-1.57l0.27,0.28v0.79l5,4.99L20.49,19l-4.99,-5zM9.5,14C7.01,14 5,11.99 5,9.5S7.01,5 9.5,5 14,7.01 14,9.5 11.99,14 9.5,14z" />
+        android:pathData="M18,11C18,14.866 14.866,18 11,18C7.13401,18 4,14.866 4,11C4,7.13401 7.13401,4 11,4C14.866,4 18,7.13401 18,11Z"
+        android:strokeWidth="2"
+        android:strokeColor="#FF5B6475"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M20,20L16.5,16.5"
+        android:strokeWidth="2"
+        android:strokeColor="#FF5B6475"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
 </vector>
