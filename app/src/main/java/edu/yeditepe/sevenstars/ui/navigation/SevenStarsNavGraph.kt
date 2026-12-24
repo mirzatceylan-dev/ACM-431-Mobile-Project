@@ -9,6 +9,7 @@ import androidx.navigation.compose.composable
 import androidx.navigation.navArgument
 import edu.yeditepe.sevenstars.ui.auth.AuthScreen
 import edu.yeditepe.sevenstars.ui.auth.ForgotPasswordScreen
+import edu.yeditepe.sevenstars.ui.auth.SplashScreen
 import edu.yeditepe.sevenstars.ui.auth.VerifyEmailScreen
 import edu.yeditepe.sevenstars.ui.components.PlaceholderAction
 import edu.yeditepe.sevenstars.ui.components.PlaceholderScreen
@@ -28,9 +29,21 @@ fun SevenStarsNavGraph(
 
     NavHost(
         navController = navController,
-        startDestination = Routes.AUTH,
+        startDestination = Routes.SPLASH,
         modifier = modifier,
     ) {
+        // Kişi 3 – ui/auth: açılışta oturum kontrolü; açılış ekranı yığında kalmaz
+        composable(Routes.SPLASH) {
+            SplashScreen(
+                onSignedIn = {
+                    navController.navigate(Routes.DISCOVER) { popUpTo(Routes.SPLASH) { inclusive = true } }
+                },
+                onSignedOut = {
+                    navController.navigate(Routes.AUTH) { popUpTo(Routes.SPLASH) { inclusive = true } }
+                },
+            )
+        }
+
         // Kişi 3 – ui/auth
         composable(Routes.AUTH) {
             AuthScreen(

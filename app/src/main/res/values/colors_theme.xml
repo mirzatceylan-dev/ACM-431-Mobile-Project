@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sahibi: Kişi 3 – XML temada gereken marka rengi (Compose tarafında ui/theme/Color.kt Indigo ile aynı) -->
+<resources>
+    <color name="brand_indigo">#FF6155F5</color>
+</resources>
