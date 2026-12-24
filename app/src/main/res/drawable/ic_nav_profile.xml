@@ -1,10 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Figma: ikon/user (24 × 24). Renk koddan (tint) verilir. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="24dp"
     android:height="24dp"
-    android:autoMirrored="false"
     android:viewportWidth="24"
     android:viewportHeight="24">
     <path
-        android:fillColor="@android:color/white"
-        android:pathData="M12,12c2.21,0 4,-1.79 4,-4s-1.79,-4 -4,-4 -4,1.79 -4,4 1.79,4 4,4zM12,14c-2.67,0 -8,1.34 -8,4v2h16v-2c0,-2.66 -5.33,-4 -8,-4z" />
+        android:pathData="M16,8C16,10.2091 14.2091,12 12,12C9.79086,12 8,10.2091 8,8C8,5.79086 9.79086,4 12,4C14.2091,4 16,5.79086 16,8Z"
+        android:strokeWidth="2"
+        android:strokeColor="#FF5B6475"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M4,21C5.5,17 8.5,15 12,15C15.5,15 18.5,17 20,21"
+        android:strokeWidth="2"
+        android:strokeColor="#FF5B6475"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
 </vector>
