@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sahibi: Kişi 3 – giriş, kayıt, e-posta doğrulama ve şifre sıfırlama metinleri -->
+<resources>
+    <!-- Giriş / Kayıt (7stars-tasarim/01-giris, 01-1-kayit) -->
+    <string name="auth_title_sign_in">Hoşgeldin!</string>
+    <!-- Tasarımdaki metin; CLAUDE.md "Açık sorular"da tartışmalı olarak geçiyor -->
+    <string name="auth_title_sign_up">Tekrar hoş geldin</string>
+    <string name="auth_tab_sign_in">Giriş yap</string>
+    <string name="auth_tab_sign_up">Kayıt ol</string>
+    <string name="auth_label_name">Ad - Soyad</string>
+    <string name="auth_label_email">Okul e-postası</string>
+    <string name="auth_hint_email">ad.soyad@std.yeditepe.edu.tr</string>
+    <string name="auth_helper_email">Yeditepe öğrenci e-postanı kullan.</string>
+    <string name="auth_label_password">Şifre</string>
+    <string name="auth_hint_password">••••••••</string>
+    <string name="auth_helper_password">En az 8 karakter.</string>
+    <string name="auth_button_sign_in">Giriş yap</string>
+    <string name="auth_button_sign_up">Kayıt Ol</string>
+    <string name="auth_forgot_password">Şifremi unuttum</string>
+    <string name="auth_domain_note">Yalnızca @std.yeditepe.edu.tr adresleriyle kayıt olunabilir.</string>
+
+    <!-- E-posta doğrulama (7stars-tasarim/02-eposta-dogrula) -->
+    <string name="verify_title">E-postanı doğrula</string>
+    <string name="verify_body">%1$s adresine bir doğrulama bağlantısı gönderdik. Bağlantıya tıkladıktan sonra aşağıdaki butona dokun.</string>
+    <string name="verify_spam_hint">Mail gelmediyse Gereksiz / Spam klasörüne bak.</string>
+    <string name="verify_button_done">Doğruladım, devam et</string>
+    <string name="verify_button_resend">Tekrar gönder</string>
+    <string name="verify_use_different_email">Farklı bir e-posta kullan</string>
+
+    <!-- Şifre sıfırlama (7stars-tasarim/00-genel-bakis, "Yeni Şifre Belirle") -->
+    <string name="reset_title">Yeni Şifre Belirle</string>
+    <string name="reset_label_email">E-posta</string>
+    <string name="reset_button_send">E-posta Gönder</string>
+
+    <!-- Geri bildirim mesajları: tasarımı yok, M3 snackbar ile gösteriliyor -->
+    <string name="verify_not_verified_yet">E-postan henüz doğrulanmamış. Bağlantıya tıkladıktan sonra tekrar dene.</string>
+    <string name="verify_resent">Doğrulama e-postası tekrar gönderildi.</string>
+    <string name="reset_sent">Şifre sıfırlama bağlantısı e-postana gönderildi.</string>
+
+    <!-- Alan hataları -->
+    <string name="auth_error_required">Bu alan zorunlu.</string>
+    <string name="auth_error_not_student_email">Yalnızca @std.yeditepe.edu.tr adresleri kabul edilir.</string>
+    <string name="auth_error_weak_password">Şifre en az 8 karakter olmalı.</string>
+    <string name="auth_error_email_in_use">Bu e-posta ile zaten bir hesap var.</string>
+
+    <!-- Genel hatalar (AppError) -->
+    <string name="auth_error_invalid_credentials">E-posta veya şifre hatalı.</string>
+    <string name="auth_error_network">İnternet bağlantını kontrol edip tekrar dene.</string>
+    <string name="auth_error_rate_limited">Çok fazla deneme yapıldı. Biraz bekleyip tekrar dene.</string>
+    <string name="auth_error_unknown">Bir hata oluştu. Lütfen tekrar dene.</string>
+</resources>
