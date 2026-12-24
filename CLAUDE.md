@@ -42,7 +42,7 @@ Kaynak belgeler: "7Stars – Proje Tanıtım ve Ekip Rehberi" ve "7Stars – Git
 
 **Puanlama:** Her kriter 1–7. Zorluk ve İş yükünde düşük değer dersin daha rahat geçtiği anlamına gelir (1 = çok kolay / çok az, 7 = çok zor / çok fazla). Ortalamalar ders, hoca ve "ders + hoca" ikilisi için ayrı tutulur.
 
-**Tasarım:** Figma: https://www.figma.com/design/SOpXYkMoFdAwd48sf2RyFu/Untitled. Ana renk mor (#5B4FE6), beyaz kartlar, yuvarlak köşeler. Tasarım hâlâ değişiyor; tasarıma bağlı işlerde son hal için kullanıcıya Figma'yı sor.
+**Tasarım:** Figma: https://www.figma.com/design/SOpXYkMoFdAwd48sf2RyFu/Untitled. Ana renk mor (#6155F5, Figma `Accents/Indigo`), lacivert yazı ve ikonlar (#13294B), font Plus Jakarta Sans, beyaz kartlar, yuvarlak köşeler. Asıl kaynak Figma dosyasıdır; `7stars-tasarim/` içindeki PNG'ler ilk teslimden kalma ve bazı yerlerde eski. Değerler Figma Dev Mode'dan (veya Figma MCP bağlantısından) okunur, PNG'den ölçülmez. Tasarım hâlâ değişiyor; tasarıma bağlı işlerde son hal için kullanıcıya Figma'yı sor.
 
 ## Teknik yapı
 
@@ -52,7 +52,7 @@ Kaynak belgeler: "7Stars – Proje Tanıtım ve Ekip Rehberi" ve "7Stars – Git
 | Mimari | MVVM + Repository, Hilt. Akış: Ekran → ViewModel → Repository → veri kaynağı |
 | Kimlik | Firebase Authentication (e-posta + şifre) |
 | Veritabanı | Cloud Firestore (güvenlik kuralları: yalnızca doğrulanmış öğrenci yazar, herkes sadece kendi değerlendirmesini düzenler) |
-| Sunucu | Firebase Cloud Functions: ortalamaları ve faydalı oy sayılarını günceller (Blaze kararı açık, aşağıya bak) |
+| Sunucu | Cloud Functions kullanılmıyor (Blaze planı gerektiği için). Ortalamalar ve sayaçlar uygulama içinden tek `WriteBatch` ile güncellenir, doğruluğu Firestore kuralları denetler (Kişi 1 kararı, 16 Aralık 2026; ayrıntı `docs/ARCHITECTURE.md`) |
 | Yerel önbellek | Room: ders ve hoca listeleri internetsiz görüntülenebilir |
 | Veri aktarımı | `scripts/` altında Python |
 | Test | JUnit, Compose UI testleri, Firebase Emulator Suite |
@@ -115,15 +115,30 @@ scripts/               Kişi 2 – yeditepeders.com veri çekme ve aktarma (Pyth
 - Metinler: herkes kendi dosyasını kullanır (`strings_navigation.xml`, `strings_auth.xml`, `strings_course.xml` …). Tek `strings.xml`'e ekleme yapma (yalnızca `app_name` orada).
 - `ui/components/` Kişi 3'ündür. Kişi 2 ihtiyaç duyarsa önce kendi klasöründe geçici yazar, sonra Kişi 3'e taşıtır.
 
-## Mevcut durum (iskelet)
+## Mevcut durum
 
-H1 iskeleti kuruldu:
+**Uygulama iskeleti ve gezinme (Kişi 3)**
 - `MainActivity` → `SevenStarsTheme` → `SevenStarsApp` (Scaffold + alt menü + NavGraph).
 - `ui/navigation/Routes.kt`: tüm rota sabitleri ve `courseDetail(id)`, `instructorDetail(id)`, `rate(courseId)` yardımcıları.
-- `ui/navigation/SevenStarsNavGraph.kt`: başlangıç `auth`; giriş sonrası `discover`. Alt menü yalnızca 4 ana sekmede görünür; detay ve Değerlendir ekranları geri oklu, alt menüsüz.
-- Tüm ekranlar şimdilik `ui/components/PlaceholderScreen` kullanıyor; sahibi gerçek ekranı yazınca bu kullanım kaldırılır.
-- Tema geçici: `ui/theme/` içindeki renkler Figma ilk teslimine göre; kesin değerler H3'te (görev 16).
-- Alt menü ikonları `res/drawable/ic_nav_*.xml` vektörleri (material-icons kütüphanesi kullanılmıyor).
+- `ui/navigation/SevenStarsNavGraph.kt`: başlangıç `splash`. Açılış ekranı oturumu kontrol eder: oturum açık ve e-posta doğrulanmışsa `discover`, değilse `auth`; açılış ekranı yığında kalmaz. Alt menü yalnızca 4 ana sekmede görünür; detay ve Değerlendir ekranları geri oklu, alt menüsüz. Sekme geçişinde yığının kökü `discover`'dır (geri tuşu sekmelerden Keşfet'e döner).
+- Alt menü (`BottomNavBar`) Figma "Alt Menü"ye göre; ikonları `res/drawable/ic_nav_*.xml`, Figma'nın orijinal vektörleri (material-icons kütüphanesi kullanılmıyor).
+- Android 12+ sistem açılış görüntüsü ve pencere zemini mor (`res/values*/themes.xml`). Uygulama ikonu henüz şablondaki varsayılan ikon (görev 37'nin ikon kısmı).
+
+**Tema ve ortak bileşenler (Kişi 3)**
+- `ui/theme/`: renkler, yazı stilleri ve köşeler Figma değişkenlerinden. Figma yazı stillerinin Material 3 karşılıkları `Type.kt`'deki tabloda (ör. `headlineMedium` = Başlık/Ekran, `titleSmall` = Etiket/Menü). M3'te karşılığı olmayan renkler `SevenStarsTheme.extendedColors` içinde (yıldız, vurgu, bilgi notu …).
+- `ui/components/`: `PrimaryButton`, `SecondaryButton`, `LabeledTextField`, `SegmentedTabs`, `InfoBanner`, `CircleBackButton`, `TextLink`, `SevenStarsCard`, `CodeBadge`, `SelectablePill`, `SectionHeader`, `LoadingContent` / `EmptyContent` / `ErrorContent` ve puan bileşenleri (`Ratings.kt`: `StarRating`, `StarScore`, `RatingSummaryCard`, `CriteriaCard`, `CriterionBar`, `StarRatingInput`, `formatScore`, kriter adları için `labelRes()`).
+- `Chips.kt`, `SectionHeader.kt` ve `SevenStarsCard.kt` henüz Figma'daki Keşfet çerçevesiyle tek tek karşılaştırılmadı.
+
+**Ekranlar**
+- Bitti (Kişi 3, `ui/auth/`): açılış, Giriş / Kayıt, E-posta doğrulama, Şifremi unuttum. Firebase'e bağlı ve gerçek hesapla test edildi.
+- Yalnızca görünüm (Kişi 3): Yeni Şifre (`NewPasswordContent`). Kişi 1 uygulama içi şifre sıfırlamayı ve bağlantı (deep link) ayarını yazınca bağlanacak.
+- Geri kalan ekranlar (Keşfet, Ara, Ders/Hoca detay, Favoriler, Değerlendir, Profil) şimdilik `ui/components/PlaceholderScreen` kullanıyor; sahibi gerçek ekranı yazınca bu kullanım kaldırılır.
+
+**Backend (Kişi 1)**
+- `domain/`: modeller (`AppResult`, `AppError`, `AuthUser`, `RatingSummary`, kriter enum'ları …) ve repository arayüzleri; `data/remote/`: Firebase Auth ve Firestore repository'leri; `di/`: Hilt modülleri; `firestore.rules` ve `tests/firestore-rules` altındaki kural testleri; imzalı sürüm ayarı (`docs/RELEASE.md`). Mimari ve anonimlik kararları `docs/ARCHITECTURE.md`'de.
+
+**Veri (Kişi 2)**
+- `scripts/`: yeditepeders.com analizi, veri çekme ve Firestore'a aktarma scriptleri. `data/local/` (Room) henüz boş.
 
 **Gezinme sözleşmesi:** Ekranlar `NavController`'ı tanımaz; sadece `onCourseClick: (String) -> Unit`, `onBack: () -> Unit` gibi lambda'lar alır. Bağlantıları NavGraph kurar. Bir ekranın parametre listesini değiştirmek NavGraph'ı etkiler; bu durumda Kişi 3'e haber verilmesi gerektiğini belirt.
 
@@ -132,7 +147,7 @@ H1 iskeleti kuruldu:
 - **Compose:** Her ekran/bileşen `modifier: Modifier = Modifier` parametresi alır ve onu en dış öğeye uygular. Durum (state) yukarı taşınır (state hoisting); ekran içeriği ViewModel'den bağımsız bir `XxxContent(uiState, onEvent…)` composable'ında yazılır, böylece Preview ve UI testi kolaylaşır. Her anlamlı bileşene `@Preview` ekle.
 - **ViewModel:** Durumu `StateFlow<XxxUiState>` olarak açar; tek seferlik olaylar için ayrı akış kullanılır. İş mantığı ekranda değil ViewModel/Repository'de.
 - **Durumlar:** Veri gösteren her ekranda **yükleniyor, boş liste ve hata** durumları ele alınır (ders değerlendirmesinde "error handling" kriteri var). Tasarımı yoksa M3 varsayılanlarıyla sade bir hal yap ve kullanıcıya tasarımının olmadığını belirt.
-- **Tema:** Renk ve yazı tiplerini sabit kodlama; `MaterialTheme.colorScheme` / `MaterialTheme.typography` kullan.
+- **Tema:** Renk ve yazı tiplerini sabit kodlama; `MaterialTheme.colorScheme` / `MaterialTheme.typography` / `SevenStarsTheme.extendedColors` kullan. Ölçüler (boşluk, yükseklik, köşe) Figma'daki değerlerle birebir yazılır. Satır yüksekliği fontun kendisinden küçük olan tek satırlık yazılarda (ör. büyük puan, logo yazısı) Figma'daki kutu için `Modifier.lineHeightBox(style)` kullan.
 - **Metinler:** Kullanıcıya görünen metinler sahibinin `strings_*.xml` dosyasına. (`PlaceholderScreen` içindeki geçici metinler istisna.)
 - **Kalite:** PR'da deneme için bırakılmış `Log`, sabit şifre veya yorum satırına alınmış eski kod kalmaz.
 
@@ -161,7 +176,7 @@ gradlew.bat lint                     # lint
 
 ## Firebase ve veri
 
-- `google-services.json` `app/` klasörüne konur. Repo özel olduğu sürece commit edilebilir; repo herkese açılırsa önce `.gitignore`'a alınır.
+- `google-services.json` `app/` klasörüne konur. `.gitignore`'da; repoya eklenmez, dosyayı Kişi 1 ekip üyelerine ayrıca verir. Dosya yoksa proje derlenmez.
 - Geliştirme sırasında deneme yorumları **gerçek veritabanına değil Firebase Emulator Suite'e** yazılır. Gerçek ders/hoca verisini yalnızca Kişi 2'nin aktarma scripti yazar.
 - Mail alan adı kısıtı yalnızca arayüzde değil Firestore kurallarında da uygulanmalı (`request.auth.token.email` `@std.yeditepe.edu.tr` ile biter ve `email_verified == true`).
 
@@ -188,9 +203,16 @@ gradlew.bat lint                     # lint
 
 - Hoca sayfasında "Ulaşılabilirlik" kriteri var, Değerlendir formunda yok; puanın kaynağı görsel iletişim ekibiyle netleşecek.
 - Aynı ders bazı ekranlarda CSE 344, bazılarında VCD 344; kayıt sekmesi başlığı "Tekrar hoş geldin"; yeni şifre ekranının butonu "Giriş yap"; bazı ders detay sayfaları farklı tasarlanmış.
-- Tasarımı olmayan ekranlar: Tümü listeleri, yorum düzenleme/silme, Bildir penceresi, Bildirimler, boş liste ve hata durumları.
-- Cloud Functions için Blaze (kullandıkça öde) planı gerekiyor. İstenmezse ortalamalar uygulama içinden Firestore transaction'larıyla güncellenir. Karar Kişi 1'de.
+- Değerlendir formunda seçilmemiş yıldızlar Figma'da #FFFFFE (beyaz kartta görünmüyor). Şimdilik Figma'daki gibi; tasarım ekibinin cevabı bekleniyor.
+- Kayıt Ol çerçevesinde alanlara sabit yükseklik verilmiş (Giriş çerçevesinde yok); uygulama Giriş'teki gibi yapıldı. Tasarım ekibine iletildi.
+- Tasarımı olmayan ekranlar: Tümü listeleri, yorum düzenleme/silme, Bildir penceresi, Bildirimler, KVKK ve topluluk kuralları sayfası, boş liste ve hata durumları. Açılış ekranı giriş ekranının marka alanından türetildi, tasarım ekibine gönderildi.
 - Teslim tarihi ve haftaların takvimdeki karşılığı.
+
+### Verilmiş kararlar (kayıt için)
+- Logo: Figma'daki Giriş ekranında yer alan yeni logo (`res/drawable-nodpi/logo_7stars.png`); uygulama ikonu da bu logonun aynısı olacak.
+- Giriş ekranlarında beyaz panelin köşelerinde Figma çerçevesinin #915FB5 zemini görünüyordu; tasarım hatası sayıldı, mor yapıldı.
+- Şifre sıfırlama uygulama içinde yapılacak (Firebase'in web sayfası kullanılmayacak); Kişi 1 yazacak.
+- Ortalamalar Cloud Functions yerine uygulama içinden güncelleniyor (Kişi 1, bkz. Teknik yapı).
 
 ## ACM 431 değerlendirme kriterleri (hatırlatma)
 
