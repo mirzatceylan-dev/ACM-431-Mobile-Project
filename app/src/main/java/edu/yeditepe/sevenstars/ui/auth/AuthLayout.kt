@@ -93,11 +93,20 @@ private fun headerHeight() = with(LocalDensity.current) {
         MaterialTheme.typography.displayMedium.lineHeight.toDp() + HeaderBottomPadding
 }
 
-/** Logo ve uygulama adı. */
+/** Logo ve uygulama adı; mor üst alan için Figma boşluklarıyla. */
 @Composable
 private fun AuthHeader(modifier: Modifier = Modifier) {
+    BrandMark(modifier = modifier.padding(top = HeaderTopPadding, bottom = HeaderBottomPadding))
+}
+
+/**
+ * 7Stars logosu (72 dp, 20 dp köşe) ve altında 12 dp boşlukla "7Stars" yazısı (Figma "Marka alanı").
+ * Giriş ekranlarının üst alanında ve açılış ekranında kullanılır.
+ */
+@Composable
+internal fun BrandMark(modifier: Modifier = Modifier) {
     Column(
-        modifier = modifier.padding(top = HeaderTopPadding, bottom = HeaderBottomPadding),
+        modifier = modifier,
         verticalArrangement = Arrangement.spacedBy(12.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
     ) {
@@ -149,7 +158,7 @@ internal fun AuthPanelTitle(text: String, modifier: Modifier = Modifier) {
 
 /** Mor başlık alanında durum çubuğu ikonları okunsun diye ekrandayken ikonları beyaz yapar. */
 @Composable
-private fun LightStatusBarIcons() {
+internal fun LightStatusBarIcons() {
     val view = LocalView.current
     if (view.isInEditMode) return
     DisposableEffect(view) {

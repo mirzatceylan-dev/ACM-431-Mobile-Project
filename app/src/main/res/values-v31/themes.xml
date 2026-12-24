@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Android 12+ sistem açılış görüntüsü: düz mor, ikonsuz. Logo bizim açılış ekranımızda (SplashScreen) görünür. -->
+    <style name="Theme.SevenStars" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/brand_indigo</item>
+        <item name="android:windowSplashScreenBackground">@color/brand_indigo</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@android:color/transparent</item>
+    </style>
+</resources>

@@ -4,7 +4,8 @@ package edu.yeditepe.sevenstars.ui.navigation
  * Uygulamadaki tüm rotalar. Yeni ekran için rota Kişi 3'ten istenir.
  */
 object Routes {
-    // Giriş akışı (alt menüsüz)
+    // Açılış ve giriş akışı (alt menüsüz)
+    const val SPLASH = "splash"
     const val AUTH = "auth"
     const val VERIFY_EMAIL = "verify_email"
     const val FORGOT_PASSWORD = "forgot_password"

@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
 
-    <style name="Theme.SevenStars" parent="android:Theme.Material.Light.NoActionBar" />
+    <!-- Pencere zemini mor (#6155F5): uygulama açılırken Compose çizene kadar beyaz ekran görünmesin. -->
+    <style name="Theme.SevenStars" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/brand_indigo</item>
+    </style>
 </resources>
