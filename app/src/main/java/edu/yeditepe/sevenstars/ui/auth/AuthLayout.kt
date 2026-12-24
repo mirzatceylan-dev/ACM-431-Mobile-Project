@@ -17,7 +17,6 @@ import androidx.compose.foundation.layout.imePadding
 import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.layout.wrapContentHeight
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
@@ -40,6 +39,7 @@ import androidx.compose.ui.unit.dp
 import androidx.core.view.WindowCompat
 import edu.yeditepe.sevenstars.R
 import edu.yeditepe.sevenstars.ui.theme.SevenStarsTheme
+import edu.yeditepe.sevenstars.ui.theme.lineHeightBox
 
 // Figma "Marka alanı": üst 72, alt 36 dp boşluk, logo ile yazı arası 12 dp.
 private val HeaderTopPadding = 72.dp
@@ -109,16 +109,13 @@ private fun AuthHeader(modifier: Modifier = Modifier) {
                 .size(LogoSize)
                 .clip(MaterialTheme.shapes.large),
         )
-        // Figma'da yazı kutusu 37,4 dp (34 × 1,1); font daha yüksek olduğu için yer elle veriliyor,
-        // taşan kısım ortalanır ve kesilmez.
+        // Figma'da yazı kutusu 37,4 dp (34 × 1,1); bkz. lineHeightBox.
         val logoTextStyle = MaterialTheme.typography.displayMedium
         Text(
             text = stringResource(R.string.app_name),
             style = logoTextStyle,
             color = MaterialTheme.colorScheme.onPrimary,
-            modifier = Modifier
-                .height(with(LocalDensity.current) { logoTextStyle.lineHeight.toDp() })
-                .wrapContentHeight(unbounded = true),
+            modifier = Modifier.lineHeightBox(logoTextStyle),
         )
     }
 }

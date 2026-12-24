@@ -3,4 +3,28 @@
 <resources>
     <string name="common_retry">Tekrar dene</string>
     <string name="common_loading">Yükleniyor…</string>
+
+    <!-- Puan gösterimi (Figma: Puan kartı, Kriterler, Puan Girişi) -->
+    <plurals name="rating_count">
+        <item quantity="one">%1$d değerlendirme</item>
+        <item quantity="other">%1$d değerlendirme</item>
+    </plurals>
+    <string name="rating_out_of_seven">7 üzerinden ortalama</string>
+    <!-- Henüz puan yokken sayı yerine gösterilir (tasarımı yok) -->
+    <string name="rating_missing">–</string>
+    <!-- Ekran okuyucu metinleri -->
+    <string name="rating_stars_description">7 üzerinden %1$s</string>
+    <plurals name="rating_input_star_description">
+        <item quantity="one">%1$d yıldız</item>
+        <item quantity="other">%1$d yıldız</item>
+    </plurals>
+
+    <!-- Kriter adları (ders ve hoca puanları) -->
+    <string name="criterion_satisfaction">Memnuniyet</string>
+    <string name="criterion_difficulty">Zorluk</string>
+    <string name="criterion_workload">İş yükü</string>
+    <string name="criterion_teaching">Anlatım</string>
+    <string name="criterion_grading">Notlandırma</string>
+    <string name="criterion_accessibility">Ulaşılabilirlik</string>
+    <string name="criteria_footnote">Zorluk ve iş yükünde düşük değer, dersin daha rahat geçtiği anlamına gelir.</string>
 </resources>
