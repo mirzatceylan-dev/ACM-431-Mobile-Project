@@ -1,9 +1,7 @@
 package edu.yeditepe.sevenstars.ui.auth
 
-import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.text.KeyboardActions
@@ -12,7 +10,6 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.SnackbarHost
 import androidx.compose.material3.SnackbarHostState
-import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
@@ -23,9 +20,7 @@ import androidx.compose.ui.platform.LocalResources
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.input.KeyboardType
-import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.tooling.preview.Preview
-import androidx.compose.ui.unit.dp
 import androidx.hilt.navigation.compose.hiltViewModel
 import edu.yeditepe.sevenstars.R
 import edu.yeditepe.sevenstars.ui.components.LabeledTextField
@@ -33,8 +28,8 @@ import edu.yeditepe.sevenstars.ui.components.PrimaryButton
 import edu.yeditepe.sevenstars.ui.theme.SevenStarsTheme
 
 /**
- * Şifre sıfırlama: e-posta girilir, Firebase sıfırlama bağlantısı gönderir.
- * Tasarım: 7stars-tasarim/00-genel-bakis'teki ilk "Yeni Şifre Belirle" çerçevesi (yalnızca küçük hali var).
+ * Şifre sıfırlama: e-posta girilir, sıfırlama bağlantısı gönderilir.
+ * Tasarım: Figma "şifre belirleme" çerçevesi.
  */
 @Composable
 fun ForgotPasswordScreen(
@@ -79,15 +74,7 @@ fun ForgotPasswordContent(
         snackbarHost = { SnackbarHost(snackbarHostState, modifier = Modifier.navigationBarsPadding()) },
     ) { innerPadding ->
         AuthCardLayout(modifier = Modifier.padding(innerPadding)) {
-            Spacer(Modifier.height(64.dp))
-            Text(
-                text = stringResource(R.string.reset_title),
-                style = MaterialTheme.typography.titleLarge,
-                color = MaterialTheme.colorScheme.onSurface,
-                textAlign = TextAlign.Center,
-                modifier = Modifier.fillMaxWidth(),
-            )
-            Spacer(Modifier.height(40.dp))
+            AuthPanelTitle(text = stringResource(R.string.reset_title), modifier = Modifier.fillMaxWidth())
             LabeledTextField(
                 value = uiState.email,
                 onValueChange = onEmailChange,
@@ -97,7 +84,6 @@ fun ForgotPasswordContent(
                 keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Email, imeAction = ImeAction.Done),
                 keyboardActions = KeyboardActions(onDone = { onSubmit() }),
             )
-            Spacer(Modifier.height(20.dp))
             PrimaryButton(
                 text = stringResource(R.string.reset_button_send),
                 onClick = onSubmit,

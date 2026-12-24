@@ -10,6 +10,7 @@ enum class AuthFieldError(@StringRes val messageRes: Int) {
     NOT_STUDENT_EMAIL(R.string.auth_error_not_student_email),
     WEAK_PASSWORD(R.string.auth_error_weak_password),
     EMAIL_IN_USE(R.string.auth_error_email_in_use),
+    PASSWORD_MISMATCH(R.string.auth_error_password_mismatch),
 }
 
 /** Alanla ilgisi olmayan hataların snackbar metni. */

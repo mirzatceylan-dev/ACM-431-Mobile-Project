@@ -2,22 +2,25 @@ package edu.yeditepe.sevenstars.ui.auth
 
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.SnackbarHost
 import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
@@ -37,9 +40,10 @@ import edu.yeditepe.sevenstars.ui.components.CircleBackButton
 import edu.yeditepe.sevenstars.ui.components.InfoBanner
 import edu.yeditepe.sevenstars.ui.components.PrimaryButton
 import edu.yeditepe.sevenstars.ui.components.SecondaryButton
+import edu.yeditepe.sevenstars.ui.components.TextLink
 import edu.yeditepe.sevenstars.ui.theme.SevenStarsTheme
 
-/** E-posta doğrulama ekranı (7stars-tasarim/02-eposta-dogrula). */
+/** E-posta doğrulama ekranı (Figma: 02 · E-posta doğrulama). */
 @Composable
 fun VerifyEmailScreen(
     onVerified: () -> Unit,
@@ -99,69 +103,77 @@ fun VerifyEmailContent(
         Column(
             modifier = Modifier
                 .fillMaxSize()
-                .padding(innerPadding)
-                .padding(horizontal = 24.dp),
-            horizontalAlignment = Alignment.CenterHorizontally,
+                .padding(innerPadding),
         ) {
-            Spacer(Modifier.height(16.dp))
-            CircleBackButton(onClick = onBack, modifier = Modifier.align(Alignment.Start))
-            Spacer(Modifier.height(28.dp))
-            Box(
-                modifier = Modifier
-                    .size(88.dp)
-                    .background(MaterialTheme.colorScheme.surfaceContainerHigh, CircleShape),
-                contentAlignment = Alignment.Center,
-            ) {
-                Icon(
-                    painter = painterResource(R.drawable.ic_mail),
-                    contentDescription = null,
-                    tint = MaterialTheme.colorScheme.secondary,
-                    modifier = Modifier.size(36.dp),
-                )
-            }
-            Spacer(Modifier.height(24.dp))
-            Text(
-                text = stringResource(R.string.verify_title),
-                style = MaterialTheme.typography.headlineLarge,
-                color = MaterialTheme.colorScheme.onSurface,
-                textAlign = TextAlign.Center,
+            // Figma "Üst çubuk": üst 16, yan 16, alt 8 dp
+            CircleBackButton(
+                onClick = onBack,
+                modifier = Modifier.padding(start = 16.dp, top = 16.dp, end = 16.dp, bottom = 8.dp),
             )
-            Spacer(Modifier.height(12.dp))
-            Text(
-                text = stringResource(R.string.verify_body, uiState.email),
-                style = MaterialTheme.typography.bodyLarge,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-                textAlign = TextAlign.Center,
-            )
-            Spacer(Modifier.height(20.dp))
-            InfoBanner(text = stringResource(R.string.verify_spam_hint), modifier = Modifier.fillMaxWidth())
+            // Figma "İçerik": üst 24, yan 24, alt 28 dp; öğeler arası 16 dp.
+            // Küçük ekranda kaydırılabilir; yer varsa butonlar en alta yaslanır.
+            BoxWithConstraints(modifier = Modifier.weight(1f).fillMaxWidth()) {
+                Column(
+                    modifier = Modifier
+                        .verticalScroll(rememberScrollState())
+                        .heightIn(min = maxHeight)
+                        .padding(start = 24.dp, top = 24.dp, end = 24.dp, bottom = 28.dp),
+                    verticalArrangement = Arrangement.spacedBy(16.dp),
+                    horizontalAlignment = Alignment.CenterHorizontally,
+                ) {
+                    Box(
+                        modifier = Modifier
+                            .size(88.dp)
+                            .background(MaterialTheme.colorScheme.secondaryContainer, CircleShape),
+                        contentAlignment = Alignment.Center,
+                    ) {
+                        Icon(
+                            painter = painterResource(R.drawable.ic_mail),
+                            contentDescription = null,
+                            tint = MaterialTheme.colorScheme.secondary,
+                            modifier = Modifier.size(40.dp),
+                        )
+                    }
+                    Text(
+                        text = stringResource(R.string.verify_title),
+                        style = MaterialTheme.typography.headlineLarge,
+                        color = MaterialTheme.colorScheme.onSurface,
+                        textAlign = TextAlign.Center,
+                        modifier = Modifier.fillMaxWidth(),
+                    )
+                    Text(
+                        text = stringResource(R.string.verify_body, uiState.email),
+                        style = MaterialTheme.typography.bodyLarge,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        textAlign = TextAlign.Center,
+                        modifier = Modifier.fillMaxWidth(),
+                    )
+                    InfoBanner(text = stringResource(R.string.verify_spam_hint), modifier = Modifier.fillMaxWidth())
 
-            Spacer(Modifier.weight(1f))
+                    Spacer(Modifier.weight(1f))
 
-            PrimaryButton(
-                text = stringResource(R.string.verify_button_done),
-                onClick = onVerifiedClick,
-                loading = uiState.isChecking,
-                enabled = !uiState.isResending,
-                modifier = Modifier.fillMaxWidth(),
-            )
-            Spacer(Modifier.height(16.dp))
-            SecondaryButton(
-                text = stringResource(R.string.verify_button_resend),
-                onClick = onResendClick,
-                loading = uiState.isResending,
-                enabled = !uiState.isChecking,
-                modifier = Modifier.fillMaxWidth(),
-            )
-            Spacer(Modifier.height(8.dp))
-            TextButton(onClick = onUseDifferentEmail, enabled = !busy) {
-                Text(
-                    text = stringResource(R.string.verify_use_different_email),
-                    style = MaterialTheme.typography.titleSmall,
-                    color = MaterialTheme.colorScheme.secondary,
-                )
+                    PrimaryButton(
+                        text = stringResource(R.string.verify_button_done),
+                        onClick = onVerifiedClick,
+                        loading = uiState.isChecking,
+                        enabled = !uiState.isResending,
+                        modifier = Modifier.fillMaxWidth(),
+                    )
+                    SecondaryButton(
+                        text = stringResource(R.string.verify_button_resend),
+                        onClick = onResendClick,
+                        loading = uiState.isResending,
+                        enabled = !uiState.isChecking,
+                        modifier = Modifier.fillMaxWidth(),
+                    )
+                    TextLink(
+                        text = stringResource(R.string.verify_use_different_email),
+                        onClick = onUseDifferentEmail,
+                        enabled = !busy,
+                        modifier = Modifier.fillMaxWidth(),
+                    )
+                }
             }
-            Spacer(Modifier.height(8.dp))
         }
     }
 }
