@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Figma: "Puan" / "Puan Girişi" yıldızı ve ikon/star (aynı şekil, 30 × 30 çizim alanı). Renk koddan verilir. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="30dp"
+    android:height="30dp"
+    android:viewportWidth="30"
+    android:viewportHeight="30">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M15,2.5L18.625,11.125L27.5,11.875L20.75,17.75L22.75,26.5L15,21.75L7.25,26.5L9.25,17.75L2.5,11.875L11.375,11.125L15,2.5Z" />
+</vector>

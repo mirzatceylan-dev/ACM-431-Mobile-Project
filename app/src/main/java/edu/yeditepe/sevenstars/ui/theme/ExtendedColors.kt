@@ -10,8 +10,13 @@ import androidx.compose.ui.graphics.Color
  */
 @Immutable
 data class ExtendedColors(
+    /** Dolu yıldız (renk/vurgu) ve boş yıldız (kenar/ayırıcı). */
     val star: Color,
     val starEmpty: Color,
+    /** Değerlendir formunda seçilmemiş yıldız. */
+    val starInputEmpty: Color,
+    /** Kriter çubuğu dolgusu ve büyük puan yazısı (Grays/Black). */
+    val strong: Color,
     /** Sarı vurgu (renk/vurgu). */
     val accent: Color,
     /** Bilgi notu zemini ve yazısı (renk/vurgu-zemin, renk/vurgu-yazı). */
@@ -22,8 +27,10 @@ data class ExtendedColors(
 )
 
 internal val LightExtendedColors = ExtendedColors(
-    star = StarFilled,
-    starEmpty = StarEmpty,
+    star = Accent,
+    starEmpty = Divider,
+    starInputEmpty = StarInputEmpty,
+    strong = BarFill,
     accent = Accent,
     accentContainer = AccentContainer,
     onAccentContainer = OnAccentContainer,
@@ -31,8 +38,10 @@ internal val LightExtendedColors = ExtendedColors(
 )
 
 internal val DarkExtendedColors = ExtendedColors(
-    star = StarFilled,
+    star = Accent,
     starEmpty = StarEmptyDark,
+    starInputEmpty = StarEmptyDark,
+    strong = TextPrimaryDark,
     accent = Accent,
     accentContainer = AccentContainerDark,
     onAccentContainer = OnAccentContainerDark,

@@ -24,9 +24,9 @@ val AccentContainer = Color(0xFFFFF4D6)  // renk/vurgu-zemin: bilgi notu zemini
 val OnAccentContainer = Color(0xFF8A5A00) // renk/vurgu-yazı: bilgi notu yazısı
 val ErrorRed = Color(0xFFB42318)         // durum/hata
 
-// Yıldızlar: kesin değerler görev 17'de Figma'dan alınacak
-val StarFilled = Color(0xFFE0AB3D)
-val StarEmpty = Color(0xFFDBDEE6)
+// Puan gösterimi (Figma "Puan", "Puan Girişi", "Kriter Çubuğu")
+val StarInputEmpty = Color(0xFFFFFFFE)   // Puan Girişi'nde seçilmemiş yıldız
+val BarFill = Color(0xFF000000)          // Grays/Black: kriter çubuğu dolgusu, büyük puan
 
 // Koyu tema (görev 45, isteğe bağlı): Figma'da yok, şimdilik yalnızca okunabilir karşılıklar
 val IndigoLight = Color(0xFFC4BFFF)
