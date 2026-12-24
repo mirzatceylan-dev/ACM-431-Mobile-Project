@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sahibi: Kişi 3 – ortak bileşenlerin metinleri -->
+<resources>
+    <string name="common_retry">Tekrar dene</string>
+    <string name="common_loading">Yükleniyor…</string>
+</resources>
