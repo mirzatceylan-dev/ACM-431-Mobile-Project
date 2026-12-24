@@ -42,14 +42,14 @@ fun CircleBackButton(
         modifier = modifier.size(40.dp),
         shape = CircleShape,
         color = if (onPrimary) Color.Transparent else MaterialTheme.colorScheme.surface,
-        contentColor = if (onPrimary) MaterialTheme.colorScheme.onPrimary else MaterialTheme.colorScheme.secondary,
+        contentColor = if (onPrimary) MaterialTheme.colorScheme.onPrimary else MaterialTheme.colorScheme.onSurface,
         border = if (onPrimary) BorderStroke(1.5.dp, MaterialTheme.colorScheme.onPrimary) else null,
     ) {
         Box(contentAlignment = Alignment.Center) {
             Icon(
                 painter = painterResource(R.drawable.ic_chevron_left),
                 contentDescription = stringResource(R.string.nav_back),
-                modifier = Modifier.size(24.dp),
+                modifier = Modifier.size(22.dp),
             )
         }
     }

@@ -30,16 +30,16 @@ fun InfoBanner(
     Surface(
         modifier = modifier,
         shape = MaterialTheme.shapes.medium,
-        color = colors.warningContainer,
-        contentColor = colors.onWarningContainer,
+        color = colors.accentContainer,
+        contentColor = colors.onAccentContainer,
     ) {
         Row(
-            modifier = Modifier.padding(horizontal = 16.dp, vertical = 14.dp),
+            modifier = Modifier.padding(horizontal = 14.dp, vertical = 12.dp),
             verticalAlignment = Alignment.CenterVertically,
         ) {
-            Icon(painterResource(icon), contentDescription = null, modifier = Modifier.size(24.dp))
-            Spacer(Modifier.width(12.dp))
-            Text(text = text, style = MaterialTheme.typography.bodyMedium)
+            Icon(painterResource(icon), contentDescription = null, modifier = Modifier.size(20.dp))
+            Spacer(Modifier.width(10.dp))
+            Text(text = text, style = MaterialTheme.typography.bodySmall)
         }
     }
 }

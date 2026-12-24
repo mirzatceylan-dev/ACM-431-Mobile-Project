@@ -1,11 +1,13 @@
 package edu.yeditepe.sevenstars.ui.components
 
 import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.selection.selectableGroup
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -17,6 +19,9 @@ import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import edu.yeditepe.sevenstars.ui.theme.SevenStarsTheme
+
+// Figma: kap 14 dp, seçili sekme 12 dp köşeli.
+private val ContainerShape = RoundedCornerShape(14.dp)
 
 /**
  * Gri zemin üzerinde beyaz seçili sekmeli iki (veya daha çok) seçenek: "Giriş yap / Kayıt ol",
@@ -31,10 +36,11 @@ fun SegmentedTabs(
 ) {
     Row(
         modifier = modifier
-            .clip(MaterialTheme.shapes.medium)
+            .clip(ContainerShape)
             .background(MaterialTheme.colorScheme.surfaceContainer)
             .padding(4.dp)
             .selectableGroup(),
+        horizontalArrangement = Arrangement.spacedBy(4.dp),
     ) {
         options.forEachIndexed { index, label ->
             val selected = index == selectedIndex
@@ -44,16 +50,16 @@ fun SegmentedTabs(
                     .clip(MaterialTheme.shapes.small)
                     .background(if (selected) MaterialTheme.colorScheme.surface else Color.Transparent)
                     .selectable(selected = selected, role = Role.Tab, onClick = { onSelect(index) })
-                    .padding(vertical = 8.dp),
+                    .padding(vertical = 10.dp),
                 contentAlignment = Alignment.Center,
             ) {
                 Text(
                     text = label,
-                    style = MaterialTheme.typography.titleSmall,
+                    style = MaterialTheme.typography.labelMedium,
                     color = if (selected) {
-                        MaterialTheme.colorScheme.onSurface
+                        MaterialTheme.colorScheme.secondary
                     } else {
-                        SevenStarsTheme.extendedColors.textMuted
+                        MaterialTheme.colorScheme.onSurfaceVariant
                     },
                 )
             }

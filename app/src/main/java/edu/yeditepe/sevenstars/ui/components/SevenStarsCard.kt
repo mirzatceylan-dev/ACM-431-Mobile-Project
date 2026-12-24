@@ -50,7 +50,7 @@ fun SevenStarsCard(
     }
 }
 
-@Preview(showBackground = true, backgroundColor = 0xFFF5F6FA)
+@Preview(showBackground = true, backgroundColor = 0xFFF4F6FA)
 @Composable
 private fun SevenStarsCardPreview() {
     SevenStarsTheme {

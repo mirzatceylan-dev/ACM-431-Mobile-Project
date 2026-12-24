@@ -7,39 +7,38 @@ import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.ReadOnlyComposable
-import androidx.compose.ui.graphics.Color
 
 private val LightColorScheme = lightColorScheme(
-    primary = Purple,
-    onPrimary = Color.White,
-    primaryContainer = PurpleContainer,
-    onPrimaryContainer = OnPurpleContainer,
+    primary = Indigo,
+    onPrimary = CardSurface,
     secondary = Navy,
-    onSecondary = Color.White,
-    background = Background,
+    onSecondary = CardSurface,
+    secondaryContainer = NavyContainer,
+    onSecondaryContainer = Navy,
+    background = ScreenBackground,
     onBackground = TextPrimary,
-    surface = Surface,
+    surface = CardSurface,
     onSurface = TextPrimary,
-    surfaceVariant = SurfaceContainer,
+    surfaceVariant = ScreenBackground,
     onSurfaceVariant = TextSecondary,
-    surfaceContainerLowest = Surface,
-    surfaceContainerLow = Surface,
-    surfaceContainer = SurfaceContainer,
-    surfaceContainerHigh = SurfaceContainerHigh,
-    surfaceContainerHighest = SurfaceContainerHigh,
+    surfaceContainerLowest = CardSurface,
+    surfaceContainerLow = CardSurface,
+    surfaceContainer = ScreenBackground,
+    surfaceContainerHigh = NavyContainer,
+    surfaceContainerHighest = NavyContainer,
     outline = Outline,
-    outlineVariant = OutlineVariant,
+    outlineVariant = Divider,
     error = ErrorRed,
 )
 
 // Koyu tema isteğe bağlı (görev 45); şimdilik yalnızca okunabilir bir karşılık.
 private val DarkColorScheme = darkColorScheme(
-    primary = PurpleLight,
-    onPrimary = OnPurpleContainer,
-    primaryContainer = PurpleDarkContainer,
-    onPrimaryContainer = PurpleContainer,
-    secondary = PurpleLight,
-    onSecondary = OnPurpleContainer,
+    primary = IndigoLight,
+    onPrimary = OnIndigoLight,
+    secondary = IndigoLight,
+    onSecondary = OnIndigoLight,
+    secondaryContainer = SurfaceContainerHighDark,
+    onSecondaryContainer = TextPrimaryDark,
     background = BackgroundDark,
     onBackground = TextPrimaryDark,
     surface = SurfaceDark,
@@ -52,13 +51,13 @@ private val DarkColorScheme = darkColorScheme(
     surfaceContainerHigh = SurfaceContainerHighDark,
     surfaceContainerHighest = SurfaceContainerHighDark,
     outline = OutlineDark,
-    outlineVariant = OutlineVariantDark,
+    outlineVariant = DividerDark,
     error = ErrorRedDark,
 )
 
 /**
  * 7Stars uygulama teması. Marka rengi sabit kalsın diye dinamik renk (Android 12+) kullanılmıyor.
- * Renkler: MaterialTheme.colorScheme ve SevenStarsTheme.extendedColors (yıldız, uyarı kutusu …).
+ * Renkler: MaterialTheme.colorScheme ve SevenStarsTheme.extendedColors (yıldız, bilgi notu …).
  */
 @Composable
 fun SevenStarsTheme(

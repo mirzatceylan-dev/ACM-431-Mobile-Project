@@ -30,13 +30,13 @@ fun SectionHeader(
         Text(text = title, style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.onSurface)
         if (actionText != null) {
             TextButton(onClick = onActionClick) {
-                Text(text = actionText, style = MaterialTheme.typography.titleSmall, color = MaterialTheme.colorScheme.secondary)
+                Text(text = actionText, style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.secondary)
             }
         }
     }
 }
 
-@Preview(showBackground = true, backgroundColor = 0xFFF5F6FA)
+@Preview(showBackground = true, backgroundColor = 0xFFF4F6FA)
 @Composable
 private fun SectionHeaderPreview() {
     SevenStarsTheme {

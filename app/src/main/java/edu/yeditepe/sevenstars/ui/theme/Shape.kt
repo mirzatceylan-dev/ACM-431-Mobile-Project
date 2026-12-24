@@ -5,12 +5,13 @@ import androidx.compose.material3.Shapes
 import androidx.compose.ui.unit.dp
 
 /**
- * Köşe yuvarlaklıkları (tasarımdan ölçülen yaklaşık değerler):
- * small = rozet, sekme içi · medium = buton, input · large = kart · extraLarge = mor başlık alanı, alt sayfa
+ * Köşe yuvarlaklıkları (Figma):
+ * small = seçili sekme (12) · medium = buton, metin kutusu, bilgi notu (16)
+ * large = logo kutusu, kart (20) · extraLarge = giriş ekranındaki beyaz panel (28)
  */
 val Shapes = Shapes(
-    extraSmall = RoundedCornerShape(6.dp),
-    small = RoundedCornerShape(10.dp),
+    extraSmall = RoundedCornerShape(8.dp),
+    small = RoundedCornerShape(12.dp),
     medium = RoundedCornerShape(16.dp),
     large = RoundedCornerShape(20.dp),
     extraLarge = RoundedCornerShape(28.dp),

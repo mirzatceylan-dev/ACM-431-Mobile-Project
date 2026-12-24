@@ -7,7 +7,7 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -30,8 +30,10 @@ import androidx.compose.ui.unit.dp
 import edu.yeditepe.sevenstars.R
 import edu.yeditepe.sevenstars.ui.theme.SevenStarsTheme
 
-private val ButtonMinHeight = 54.dp
-private val ButtonPadding = PaddingValues(horizontal = 24.dp, vertical = 14.dp)
+// Figma: ana buton 54 dp, ikincil (çerçeveli) buton 50 dp yüksekliğinde.
+private val PrimaryButtonHeight = 54.dp
+private val SecondaryButtonHeight = 50.dp
+private val ButtonPadding = PaddingValues(horizontal = 24.dp)
 
 /**
  * Mor dolgu buton ("Giriş yap", "Bu dersi değerlendir").
@@ -49,7 +51,7 @@ fun PrimaryButton(
 ) {
     Button(
         onClick = { if (!loading) onClick() },
-        modifier = modifier.heightIn(min = ButtonMinHeight),
+        modifier = modifier.height(PrimaryButtonHeight),
         enabled = enabled,
         shape = MaterialTheme.shapes.medium,
         contentPadding = ButtonPadding,
@@ -70,7 +72,7 @@ fun SecondaryButton(
 ) {
     OutlinedButton(
         onClick = { if (!loading) onClick() },
-        modifier = modifier.heightIn(min = ButtonMinHeight),
+        modifier = modifier.height(SecondaryButtonHeight),
         enabled = enabled,
         shape = MaterialTheme.shapes.medium,
         border = BorderStroke(1.5.dp, MaterialTheme.colorScheme.outline),

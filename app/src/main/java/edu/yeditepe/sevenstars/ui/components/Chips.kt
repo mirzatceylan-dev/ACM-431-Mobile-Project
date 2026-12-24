@@ -33,7 +33,7 @@ fun CodeBadge(
         Text(
             text = text,
             modifier = Modifier.padding(horizontal = 12.dp, vertical = 4.dp),
-            style = MaterialTheme.typography.titleSmall,
+            style = MaterialTheme.typography.labelSmall,
         )
     }
 }
@@ -63,12 +63,12 @@ fun SelectablePill(
         Text(
             text = text,
             modifier = Modifier.padding(horizontal = 18.dp, vertical = 10.dp),
-            style = MaterialTheme.typography.titleSmall,
+            style = MaterialTheme.typography.labelMedium,
         )
     }
 }
 
-@Preview(showBackground = true, backgroundColor = 0xFFF5F6FA)
+@Preview(showBackground = true, backgroundColor = 0xFFF4F6FA)
 @Composable
 private fun ChipsPreview() {
     SevenStarsTheme {

@@ -12,28 +12,31 @@ import androidx.compose.ui.graphics.Color
 data class ExtendedColors(
     val star: Color,
     val starEmpty: Color,
-    val warningContainer: Color,
-    val onWarningContainer: Color,
-    val textMuted: Color,
-    val logoStar: Color,
+    /** Sarı vurgu (renk/vurgu). */
+    val accent: Color,
+    /** Bilgi notu zemini ve yazısı (renk/vurgu-zemin, renk/vurgu-yazı). */
+    val accentContainer: Color,
+    val onAccentContainer: Color,
+    /** Mor başlık alanı üzerindeki ikincil yazı (yazı/başlık-ikincil). */
+    val onPrimarySecondary: Color,
 )
 
 internal val LightExtendedColors = ExtendedColors(
     star = StarFilled,
     starEmpty = StarEmpty,
-    warningContainer = WarningContainer,
-    onWarningContainer = OnWarningContainer,
-    textMuted = TextMuted,
-    logoStar = LogoStar,
+    accent = Accent,
+    accentContainer = AccentContainer,
+    onAccentContainer = OnAccentContainer,
+    onPrimarySecondary = TextOnHeaderSecondary,
 )
 
 internal val DarkExtendedColors = ExtendedColors(
     star = StarFilled,
     starEmpty = StarEmptyDark,
-    warningContainer = WarningContainerDark,
-    onWarningContainer = OnWarningContainerDark,
-    textMuted = TextMutedDark,
-    logoStar = LogoStar,
+    accent = Accent,
+    accentContainer = AccentContainerDark,
+    onAccentContainer = OnAccentContainerDark,
+    onPrimarySecondary = TextSecondaryDark,
 )
 
 internal val LocalExtendedColors = staticCompositionLocalOf { LightExtendedColors }
