@@ -126,13 +126,14 @@ scripts/               Kişi 2 – yeditepeders.com veri çekme ve aktarma (Pyth
 
 **Tema ve ortak bileşenler (Kişi 3)**
 - `ui/theme/`: renkler, yazı stilleri ve köşeler Figma değişkenlerinden. Figma yazı stillerinin Material 3 karşılıkları `Type.kt`'deki tabloda (ör. `headlineMedium` = Başlık/Ekran, `titleSmall` = Etiket/Menü). M3'te karşılığı olmayan renkler `SevenStarsTheme.extendedColors` içinde (yıldız, vurgu, bilgi notu …).
-- `ui/components/`: `PrimaryButton`, `SecondaryButton`, `LabeledTextField`, `SegmentedTabs`, `InfoBanner`, `CircleBackButton`, `TextLink`, `SevenStarsCard`, `CodeBadge`, `SelectablePill`, `SectionHeader`, `LoadingContent` / `EmptyContent` / `ErrorContent` ve puan bileşenleri (`Ratings.kt`: `StarRating`, `StarScore`, `RatingSummaryCard`, `CriteriaCard`, `CriterionBar`, `StarRatingInput`, `formatScore`, kriter adları için `labelRes()`).
-- `Chips.kt`, `SectionHeader.kt` ve `SevenStarsCard.kt` henüz Figma'daki Keşfet çerçevesiyle tek tek karşılaştırılmadı.
+- `ui/components/`: `PrimaryButton`, `SecondaryButton`, `LabeledTextField`, `SegmentedTabs`, `InfoBanner`, `CircleBackButton`, `TextLink`, `SevenStarsCard`, `CodeBadge`, `SelectablePill`, `SectionHeader`, `CourseCard` (Figma "Ders Kartı"), `ReviewCard` (Figma "Yorum Kartı"), `LoadingContent` / `EmptyContent` / `ErrorContent` ve puan bileşenleri (`Ratings.kt`: `StarRating`, `StarScore`, `RatingSummaryCard`, `CriteriaCard`, `CriterionBar`, `StarRatingInput`, `formatScore`, kriter adları için `labelRes()`).
+- `CodeBadge`, `SectionHeader`, `SevenStarsCard`, `CourseCard` ve `ReviewCard` Figma Profil çerçeveleriyle karşılaştırıldı; `SelectablePill` henüz karşılaştırılmadı.
 
 **Ekranlar**
 - Bitti (Kişi 3, `ui/auth/`): açılış, Giriş / Kayıt, E-posta doğrulama, Şifremi unuttum. Firebase'e bağlı ve gerçek hesapla test edildi.
 - Şifremi unuttum akışı: e-posta girilir → bağlantı gönderilince giriş ekranına dönülür ve bilgi mesajı çıkar → kullanıcı yeni şifresini maildeki bağlantıyla Firebase'in tarayıcı sayfasında belirler → uygulamaya dönüp yeni şifresiyle giriş yapar. Uygulama içinde yeni şifre ekranı yok.
-- Geri kalan ekranlar (Keşfet, Ara, Ders/Hoca detay, Favoriler, Değerlendir, Profil) şimdilik `ui/components/PlaceholderScreen` kullanıyor; sahibi gerçek ekranı yazınca bu kullanım kaldırılır.
+- Profil (Kişi 3, `ui/profile/`): ad, mail ve istatistikler gerçek veriden; "Değerlendirme" / "Favori" kutucukları alttaki bölümü değiştirir; Hesap: Bildirimler ve Tema "yakında" mesajı verir, Çıkış yap çalışır. Yorum kartındaki ders kodu ve favori ders kartları `CatalogRepository` (Kişi 2, görev 14) gelince bağlanacak.
+- Geri kalan ekranlar (Keşfet, Ara, Ders/Hoca detay, Favoriler, Değerlendir) şimdilik `ui/components/PlaceholderScreen` kullanıyor; sahibi gerçek ekranı yazınca bu kullanım kaldırılır.
 
 **Backend (Kişi 1)**
 - `domain/`: modeller (`AppResult`, `AppError`, `AuthUser`, `RatingSummary`, kriter enum'ları …) ve repository arayüzleri; `data/remote/`: Firebase Auth ve Firestore repository'leri; `di/`: Hilt modülleri; `firestore.rules` ve `tests/firestore-rules` altındaki kural testleri; imzalı sürüm ayarı (`docs/RELEASE.md`). Mimari ve anonimlik kararları `docs/ARCHITECTURE.md`'de.

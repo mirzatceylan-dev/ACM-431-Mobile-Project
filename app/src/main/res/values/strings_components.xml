@@ -26,5 +26,11 @@
     <string name="criterion_teaching">Anlatım</string>
     <string name="criterion_grading">Notlandırma</string>
     <string name="criterion_accessibility">Ulaşılabilirlik</string>
+    <!-- Yorum kartı ve ders kartı (Figma: Yorum Kartı, Ders Kartı) -->
+    <string name="review_helpful">Faydalı (%1$d)</string>
+    <string name="review_report">Bildir</string>
+    <string name="course_elective">Seçmeli</string>
+    <string name="course_required">Zorunlu</string>
+    <string name="course_ects">%1$d AKTS</string>
     <string name="criteria_footnote">Zorluk ve iş yükünde düşük değer, dersin daha rahat geçtiği anlamına gelir.</string>
 </resources>

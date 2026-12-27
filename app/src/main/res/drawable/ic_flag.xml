@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Figma ikon/flag (Yorum kartı > Bildir), 15 dp -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="15dp"
+    android:height="15dp"
+    android:viewportWidth="15"
+    android:viewportHeight="15">
+    <path
+        android:pathData="M3.125,13.125V2.5H10L9.0625,5L10,7.5H3.125"
+        android:strokeWidth="1.25"
+        android:strokeColor="#FF5B6475"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

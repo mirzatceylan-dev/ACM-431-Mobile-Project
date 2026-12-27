@@ -18,7 +18,7 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import edu.yeditepe.sevenstars.ui.theme.SevenStarsTheme
 
-/** Mor ders kodu rozeti ("CSE 344"). */
+/** Mor ders kodu rozeti ("CSE 344"). Figma "Ders Kodu Rozeti": 8 dp köşe, 8/4 dp iç boşluk. */
 @Composable
 fun CodeBadge(
     text: String,
@@ -26,13 +26,13 @@ fun CodeBadge(
 ) {
     Surface(
         modifier = modifier,
-        shape = MaterialTheme.shapes.small,
+        shape = MaterialTheme.shapes.extraSmall,
         color = MaterialTheme.colorScheme.primary,
         contentColor = MaterialTheme.colorScheme.onPrimary,
     ) {
         Text(
             text = text,
-            modifier = Modifier.padding(horizontal = 12.dp, vertical = 4.dp),
+            modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp),
             style = MaterialTheme.typography.labelSmall,
         )
     }
