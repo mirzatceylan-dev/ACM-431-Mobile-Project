@@ -15,6 +15,7 @@ import edu.yeditepe.sevenstars.ui.auth.SplashScreen
 import edu.yeditepe.sevenstars.ui.auth.VerifyEmailScreen
 import edu.yeditepe.sevenstars.ui.components.PlaceholderAction
 import edu.yeditepe.sevenstars.ui.components.PlaceholderScreen
+import edu.yeditepe.sevenstars.ui.profile.ProfileScreen
 
 /** Şifre sıfırlama bağlantısı gönderilip giriş ekranına dönüldüğünü bildiren anahtar. */
 private const val RESET_EMAIL_SENT_KEY = "reset_email_sent"
@@ -107,15 +108,15 @@ fun SevenStarsNavGraph(
 
         // Kişi 3 – ui/profile
         composable(Routes.PROFILE) {
-            PlaceholderScreen(
-                title = "Profil",
-                actions = listOf(
-                    PlaceholderAction("Çıkış yap") {
-                        navController.navigate(Routes.AUTH) {
-                            popUpTo(0) { inclusive = true }
-                        }
-                    },
-                ),
+            ProfileScreen(
+                onCourseClick = { courseId -> navController.navigate(Routes.courseDetail(courseId)) },
+                // Topluluk kuralları sayfası görev 29'da eklenecek
+                onCommunityRulesClick = {},
+                onSignedOut = {
+                    navController.navigate(Routes.AUTH) {
+                        popUpTo(0) { inclusive = true }
+                    }
+                },
             )
         }
 

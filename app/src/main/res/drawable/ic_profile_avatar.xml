@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Figma "profik icon" (Profil > Avatar), 26.67 x 29.75 dp çizim alanı + çizgi payı -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="28.667dp"
+    android:height="31.75dp"
+    android:viewportWidth="28.667"
+    android:viewportHeight="31.75">
+    <path
+        android:pathData="M21.0001,8C21.0001,11.866 18.0153,15 14.3334,15C10.6515,15 7.66678,11.866 7.66678,8C7.66678,4.13401 10.6515,1 14.3334,1C18.0153,1 21.0001,4.13401 21.0001,8Z"
+        android:strokeWidth="2"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M1.00027,30.75C3.50027,23.75 8.50027,20.25 14.3336,20.25C20.1669,20.25 25.1669,23.75 27.6669,30.75"
+        android:strokeWidth="2"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

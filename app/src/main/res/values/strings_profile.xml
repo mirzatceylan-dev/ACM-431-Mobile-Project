@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sahibi: Kişi 3 – profil, KVKK ve topluluk kuralları metinleri -->
+<resources>
+    <!-- Profil (Figma: 08 · Profil) -->
+    <string name="profile_stat_reviews">Değerlendirme</string>
+    <string name="profile_stat_helpful">Faydalı oy</string>
+    <string name="profile_stat_favorites">Favori</string>
+    <string name="profile_section_reviews">Değerlendirmelerim</string>
+    <string name="profile_section_favorites">Favorilerim</string>
+    <string name="profile_section_account">Hesap</string>
+    <string name="profile_notifications">Bildirimler</string>
+    <string name="profile_theme_system">Tema: Sistem</string>
+    <string name="profile_community_rules">Topluluk kuralları</string>
+    <string name="profile_sign_out">Çıkış yap</string>
+
+    <!-- Tasarımı olmayan durumlar (CLAUDE.md "Açık sorular") -->
+    <string name="profile_reviews_empty">Henüz değerlendirme yapmadın.</string>
+    <string name="profile_favorites_empty">Henüz favori dersin yok.</string>
+    <string name="profile_load_error">Profil yüklenemedi.</string>
+    <string name="profile_coming_soon">Bu ayar yakında eklenecek.</string>
+</resources>
