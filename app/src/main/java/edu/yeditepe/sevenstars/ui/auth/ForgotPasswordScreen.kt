@@ -29,10 +29,13 @@ import edu.yeditepe.sevenstars.ui.theme.SevenStarsTheme
 
 /**
  * Şifre sıfırlama: e-posta girilir, sıfırlama bağlantısı gönderilir.
+ * Yeni şifre Firebase'in tarayıcıda açılan sayfasında belirlenir; bağlantı gidince
+ * [onEmailSent] ile giriş ekranına dönülür, bilgi mesajını giriş ekranı gösterir.
  * Tasarım: Figma "şifre belirleme" çerçevesi.
  */
 @Composable
 fun ForgotPasswordScreen(
+    onEmailSent: () -> Unit,
     modifier: Modifier = Modifier,
     viewModel: ForgotPasswordViewModel = hiltViewModel(),
 ) {
@@ -42,11 +45,11 @@ fun ForgotPasswordScreen(
 
     LaunchedEffect(viewModel) {
         viewModel.events.collect { event ->
-            val message = when (event) {
-                ForgotPasswordEvent.Sent -> resources.getString(R.string.reset_sent)
-                is ForgotPasswordEvent.ShowError -> resources.getString(event.error.toAuthMessageRes())
+            when (event) {
+                ForgotPasswordEvent.Sent -> onEmailSent()
+                is ForgotPasswordEvent.ShowError ->
+                    snackbarHostState.showSnackbar(resources.getString(event.error.toAuthMessageRes()))
             }
-            snackbarHostState.showSnackbar(message)
         }
     }
 

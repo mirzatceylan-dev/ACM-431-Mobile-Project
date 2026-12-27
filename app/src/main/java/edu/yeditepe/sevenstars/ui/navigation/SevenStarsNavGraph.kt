@@ -1,6 +1,8 @@
 package edu.yeditepe.sevenstars.ui.navigation
 
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
 import androidx.navigation.NavHostController
 import androidx.navigation.NavType
@@ -13,6 +15,9 @@ import edu.yeditepe.sevenstars.ui.auth.SplashScreen
 import edu.yeditepe.sevenstars.ui.auth.VerifyEmailScreen
 import edu.yeditepe.sevenstars.ui.components.PlaceholderAction
 import edu.yeditepe.sevenstars.ui.components.PlaceholderScreen
+
+/** Şifre sıfırlama bağlantısı gönderilip giriş ekranına dönüldüğünü bildiren anahtar. */
+private const val RESET_EMAIL_SENT_KEY = "reset_email_sent"
 
 /**
  * Tüm ekran bağlantıları burada kurulur. Ekranlar NavController'ı tanımaz,
@@ -45,11 +50,15 @@ fun SevenStarsNavGraph(
         }
 
         // Kişi 3 – ui/auth
-        composable(Routes.AUTH) {
+        composable(Routes.AUTH) { backStackEntry ->
+            val savedState = backStackEntry.savedStateHandle
+            val resetEmailSent by savedState.getStateFlow(RESET_EMAIL_SENT_KEY, false).collectAsState()
             AuthScreen(
                 onSignedIn = { navController.navigateToHome() },
                 onNeedsVerification = { navController.navigate(Routes.VERIFY_EMAIL) },
                 onForgotPassword = { navController.navigate(Routes.FORGOT_PASSWORD) },
+                resetEmailSent = resetEmailSent,
+                onResetMessageShown = { savedState[RESET_EMAIL_SENT_KEY] = false },
             )
         }
 
@@ -61,9 +70,14 @@ fun SevenStarsNavGraph(
             )
         }
 
-        // Kişi 3 – ui/auth
+        // Kişi 3 – ui/auth: bağlantı gidince giriş ekranına dönülür, mesajı giriş ekranı gösterir
         composable(Routes.FORGOT_PASSWORD) {
-            ForgotPasswordScreen()
+            ForgotPasswordScreen(
+                onEmailSent = {
+                    navController.previousBackStackEntry?.savedStateHandle?.set(RESET_EMAIL_SENT_KEY, true)
+                    navController.popBackStack()
+                },
+            )
         }
 
         // Kişi 2 – ui/discover
