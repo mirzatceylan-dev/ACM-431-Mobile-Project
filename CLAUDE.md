@@ -122,7 +122,7 @@ scripts/               Kişi 2 – yeditepeders.com veri çekme ve aktarma (Pyth
 - `ui/navigation/Routes.kt`: tüm rota sabitleri ve `courseDetail(id)`, `instructorDetail(id)`, `rate(courseId)` yardımcıları.
 - `ui/navigation/SevenStarsNavGraph.kt`: başlangıç `splash`. Açılış ekranı oturumu kontrol eder: oturum açık ve e-posta doğrulanmışsa `discover`, değilse `auth`; açılış ekranı yığında kalmaz. Alt menü yalnızca 4 ana sekmede görünür; detay ve Değerlendir ekranları geri oklu, alt menüsüz. Sekme geçişinde yığının kökü `discover`'dır (geri tuşu sekmelerden Keşfet'e döner).
 - Alt menü (`BottomNavBar`) Figma "Alt Menü"ye göre; ikonları `res/drawable/ic_nav_*.xml`, Figma'nın orijinal vektörleri (material-icons kütüphanesi kullanılmıyor).
-- Android 12+ sistem açılış görüntüsü ve pencere zemini mor (`res/values*/themes.xml`). Uygulama ikonu henüz şablondaki varsayılan ikon (görev 37'nin ikon kısmı).
+- Android 12+ sistem açılış görüntüsü ve pencere zemini mor (`res/values*/themes.xml`). Uygulama ikonu Giriş ekranındaki logodan (`res/mipmap-*`, uyarlanabilir ikon: zemin #454EA1 + logo; Android 13+ için tek renkli katman; Play Store ikonu `app/src/main/ic_launcher-playstore.png`).
 
 **Tema ve ortak bileşenler (Kişi 3)**
 - `ui/theme/`: renkler, yazı stilleri ve köşeler Figma değişkenlerinden. Figma yazı stillerinin Material 3 karşılıkları `Type.kt`'deki tabloda (ör. `headlineMedium` = Başlık/Ekran, `titleSmall` = Etiket/Menü). M3'te karşılığı olmayan renkler `SevenStarsTheme.extendedColors` içinde (yıldız, vurgu, bilgi notu …).
@@ -131,7 +131,7 @@ scripts/               Kişi 2 – yeditepeders.com veri çekme ve aktarma (Pyth
 
 **Ekranlar**
 - Bitti (Kişi 3, `ui/auth/`): açılış, Giriş / Kayıt, E-posta doğrulama, Şifremi unuttum. Firebase'e bağlı ve gerçek hesapla test edildi.
-- Yalnızca görünüm (Kişi 3): Yeni Şifre (`NewPasswordContent`). Kişi 1 uygulama içi şifre sıfırlamayı ve bağlantı (deep link) ayarını yazınca bağlanacak.
+- Şifremi unuttum akışı: e-posta girilir → bağlantı gönderilince giriş ekranına dönülür ve bilgi mesajı çıkar → kullanıcı yeni şifresini maildeki bağlantıyla Firebase'in tarayıcı sayfasında belirler → uygulamaya dönüp yeni şifresiyle giriş yapar. Uygulama içinde yeni şifre ekranı yok.
 - Geri kalan ekranlar (Keşfet, Ara, Ders/Hoca detay, Favoriler, Değerlendir, Profil) şimdilik `ui/components/PlaceholderScreen` kullanıyor; sahibi gerçek ekranı yazınca bu kullanım kaldırılır.
 
 **Backend (Kişi 1)**
@@ -202,7 +202,7 @@ gradlew.bat lint                     # lint
 ## Açık sorular (karar verilmiş gibi davranma)
 
 - Hoca sayfasında "Ulaşılabilirlik" kriteri var, Değerlendir formunda yok; puanın kaynağı görsel iletişim ekibiyle netleşecek.
-- Aynı ders bazı ekranlarda CSE 344, bazılarında VCD 344; kayıt sekmesi başlığı "Tekrar hoş geldin"; yeni şifre ekranının butonu "Giriş yap"; bazı ders detay sayfaları farklı tasarlanmış.
+- Aynı ders bazı ekranlarda CSE 344, bazılarında VCD 344; kayıt sekmesi başlığı "Tekrar hoş geldin"; bazı ders detay sayfaları farklı tasarlanmış.
 - Değerlendir formunda seçilmemiş yıldızlar Figma'da #FFFFFE (beyaz kartta görünmüyor). Şimdilik Figma'daki gibi; tasarım ekibinin cevabı bekleniyor.
 - Kayıt Ol çerçevesinde alanlara sabit yükseklik verilmiş (Giriş çerçevesinde yok); uygulama Giriş'teki gibi yapıldı. Tasarım ekibine iletildi.
 - Tasarımı olmayan ekranlar: Tümü listeleri, yorum düzenleme/silme, Bildir penceresi, Bildirimler, KVKK ve topluluk kuralları sayfası, boş liste ve hata durumları. Açılış ekranı giriş ekranının marka alanından türetildi, tasarım ekibine gönderildi.
@@ -211,7 +211,7 @@ gradlew.bat lint                     # lint
 ### Verilmiş kararlar (kayıt için)
 - Logo: Figma'daki Giriş ekranında yer alan yeni logo (`res/drawable-nodpi/logo_7stars.png`); uygulama ikonu da bu logonun aynısı olacak.
 - Giriş ekranlarında beyaz panelin köşelerinde Figma çerçevesinin #915FB5 zemini görünüyordu; tasarım hatası sayıldı, mor yapıldı.
-- Şifre sıfırlama uygulama içinde yapılacak (Firebase'in web sayfası kullanılmayacak); Kişi 1 yazacak.
+- Şifre sıfırlama Firebase'in tarayıcıda açılan sayfasıyla yapılır; uygulama bağlantıyı gönderip giriş ekranına döner. Figma'daki "Yeni Şifre Belirle" 2. ekranı iptal (kullanıcı kararı, 27 Aralık 2026; önceki "uygulama içi sıfırlama" kararının yerine).
 - Ortalamalar Cloud Functions yerine uygulama içinden güncelleniyor (Kişi 1, bkz. Teknik yapı).
 
 ## ACM 431 değerlendirme kriterleri (hatırlatma)

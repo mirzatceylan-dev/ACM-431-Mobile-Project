@@ -27,26 +27,21 @@
     <string name="verify_button_resend">Tekrar gönder</string>
     <string name="verify_use_different_email">Farklı bir e-posta kullan</string>
 
-    <!-- Şifre sıfırlama (Figma: şifre belirleme, şifre belirleme 2) -->
+    <!-- Şifre sıfırlama (Figma: şifre belirleme). Yeni şifre Firebase'in tarayıcı sayfasında belirlenir. -->
     <string name="reset_title">Yeni Şifre Belirle</string>
     <string name="reset_label_email">E-posta</string>
     <string name="reset_button_send">E-posta Gönder</string>
-    <string name="new_password_label">Yeni Şifre</string>
-    <string name="new_password_repeat_label">Yeni Şifre Tekrar</string>
-    <!-- Figma'daki metin; CLAUDE.md "Açık sorular"da geçiyor -->
-    <string name="new_password_button">Giriş yap</string>
 
     <!-- Geri bildirim mesajları: tasarımı yok, M3 snackbar ile gösteriliyor -->
     <string name="verify_not_verified_yet">E-postan henüz doğrulanmamış. Bağlantıya tıkladıktan sonra tekrar dene.</string>
     <string name="verify_resent">Doğrulama e-postası tekrar gönderildi.</string>
-    <string name="reset_sent">Şifre sıfırlama bağlantısı e-postana gönderildi.</string>
+    <string name="reset_sent">Şifre sıfırlama bağlantısı e-postana gönderildi. Yeni şifrenle buradan giriş yapabilirsin.</string>
 
     <!-- Alan hataları -->
     <string name="auth_error_required">Bu alan zorunlu.</string>
     <string name="auth_error_not_student_email">Yalnızca @std.yeditepe.edu.tr adresleri kabul edilir.</string>
     <string name="auth_error_weak_password">Şifre en az 8 karakter olmalı.</string>
     <string name="auth_error_email_in_use">Bu e-posta ile zaten bir hesap var.</string>
-    <string name="auth_error_password_mismatch">Şifreler aynı değil.</string>
 
     <!-- Genel hatalar (AppError) -->
     <string name="auth_error_invalid_credentials">E-posta veya şifre hatalı.</string>

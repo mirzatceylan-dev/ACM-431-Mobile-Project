@@ -15,6 +15,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.collectAsState
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalResources
@@ -31,19 +32,34 @@ import edu.yeditepe.sevenstars.ui.components.PrimaryButton
 import edu.yeditepe.sevenstars.ui.components.SegmentedTabs
 import edu.yeditepe.sevenstars.ui.components.TextLink
 import edu.yeditepe.sevenstars.ui.theme.SevenStarsTheme
+import kotlinx.coroutines.launch
 
-/** Giriş / Kayıt ekranı (Figma: 01 · Giriş, 01.1 - Kayıt Ol). */
+/**
+ * Giriş / Kayıt ekranı (Figma: 01 · Giriş, 01.1 - Kayıt Ol).
+ * [resetEmailSent]: şifre sıfırlama bağlantısı gönderilip bu ekrana dönüldüyse bir kez bilgi mesajı gösterilir.
+ */
 @Composable
 fun AuthScreen(
     onSignedIn: () -> Unit,
     onNeedsVerification: () -> Unit,
     onForgotPassword: () -> Unit,
     modifier: Modifier = Modifier,
+    resetEmailSent: Boolean = false,
+    onResetMessageShown: () -> Unit = {},
     viewModel: AuthViewModel = hiltViewModel(),
 ) {
     val uiState by viewModel.uiState.collectAsState()
     val snackbarHostState = remember { SnackbarHostState() }
     val resources = LocalResources.current
+
+    val scope = rememberCoroutineScope()
+    LaunchedEffect(resetEmailSent) {
+        if (resetEmailSent) {
+            // Bayrak temizlenince bu efekt iptal olur; mesaj ayrı kapsamda gösterilir
+            scope.launch { snackbarHostState.showSnackbar(resources.getString(R.string.reset_sent)) }
+            onResetMessageShown()
+        }
+    }
 
     LaunchedEffect(viewModel) {
         viewModel.events.collect { event ->
