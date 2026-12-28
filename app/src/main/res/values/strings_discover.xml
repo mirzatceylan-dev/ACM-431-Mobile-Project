@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sahibi: Kişi 2 – Keşfet ekranının metinleri -->
+<resources>
+    <string name="discover_greeting">Merhaba</string>
+    <string name="discover_greeting_named">Merhaba %1$s</string>
+    <string name="discover_title">Bugün hangi dersi arıyorsun?</string>
+    <string name="discover_search_hint">Ders kodu, ders ya da hoca ara</string>
+    <string name="discover_department_all">Tümü</string>
+    <string name="discover_popular_courses">Popüler dersler</string>
+    <string name="discover_top_instructors">En yüksek puanlı hocalar</string>
+    <string name="discover_see_all">Tümü</string>
+
+    <!-- Tasarımı olmayan durumlar (boş liste, hata): M3 ile sade tutuldu -->
+    <string name="discover_section_empty">Bu bölümde gösterilecek bir şey yok.</string>
+    <string name="discover_empty">Henüz ders bulunamadı.</string>
+    <string name="discover_error_network">İnternet bağlantısı yok. Bağlantını kontrol edip tekrar dene.</string>
+    <string name="discover_error_generic">Dersler yüklenemedi. Biraz sonra tekrar dene.</string>
+</resources>
