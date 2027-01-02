@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sahibi: Kişi 2 – Hoca detay ekranının metinleri -->
+<resources>
+    <string name="instructor_criteria_title">Kriterler</string>
+    <string name="instructor_courses_title">Verdiği dersler</string>
+    <string name="instructor_reviews_title">Son yorumlar</string>
+    <string name="instructor_see_all">Tümü</string>
+
+    <!-- Ders kartının sağ üstü: "Son: 2025 Güz" -->
+    <string name="instructor_course_latest">Son: %1$s</string>
+
+    <!-- Tasarımı olmayan durumlar -->
+    <string name="instructor_not_found">Hoca bulunamadı.</string>
+    <string name="instructor_courses_empty">Bu hoca için ders bilgisi yok.</string>
+    <string name="instructor_reviews_empty">Bu hoca için henüz yorum yok.</string>
+    <string name="instructor_reviews_failed">Yorumlar yüklenemedi.</string>
+    <string name="instructor_action_failed">İşlem yapılamadı. Biraz sonra tekrar dene.</string>
+</resources>
