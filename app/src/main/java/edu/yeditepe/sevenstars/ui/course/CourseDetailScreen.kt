@@ -13,6 +13,7 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBarsPadding
@@ -20,8 +21,8 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyListScope
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.CircleShape
-import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.CircularProgressIndicator
+import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.SnackbarHost
@@ -50,29 +51,27 @@ import edu.yeditepe.sevenstars.domain.model.Offering
 import edu.yeditepe.sevenstars.domain.model.RatingSummary
 import edu.yeditepe.sevenstars.domain.model.Review
 import edu.yeditepe.sevenstars.domain.model.ReviewStatus
-import edu.yeditepe.sevenstars.ui.auth.LightStatusBarIcons
-import edu.yeditepe.sevenstars.ui.components.BackButtonStyle
-import edu.yeditepe.sevenstars.ui.components.CircleBackButton
+import edu.yeditepe.sevenstars.ui.components.CodeBadge
 import edu.yeditepe.sevenstars.ui.components.CriteriaCard
 import edu.yeditepe.sevenstars.ui.components.CriterionScore
 import edu.yeditepe.sevenstars.ui.components.EmptyContent
 import edu.yeditepe.sevenstars.ui.components.LoadingContent
 import edu.yeditepe.sevenstars.ui.components.PrimaryButton
 import edu.yeditepe.sevenstars.ui.components.RatingSummaryCard
-import edu.yeditepe.sevenstars.ui.components.ReviewCard
-import edu.yeditepe.sevenstars.ui.components.SevenStarsCard
+import edu.yeditepe.sevenstars.ui.components.SectionHeader
 import edu.yeditepe.sevenstars.ui.components.StarScore
-import edu.yeditepe.sevenstars.ui.components.TextLink
 import edu.yeditepe.sevenstars.ui.components.labelRes
 import edu.yeditepe.sevenstars.ui.discover.initialsOf
 import edu.yeditepe.sevenstars.ui.theme.SevenStarsTheme
 
 /**
- * Ders detay (Figma: 05 · Ders detay). Mor başlıkta kod, ad ve bölüm bilgisi; altında "Bu dersi değerlendir",
- * genel puan, kriterler, ders yapısı etiketleri, dersi verenler ve yorumlar.
+ * Ders detay (Figma: 05 · Ders detayı). Beyaz zeminde mor geri düğmesi, kod rozeti, ad ve bölüm bilgisi;
+ * altında genel puan, "Kriterler", "Ders yapısı", "Bu dersi verenler" ve "Yorumlar". Sayfanın altında sabit
+ * "Bu dersi değerlendir" düğmesi var; kullanıcının bu derse yorumu varsa "Değerlendirmeni düzenle" olur.
  *
- * "Tümü" bağlantısı hedef ekran (görev 44) hazır olana kadar gizlidir: [onSeeAllReviewsClick] null ise görünmez.
- * Yorumdaki "Bildir" görünür ama tıklanmaz: bildirme penceresinin tasarımı yok.
+ * [onRateClick] iki durumda da aynı rotaya gider; yorumu varsa Değerlendir ekranının düzenleme kipinde
+ * açması gerekir (Kişi 3). "Tümü" bağlantısı hedef ekran hazır olana kadar gizlidir: [onSeeAllReviewsClick]
+ * null ise görünmez. Yorumdaki "Bildir" görünür ama tıklanmaz: bildirme penceresinin tasarımı yok.
  */
 @Composable
 fun CourseDetailScreen(
@@ -122,9 +121,14 @@ fun CourseDetailContent(
     val course = uiState.course
     Scaffold(
         modifier = modifier,
-        containerColor = MaterialTheme.colorScheme.background,
+        containerColor = MaterialTheme.colorScheme.surface,
         contentWindowInsets = WindowInsets(0),
         snackbarHost = { SnackbarHost(snackbarHostState) },
+        bottomBar = {
+            if (!uiState.isLoading && course != null) {
+                RateBar(hasReview = uiState.myReview != null, onClick = onRateClick)
+            }
+        },
     ) { innerPadding ->
         when {
             uiState.isLoading -> StateWithBack(onBack = onBack, modifier = Modifier.padding(innerPadding)) {
@@ -139,44 +143,42 @@ fun CourseDetailContent(
             ) {
                 item { CourseHeader(course = course, departmentName = uiState.departmentName, onBack = onBack) }
                 item {
-                    PrimaryButton(
-                        text = stringResource(R.string.course_rate_button),
-                        onClick = onRateClick,
-                        modifier = Modifier.fillMaxWidth().padding(start = 20.dp, end = 20.dp, top = 16.dp),
-                        leadingIcon = R.drawable.ic_rating_star,
-                    )
-                }
-                item {
                     RatingSummaryCard(
                         overall = course.rating.overall,
                         count = course.rating.count,
                         modifier = Modifier.fillMaxWidth().padding(start = 20.dp, end = 20.dp, top = 24.dp),
                     )
                 }
+                sectionTitle(R.string.course_criteria_title)
                 item {
                     CriteriaCard(
                         criteria = CourseCriterion.entries.map {
                             CriterionScore(label = stringResource(it.labelRes()), score = course.rating.criteria[it])
                         },
                         footnote = stringResource(R.string.criteria_footnote),
-                        modifier = Modifier.fillMaxWidth().padding(start = 20.dp, end = 20.dp, top = 24.dp),
+                        modifier = Modifier.fillMaxWidth().padding(start = 20.dp, end = 20.dp, top = 12.dp),
                     )
                 }
                 if (course.structureTags.isNotEmpty()) {
+                    sectionTitle(R.string.course_structure_title)
                     item {
                         StructureTags(
                             tags = CourseStructureTag.entries.filter { it in course.structureTags },
-                            modifier = Modifier.padding(start = 20.dp, end = 20.dp, top = 24.dp),
+                            modifier = Modifier.padding(start = 20.dp, end = 20.dp, top = 12.dp),
                         )
                     }
                 }
                 if (uiState.instructors.isNotEmpty()) {
+                    sectionTitle(R.string.course_instructors_title)
                     item {
-                        InstructorsCard(
-                            instructors = uiState.instructors,
-                            onInstructorClick = onInstructorClick,
-                            modifier = Modifier.fillMaxWidth().padding(start = 20.dp, end = 20.dp, top = 24.dp),
-                        )
+                        Column(
+                            modifier = Modifier.fillMaxWidth().padding(start = 20.dp, end = 20.dp, top = 12.dp),
+                            verticalArrangement = Arrangement.spacedBy(16.dp),
+                        ) {
+                            uiState.instructors.forEach { item ->
+                                CourseInstructorRow(item = item, onClick = { onInstructorClick(item.instructor.id) })
+                            }
+                        }
                     }
                 }
                 reviewItems(
@@ -190,13 +192,39 @@ fun CourseDetailContent(
     }
 }
 
-/** Yorum bölümünün öğeleri: yükleniyor, hata, boş ya da kartlar. */
+/** "Kriterler", "Ders yapısı" gibi bölüm başlığı (üstten 24 dp boşlukla). */
+private fun LazyListScope.sectionTitle(@StringRes titleRes: Int) {
+    item {
+        SectionHeader(
+            title = stringResource(titleRes),
+            modifier = Modifier.padding(start = 20.dp, end = 20.dp, top = 24.dp),
+        )
+    }
+}
+
+/** Yorum bölümü: başlık ("Yorumlar (56)" + "Tümü"), ardından yükleniyor, hata, boş ya da en çok 3 kart. */
 private fun LazyListScope.reviewItems(
     reviews: List<CourseReview>?,
     failed: Boolean,
     onHelpfulClick: (String) -> Unit,
     onSeeAllClick: (() -> Unit)?,
 ) {
+    item {
+        SectionHeader(
+            title = if (reviews != null) {
+                stringResource(R.string.course_reviews_title_count, reviews.size)
+            } else {
+                stringResource(R.string.course_reviews_title)
+            },
+            modifier = Modifier.padding(start = 20.dp, end = 20.dp, top = 24.dp),
+            actionText = if (onSeeAllClick != null && !reviews.isNullOrEmpty()) {
+                stringResource(R.string.course_see_all)
+            } else {
+                null
+            },
+            onActionClick = { onSeeAllClick?.invoke() },
+        )
+    }
     when {
         failed -> item { InfoText(text = stringResource(R.string.course_reviews_failed)) }
         reviews == null -> item {
@@ -205,30 +233,19 @@ private fun LazyListScope.reviewItems(
             }
         }
         reviews.isEmpty() -> item { InfoText(text = stringResource(R.string.course_reviews_empty)) }
-        else -> {
-            if (onSeeAllClick != null) {
-                item {
-                    Row(
-                        modifier = Modifier.fillMaxWidth().padding(start = 20.dp, end = 20.dp, top = 16.dp),
-                        horizontalArrangement = Arrangement.End,
-                    ) {
-                        TextLink(text = stringResource(R.string.course_see_all), onClick = onSeeAllClick)
-                    }
-                }
-            }
-            items(reviews, key = { it.review.id }) { item ->
-                val review = item.review
-                ReviewCard(
-                    title = listOfNotNull(review.term.takeIf { it.isNotBlank() }, item.instructorName)
-                        .joinToString(" · "),
-                    rating = review.overall,
-                    comment = review.comment,
-                    helpfulCount = review.helpfulCount,
-                    modifier = Modifier.fillMaxWidth().padding(start = 20.dp, end = 20.dp, top = 16.dp),
-                    onHelpfulClick = { onHelpfulClick(review.id) },
-                    onReportClick = null,
-                )
-            }
+        else -> items(reviews.take(REVIEW_PREVIEW_LIMIT), key = { it.review.id }) { item ->
+            val review = item.review
+            val who = if (review.isMine) stringResource(R.string.course_review_mine) else item.instructorName
+            CourseReviewCard(
+                title = listOfNotNull(review.term.takeIf { it.isNotBlank() }, who).joinToString(" · "),
+                rating = review.overall,
+                comment = review.comment,
+                helpfulCount = review.helpfulCount,
+                modifier = Modifier.fillMaxWidth().padding(start = 20.dp, end = 20.dp, top = 12.dp),
+                onHelpfulClick = if (review.isMine) null else ({ onHelpfulClick(review.id) }),
+                showReport = !review.isMine,
+                onReportClick = null,
+            )
         }
     }
 }
@@ -237,7 +254,7 @@ private fun LazyListScope.reviewItems(
 private fun InfoText(text: String, modifier: Modifier = Modifier) {
     Text(
         text = text,
-        modifier = modifier.fillMaxWidth().padding(start = 20.dp, end = 20.dp, top = 24.dp),
+        modifier = modifier.fillMaxWidth().padding(start = 20.dp, end = 20.dp, top = 12.dp),
         style = MaterialTheme.typography.bodyMedium,
         color = MaterialTheme.colorScheme.onSurfaceVariant,
     )
@@ -252,14 +269,27 @@ private fun StateWithBack(
 ) {
     Box(modifier = modifier.fillMaxSize()) {
         content()
-        CircleBackButton(
-            onClick = onBack,
-            modifier = Modifier.statusBarsPadding().padding(16.dp),
-        )
+        FilledBackButton(onClick = onBack, modifier = Modifier.statusBarsPadding().padding(16.dp))
     }
 }
 
-/** Mor, altı yuvarlak başlık: geri butonu, ders kodu, ad ve "Bölüm · AKTS · Seçmeli". */
+/** Sayfanın altında sabit duran değerlendirme düğmesi; üstünde ince ayırıcı çizgi var. */
+@Composable
+private fun RateBar(hasReview: Boolean, onClick: () -> Unit, modifier: Modifier = Modifier) {
+    Surface(modifier = modifier, color = MaterialTheme.colorScheme.surface) {
+        Column(modifier = Modifier.navigationBarsPadding()) {
+            HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
+            PrimaryButton(
+                text = stringResource(if (hasReview) R.string.course_edit_review else R.string.course_rate_button),
+                onClick = onClick,
+                modifier = Modifier.fillMaxWidth().padding(20.dp),
+                leadingIcon = R.drawable.ic_rating_star,
+            )
+        }
+    }
+}
+
+/** Beyaz zeminli başlık: mor geri düğmesi, kod rozeti, mor ad ve "Bölüm · AKTS · Seçmeli". */
 @Composable
 private fun CourseHeader(
     course: Course,
@@ -267,7 +297,6 @@ private fun CourseHeader(
     onBack: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
-    LightStatusBarIcons()
     val meta = listOfNotNull(
         departmentName?.let(::departmentHeaderLabel),
         course.ects?.let { stringResource(R.string.course_ects, it) },
@@ -276,31 +305,22 @@ private fun CourseHeader(
     Column(
         modifier = modifier
             .fillMaxWidth()
-            .background(
-                color = MaterialTheme.colorScheme.primary,
-                shape = RoundedCornerShape(bottomStart = 28.dp, bottomEnd = 28.dp),
-            )
             .statusBarsPadding()
-            .padding(start = 20.dp, end = 20.dp, top = 16.dp, bottom = 24.dp),
+            .padding(start = 20.dp, end = 20.dp, top = 16.dp),
         verticalArrangement = Arrangement.spacedBy(12.dp),
     ) {
-        CircleBackButton(onClick = onBack, style = BackButtonStyle.OnPrimary)
-        Text(
-            text = course.code,
-            modifier = Modifier.padding(top = 8.dp),
-            style = MaterialTheme.typography.labelSmall,
-            color = MaterialTheme.colorScheme.onPrimary,
-        )
+        FilledBackButton(onClick = onBack)
+        CodeBadge(text = course.code)
         Text(
             text = course.nameTr,
             style = MaterialTheme.typography.headlineLarge,
-            color = MaterialTheme.colorScheme.onPrimary,
+            color = MaterialTheme.colorScheme.primary,
         )
         if (meta.isNotEmpty()) {
             Text(
                 text = meta,
                 style = MaterialTheme.typography.bodyMedium,
-                color = SevenStarsTheme.extendedColors.onPrimarySecondary,
+                color = MaterialTheme.colorScheme.primary,
             )
         }
     }
@@ -321,13 +341,13 @@ private fun StructureTags(
     }
 }
 
-/** Dokunulamayan hap (Kişi 3'ün `SelectablePill`'i tıklanır; bu yalnızca bilgi etiketi). */
+/** Açık gri dolgulu, çerçeveli, dokunulamayan hap (Kişi 3'ün `SelectablePill`'i tıklanır; bu yalnızca bilgi etiketi). */
 @Composable
 private fun StructureTagChip(text: String, modifier: Modifier = Modifier) {
     Surface(
         modifier = modifier,
         shape = CircleShape,
-        color = MaterialTheme.colorScheme.surface,
+        color = MaterialTheme.colorScheme.background,
         contentColor = MaterialTheme.colorScheme.secondary,
         border = BorderStroke(1.5.dp, MaterialTheme.colorScheme.outline),
     ) {
@@ -348,20 +368,7 @@ private fun structureTagLabel(tag: CourseStructureTag): Int = when (tag) {
     CourseStructureTag.QUIZ -> R.string.course_tag_quiz
 }
 
-/** Mor çerçeveli "Bu dersi verenler" kartı (Figma "Hoca Satırı"). */
-@Composable
-private fun InstructorsCard(
-    instructors: List<CourseInstructor>,
-    onInstructorClick: (String) -> Unit,
-    modifier: Modifier = Modifier,
-) {
-    SevenStarsCard(modifier = modifier, highlighted = true, verticalArrangement = Arrangement.spacedBy(16.dp)) {
-        instructors.forEach { item ->
-            CourseInstructorRow(item = item, onClick = { onInstructorClick(item.instructor.id) })
-        }
-    }
-}
-
+/** "Bu dersi verenler" satırı (Figma "Hoca Satırı"): avatar, ad, "Son: 2025 Güz · 70 değerlendirme", ★ puan. */
 @Composable
 private fun CourseInstructorRow(
     item: CourseInstructor,
@@ -395,7 +402,7 @@ private fun CourseInstructorRow(
     }
 }
 
-/** Baş harflerden oluşan mor daire (ör. "BD"). */
+/** Baş harflerden oluşan mor daire (ör. "BD", "RMO"). */
 @Composable
 internal fun InstructorAvatar(
     name: String,
@@ -408,7 +415,7 @@ internal fun InstructorAvatar(
     ) {
         Text(
             text = initialsOf(name),
-            style = MaterialTheme.typography.titleMedium,
+            style = MaterialTheme.typography.labelMedium,
             color = MaterialTheme.colorScheme.onPrimary,
         )
     }
@@ -416,43 +423,43 @@ internal fun InstructorAvatar(
 
 // --- Önizlemeler (örnek veriyle) ---------------------------------------------------------------------
 
-private val previewInstructor = Instructor("ayse-yilmaz", "Ayşe YILMAZ", departmentIds = listOf("bm"))
+private val previewInstructor = Instructor("recep-oktay", "Recep Mahmut Oktay", title = "Prof. Dr.", departmentIds = listOf("rt"))
+
+private fun previewReview(id: String, mine: Boolean, helpful: Int, comment: String) = Review(
+    id = id, courseId = "adv-101", instructorId = "recep-oktay", term = "2025 Güz",
+    scores = CourseCriterion.entries.associateWith { 6 }, tags = emptySet(), comment = comment,
+    helpfulCount = helpful, status = ReviewStatus.PUBLISHED, createdAtMillis = 0L, updatedAtMillis = null,
+    isMine = mine,
+)
 
 private val previewState = CourseDetailUiState(
     isLoading = false,
     course = Course(
-        id = "cse-344", code = "CSE 344", nameTr = "Mobil Cihaz Uygulama Geliştirme", nameEn = null,
-        credits = 3, ects = 6, departmentId = "bm", faculty = "Mühendislik", openThisTerm = true, isElective = true,
+        id = "adv-101", code = "ADV101", nameTr = "Reklamcılığa Giriş", nameEn = null,
+        credits = 3, ects = 6, departmentId = "rt", faculty = "İletişim", openThisTerm = true, isElective = true,
         rating = RatingSummary(
-            overall = 5.6, count = 86,
+            overall = 6.9, count = 209,
             criteria = mapOf(
                 CourseCriterion.SATISFACTION to 5.6, CourseCriterion.DIFFICULTY to 4.2,
                 CourseCriterion.WORKLOAD to 4.8, CourseCriterion.TEACHING to 5.9, CourseCriterion.GRADING to 5.3,
             ),
         ),
-        structureTags = setOf(CourseStructureTag.PROJECT, CourseStructureTag.MIDTERM, CourseStructureTag.QUIZ),
+        structureTags = setOf(CourseStructureTag.MIDTERM, CourseStructureTag.FINAL),
     ),
-    departmentName = "Bilgisayar Mühendisliği Lisans Programı",
+    departmentName = "Reklam Tasarımı ve İletişimi Lisans Programı",
     instructors = listOf(
         CourseInstructor(
             previewInstructor,
-            Offering("cse-344", "ayse-yilmaz", listOf("2025 Bahar", "2025 Güz"), true, RatingSummary(5.9, 52)),
+            Offering("adv-101", "recep-oktay", listOf("2025 Güz"), true, RatingSummary(4.9, 70)),
         ),
     ),
     reviews = listOf(
-        CourseReview(
-            Review(
-                id = "r1", courseId = "cse-344", instructorId = "ayse-yilmaz", term = "2025 Güz",
-                scores = CourseCriterion.entries.associateWith { 6 }, tags = emptySet(),
-                comment = "Proje ağırlıklı bir ders. Dönem başında takımını erken kur.",
-                helpfulCount = 24, status = ReviewStatus.PUBLISHED, createdAtMillis = 0L, updatedAtMillis = null,
-            ),
-            instructorName = "Ayşe YILMAZ",
-        ),
+        CourseReview(previewReview("r1", mine = true, helpful = 0, comment = "Düzenli takip edince rahat geçiliyor."), null),
+        CourseReview(previewReview("r2", mine = false, helpful = 24, comment = "Hoca oldukça rahat."), "Recep Mahmut Oktay"),
     ),
 )
 
-@Preview(showBackground = true, heightDp = 1200)
+@Preview(showBackground = true, heightDp = 1500)
 @Composable
 private fun CourseDetailPreview() {
     SevenStarsTheme {

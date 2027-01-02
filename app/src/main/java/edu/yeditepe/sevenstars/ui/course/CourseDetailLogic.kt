@@ -32,10 +32,17 @@ internal fun buildCourseInstructors(
         )
 }
 
-/** Yorumlara hoca adını ekler; hoca bulunamazsa ad null kalır. Yorum sırası korunur. */
+/** Ders detay sayfasında en çok bu kadar yorum gösterilir (toplam sayı başlıkta, tamamı "Tümü" sayfasında). */
+internal const val REVIEW_PREVIEW_LIMIT = 3
+
+/**
+ * Yorumlara hoca adını ekler (hoca bulunamazsa ad null kalır). Kullanıcının kendi yorumu varsa en başa alınır,
+ * diğerlerinin sırası korunur.
+ */
 internal fun buildCourseReviews(reviews: List<Review>, instructors: List<Instructor>): List<CourseReview> {
     val names = instructors.associate { it.id to it.name }
-    return reviews.map { CourseReview(it, names[it.instructorId]) }
+    val (mine, others) = reviews.partition { it.isMine }
+    return (mine + others).map { CourseReview(it, names[it.instructorId]) }
 }
 
 /** Hocanın bu dersi verdiği en yeni dönem ("2026 Güz"); tanınan dönem yoksa null. */

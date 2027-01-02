@@ -64,11 +64,17 @@ class DiscoverLogicTest {
     }
 
     @Test
-    fun `initials are first and last word with Turkish capitals`() {
+    fun `initials are the first letters of the words with Turkish capitals`() {
         assertEquals("BD", initialsOf("Berç DERUNİ"))
-        assertEquals("MA", initialsOf("Melis ULUSOY AYAN"))
         assertEquals("ŞB", initialsOf("şebnem baydere"))
         assertEquals("İK", initialsOf("ismail kaya"))
+    }
+
+    @Test
+    fun `initials use at most three words`() {
+        assertEquals("RMO", initialsOf("Recep Mahmut Oktay"))
+        assertEquals("MUA", initialsOf("Melis ULUSOY AYAN"))
+        assertEquals("ABC", initialsOf("Ali Bekir Cemal Dursun"))
     }
 
     @Test

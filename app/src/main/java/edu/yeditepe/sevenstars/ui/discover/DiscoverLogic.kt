@@ -42,15 +42,12 @@ internal fun departmentChipLabel(name: String): String =
     name.removeSuffix(" Lisans Programı").replace("Mühendisliği", "Müh.").trim()
 
 /**
- * Hoca avatarındaki baş harfler: ilk ve son kelimenin baş harfi ("Berç DERUNİ" -> "BD").
- * "Dr." gibi nokta ile biten unvanlar sayılmaz.
+ * Hoca avatarındaki baş harfler: unvan olmayan kelimelerin baş harfi, en çok 3
+ * ("Berç DERUNİ" -> "BD", "Recep Mahmut Oktay" -> "RMO"). "Dr." gibi nokta ile biten unvanlar sayılmaz.
  */
 internal fun initialsOf(name: String): String {
     val words = name.trim().split(WHITESPACE).filter { it.isNotEmpty() && !it.endsWith(".") }
-    val letters = when (words.size) {
-        0 -> ""
-        1 -> words.first().take(1)
-        else -> words.first().take(1) + words.last().take(1)
-    }
-    return letters.uppercase(TURKISH)
+    return words.take(MAX_INITIALS).joinToString("") { it.take(1) }.uppercase(TURKISH)
 }
+
+private const val MAX_INITIALS = 3

@@ -25,10 +25,11 @@ class CourseDetailLogicTest {
         ratingCount: Int = 0,
     ) = Offering("cse-344", instructorId, terms, current, RatingSummary(null, ratingCount))
 
-    private fun review(id: String, instructorId: String) = Review(
+    private fun review(id: String, instructorId: String, mine: Boolean = false) = Review(
         id = id, courseId = "cse-344", instructorId = instructorId, term = "2025 Güz",
         scores = CourseCriterion.entries.associateWith { 5 }, tags = emptySet(), comment = null,
         helpfulCount = 0, status = ReviewStatus.PUBLISHED, createdAtMillis = 0L, updatedAtMillis = null,
+        isMine = mine,
     )
 
     private fun ids(list: List<CourseInstructor>) = list.map { it.instructor.id }
@@ -88,6 +89,18 @@ class CourseDetailLogicTest {
         val result = buildCourseReviews(reviews, instructors)
         assertEquals(listOf("r1", "r2", "r3"), result.map { it.review.id })
         assertEquals(listOf("Ayşe Yılmaz", "Ali Veli", null), result.map { it.instructorName })
+    }
+
+    @Test
+    fun `the user's own review goes first and the others keep their order`() {
+        val reviews = listOf(review("r1", "ali"), review("r2", "ayse"), review("mine", "can", mine = true), review("r3", "ali"))
+        assertEquals(listOf("mine", "r1", "r2", "r3"), buildCourseReviews(reviews, instructors).map { it.review.id })
+    }
+
+    @Test
+    fun `without an own review the order is unchanged`() {
+        val reviews = listOf(review("r1", "ali"), review("r2", "ayse"))
+        assertEquals(listOf("r1", "r2"), buildCourseReviews(reviews, instructors).map { it.review.id })
     }
 
     @Test
