@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sahibi: Kişi 2 – Ders detay ve Hoca detay ekranlarının metinleri -->
+<resources>
+    <string name="course_rate_button">Bu dersi değerlendir</string>
+    <string name="course_see_all">Tümü</string>
+
+    <!-- Ders yapısı etiketleri (Figma: Proje, Vize, Final, Devam zorunlu, Quiz) -->
+    <string name="course_tag_project">Proje</string>
+    <string name="course_tag_midterm">Vize</string>
+    <string name="course_tag_final">Final</string>
+    <string name="course_tag_attendance">Devam zorunlu</string>
+    <string name="course_tag_quiz">Quiz</string>
+
+    <!-- Hoca satırı: "Son: 2025 Güz · 52 değerlendirme" -->
+    <string name="course_instructor_subtitle">Son: %1$s · %2$s</string>
+
+    <!-- Tasarımı olmayan durumlar -->
+    <string name="course_not_found">Ders bulunamadı.</string>
+    <string name="course_reviews_empty">Bu ders için henüz yorum yok.</string>
+    <string name="course_reviews_failed">Yorumlar yüklenemedi.</string>
+    <string name="course_action_failed">İşlem yapılamadı. Biraz sonra tekrar dene.</string>
+</resources>
