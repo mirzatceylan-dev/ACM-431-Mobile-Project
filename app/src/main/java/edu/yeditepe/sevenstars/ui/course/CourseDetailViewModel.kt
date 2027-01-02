@@ -44,7 +44,10 @@ data class CourseDetailUiState(
     val instructors: List<CourseInstructor> = emptyList(),
     val reviews: List<CourseReview>? = null,
     val reviewsFailed: Boolean = false,
-)
+) {
+    /** Kullanıcının bu derse yazdığı yorum (varsa); alttaki düğme buna göre "Değerlendirmeni düzenle" olur. */
+    val myReview: CourseReview? get() = reviews?.firstOrNull { it.review.isMine }
+}
 
 /** Tek seferlik olaylar (ekranda geçici mesaj olarak gösterilir). */
 sealed interface CourseDetailEvent {

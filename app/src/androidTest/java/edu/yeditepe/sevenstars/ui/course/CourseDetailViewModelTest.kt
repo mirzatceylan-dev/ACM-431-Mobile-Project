@@ -86,10 +86,11 @@ class CourseDetailViewModelTest {
         Offering("cse-344", "ayse-yilmaz", listOf("2025 Güz", "2026 Güz"), true, RatingSummary(5.9, 52)),
     )
 
-    private fun review(id: String, instructorId: String, helpful: Int = 0) = Review(
+    private fun review(id: String, instructorId: String, helpful: Int = 0, mine: Boolean = false) = Review(
         id = id, courseId = "cse-344", instructorId = instructorId, term = "2025 Güz",
         scores = CourseCriterion.entries.associateWith { 6 }, tags = emptySet(), comment = "yorum $id",
         helpfulCount = helpful, status = ReviewStatus.PUBLISHED, createdAtMillis = 0L, updatedAtMillis = null,
+        isMine = mine,
     )
 
     @Before
@@ -136,6 +137,21 @@ class CourseDetailViewModelTest {
         val second = vm.await { it.reviews?.size == 2 }
         assertEquals(listOf("Ali Veli", "Ayşe Yılmaz"), second.reviews!!.map { it.instructorName })
         assertEquals(4, second.reviews!!.last().review.helpfulCount)
+    }
+
+    @Test
+    fun ownReviewIsFirstAndExposedAsMyReview() {
+        fakeReviews.reviews.value = listOf(review("r1", "ali-veli"), review("mine", "ayse-yilmaz", mine = true))
+        val state = viewModel().await { it.reviews?.size == 2 }
+        assertEquals(listOf("mine", "r1"), state.reviews!!.map { it.review.id })
+        assertEquals("mine", state.myReview?.review?.id)
+    }
+
+    @Test
+    fun withoutAnOwnReviewThereIsNoMyReview() {
+        fakeReviews.reviews.value = listOf(review("r1", "ali-veli"))
+        val state = viewModel().await { it.reviews?.size == 1 }
+        assertNull(state.myReview)
     }
 
     @Test

@@ -2,7 +2,17 @@
 <!-- Sahibi: Kişi 2 – Ders detay ve Hoca detay ekranlarının metinleri -->
 <resources>
     <string name="course_rate_button">Bu dersi değerlendir</string>
+    <string name="course_edit_review">Değerlendirmeni düzenle</string>
     <string name="course_see_all">Tümü</string>
+
+    <!-- Bölüm başlıkları (Figma: yeni Ders detay) -->
+    <string name="course_criteria_title">Kriterler</string>
+    <string name="course_structure_title">Ders yapısı</string>
+    <string name="course_instructors_title">Bu dersi verenler</string>
+    <string name="course_reviews_title">Yorumlar</string>
+    <string name="course_reviews_title_count">Yorumlar (%1$d)</string>
+    <!-- Kullanıcının kendi yorumunun başlığı: "2025 Güz · Senin yorumun" -->
+    <string name="course_review_mine">Senin yorumun</string>
 
     <!-- Ders yapısı etiketleri (Figma: Proje, Vize, Final, Devam zorunlu, Quiz) -->
     <string name="course_tag_project">Proje</string>
